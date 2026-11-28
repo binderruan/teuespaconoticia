@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sat, 28 Nov 2026 17:45:28 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 18:00:41 GMT</lastBuildDate>
     <item>
       <title>STF marca para 11 de dezembro análise de súmula sobre pautas-bomba</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-28-stf-marca-para-11-de-d-69ca829d8e.html</link>
@@ -68,6 +68,15 @@
       <media:content url="https://imagens.ebc.com.br/QGQm4f94dZ0bwfAhGRBFqUILkug=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/antcrz_20181125_2110.jpg?itok=Pb4FoECG" medium="image" />
       <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
       <category>Educação</category>
+    </item>
+    <item>
+      <title>Desafio das mudanças climáticas mobiliza setor do turismo de natureza</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-28-desafio-das-mudancas-c-97f9736112.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-28-desafio-das-mudancas-c-97f9736112.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/x287CtCFmZS0zMEcNtvIxuj35cw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/27/whatsapp_image_2026-11-27_at_17.54.03_1.jpeg?itok=9j_6oKtr" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/x287CtCFmZS0zMEcNtvIxuj35cw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/27/whatsapp_image_2026-11-27_at_17.54.03_1.jpeg?itok=9j_6oKtr" medium="image" />
+      <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
+      <category>Meio Ambiente</category>
     </item>
     <item>
       <title>Decoração de Natal da cidade de São Paulo é alvo de críticas</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/wTOqn1ojkAQxF6J_8wEDFjUYxQA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/25/operacao_jogo_do_ouro01.jpg?itok=_nUlVj1I" medium="image" />
       <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
       <category>Justiça</category>
-    </item>
-    <item>
-      <title>Governo lança campanha Copa Mais Brasileira do Mundo</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-25-governo-lanca-campanha-98875f0224.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-25-governo-lanca-campanha-98875f0224.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/cj3KdO8NsjWwaMjx50FYR7r-LUA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/52779701775_8a213a3c95_o.jpg?itok=rsq3iG0r" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/cj3KdO8NsjWwaMjx50FYR7r-LUA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/52779701775_8a213a3c95_o.jpg?itok=rsq3iG0r" medium="image" />
-      <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Esportes</category>
     </item>
   </channel>
 </rss>
