@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sat, 28 Nov 2026 19:00:38 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 19:15:31 GMT</lastBuildDate>
     <item>
       <title>Vocês vão ter muito orgulho dele”, diz Lula sobre Trabuco</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-28-voces-vao-ter-muito-or-3c6527ec8c.html</link>
@@ -50,6 +50,15 @@
       <media:content url="https://imagens.ebc.com.br/TsMTV473V1BShoKFmCvQDvIZnOI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/28/live_lula_com_a_juventude03.jpg?itok=dG2PLXp5" medium="image" />
       <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
       <category>Política</category>
+    </item>
+    <item>
+      <title>Linha 17-Ouro do Metrô de São Paulo volta a operar após falha</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-28-linha-17-ouro-do-metro-28dc876c48.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-28-linha-17-ouro-do-metro-28dc876c48.html</guid>
+      <enclosure url="https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png" type="image/png" length="0" />
+      <media:content url="https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png" medium="image" />
+      <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
+      <category>Geral</category>
     </item>
     <item>
       <title>Festival Arpoarte valoriza trabalho de artesãos do Brasil</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/dnWJJgMEdECqpEx10INqn5RBu_Q=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/05/02/chuvas_no_rio_grande_do_sul01.jpg?itok=3iO7rJTz" medium="image" />
       <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
       <category>Geral</category>
-    </item>
-    <item>
-      <title>Sob acusação de furto qualificado, ex-diretor da Hurb é preso no Rio</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-25-sob-acusacao-de-furto-b1b4f67361.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-25-sob-acusacao-de-furto-b1b4f67361.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/rHph20t-MubEbtr66_J2WPR3-I0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/04/28/hurb.jpg?itok=-zL6QM0X" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/rHph20t-MubEbtr66_J2WPR3-I0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/04/28/hurb.jpg?itok=-zL6QM0X" medium="image" />
-      <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Justiça</category>
     </item>
   </channel>
 </rss>
