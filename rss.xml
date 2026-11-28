@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sat, 28 Nov 2026 16:45:31 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 17:00:42 GMT</lastBuildDate>
     <item>
       <title>STF marca para 11 de dezembro análise de súmula sobre pautas-bomba</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-28-stf-marca-para-11-de-d-69ca829d8e.html</link>
@@ -23,6 +23,15 @@
       <media:content url="https://imagens.ebc.com.br/FHmy3erv9J18ISJ-_eyiD5qmOhw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/mcamg_abr_08052019_8678_1.jpg?itok=TnVYABtq" medium="image" />
       <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
       <category>Geral</category>
+    </item>
+    <item>
+      <title>Lula pede desculpas por fala sobre saúde de Fernando Henrique Cardoso</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-28-lula-pede-desculpas-po-79d1dc2bbd.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-28-lula-pede-desculpas-po-79d1dc2bbd.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/TsMTV473V1BShoKFmCvQDvIZnOI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/28/live_lula_com_a_juventude03.jpg?itok=dG2PLXp5" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/TsMTV473V1BShoKFmCvQDvIZnOI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/28/live_lula_com_a_juventude03.jpg?itok=dG2PLXp5" medium="image" />
+      <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
+      <category>Política</category>
     </item>
     <item>
       <title>Enade 2026: concluintes devem preencher questionário antes das provas</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/__HAkSKuaSS73pqQxqc_vPXFk9s=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/joao-capa-1113988_widelg.jpeg?itok=IJV3FvTt" medium="image" />
       <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
       <category>Justiça</category>
-    </item>
-    <item>
-      <title>Defesa Civil Alerta já emitiu mais de 4 mil avisos desde 2024</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-25-defesa-civil-alerta-ja-6a1a53f2c1.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-25-defesa-civil-alerta-ja-6a1a53f2c1.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/BzNNsZNJRV-aG_wuPZcnMpnyHdQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/27/dji_20250823104155_0142_d_881e7a_copy.jpg?itok=1Qt7lhn5" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/BzNNsZNJRV-aG_wuPZcnMpnyHdQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/27/dji_20250823104155_0142_d_881e7a_copy.jpg?itok=1Qt7lhn5" medium="image" />
-      <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Geral</category>
     </item>
   </channel>
 </rss>
