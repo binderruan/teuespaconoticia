@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sat, 28 Nov 2026 17:00:42 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 17:15:29 GMT</lastBuildDate>
     <item>
       <title>STF marca para 11 de dezembro análise de súmula sobre pautas-bomba</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-28-stf-marca-para-11-de-d-69ca829d8e.html</link>
@@ -32,6 +32,15 @@
       <media:content url="https://imagens.ebc.com.br/TsMTV473V1BShoKFmCvQDvIZnOI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/28/live_lula_com_a_juventude03.jpg?itok=dG2PLXp5" medium="image" />
       <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
       <category>Política</category>
+    </item>
+    <item>
+      <title>Estados fazem Dia D contra dengue, zika e chikungunya</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-28-estados-fazem-dia-d-co-a44a3d6549.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-28-estados-fazem-dia-d-co-a44a3d6549.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/pIXOsEWPv_MhV_sHAXyue7lQOaI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/28/pzzb1547.jpg?itok=2V-0uW8c" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/pIXOsEWPv_MhV_sHAXyue7lQOaI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/28/pzzb1547.jpg?itok=2V-0uW8c" medium="image" />
+      <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
+      <category>Saúde</category>
     </item>
     <item>
       <title>Enade 2026: concluintes devem preencher questionário antes das provas</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/vMOgPxWLkl_oY3Vjr4gl5Ms2TDo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/07/02/_mg_9000_0.jpg?itok=LRb9gbv-" medium="image" />
       <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
       <category>Política</category>
-    </item>
-    <item>
-      <title>DPU questiona decisão que suspende reparação à família de João Cândido</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-25-dpu-questiona-decisao-8b5ea8e65a.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-25-dpu-questiona-decisao-8b5ea8e65a.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/__HAkSKuaSS73pqQxqc_vPXFk9s=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/joao-capa-1113988_widelg.jpeg?itok=IJV3FvTt" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/__HAkSKuaSS73pqQxqc_vPXFk9s=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/joao-capa-1113988_widelg.jpeg?itok=IJV3FvTt" medium="image" />
-      <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Justiça</category>
     </item>
   </channel>
 </rss>
