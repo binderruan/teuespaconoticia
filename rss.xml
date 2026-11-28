@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sat, 28 Nov 2026 16:30:38 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 16:45:31 GMT</lastBuildDate>
     <item>
       <title>STF marca para 11 de dezembro análise de súmula sobre pautas-bomba</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-28-stf-marca-para-11-de-d-69ca829d8e.html</link>
@@ -23,6 +23,15 @@
       <media:content url="https://imagens.ebc.com.br/FHmy3erv9J18ISJ-_eyiD5qmOhw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/mcamg_abr_08052019_8678_1.jpg?itok=TnVYABtq" medium="image" />
       <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
       <category>Geral</category>
+    </item>
+    <item>
+      <title>Enade 2026: concluintes devem preencher questionário antes das provas</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-28-enade-2026-concluintes-ea692bd63f.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-28-enade-2026-concluintes-ea692bd63f.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/QGQm4f94dZ0bwfAhGRBFqUILkug=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/antcrz_20181125_2110.jpg?itok=Pb4FoECG" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/QGQm4f94dZ0bwfAhGRBFqUILkug=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/antcrz_20181125_2110.jpg?itok=Pb4FoECG" medium="image" />
+      <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
+      <category>Educação</category>
     </item>
     <item>
       <title>Decoração de Natal da cidade de São Paulo é alvo de críticas</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/BzNNsZNJRV-aG_wuPZcnMpnyHdQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/27/dji_20250823104155_0142_d_881e7a_copy.jpg?itok=1Qt7lhn5" medium="image" />
       <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
       <category>Geral</category>
-    </item>
-    <item>
-      <title>Congo do ES e Quilombo Frechal (MA) tornam-se patrimônios culturais</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-25-congo-do-es-e-quilombo-d245eb475b.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-25-congo-do-es-e-quilombo-d245eb475b.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/CGweyzBWhmR6vGKJMENI7xclhBA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/25/congo_do_espirito_santo_.jpg?itok=7Ijfh6KP" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/CGweyzBWhmR6vGKJMENI7xclhBA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/25/congo_do_espirito_santo_.jpg?itok=7Ijfh6KP" medium="image" />
-      <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Cultura</category>
     </item>
   </channel>
 </rss>
