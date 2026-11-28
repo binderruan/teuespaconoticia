@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sat, 28 Nov 2026 16:15:32 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 16:30:38 GMT</lastBuildDate>
     <item>
       <title>STF marca para 11 de dezembro análise de súmula sobre pautas-bomba</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-28-stf-marca-para-11-de-d-69ca829d8e.html</link>
@@ -32,6 +32,15 @@
       <media:content url="https://imagens.ebc.com.br/eZ63P22_n3kvAwpMnVJgrKz43eA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/27/decoracao_natal_sp02-2.jpg?itok=Ck0ShMUP" medium="image" />
       <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
       <category>Geral</category>
+    </item>
+    <item>
+      <title>Conceição Evaristo 80 anos: escrita literária como grito de liberdade</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-28-conceicao-evaristo-80-8745134c51.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-28-conceicao-evaristo-80-8745134c51.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/Zyut3kKTARaKcmceZGVfF1ns6UQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/28/_int7738.jpg?itok=GwHTZisS" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/Zyut3kKTARaKcmceZGVfF1ns6UQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/28/_int7738.jpg?itok=GwHTZisS" medium="image" />
+      <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
+      <category>Cultura</category>
     </item>
     <item>
       <title>Banda Novos Talentos conquista título estadual e leva o nome de Canoinhas para campeonato nacional</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/CGweyzBWhmR6vGKJMENI7xclhBA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/25/congo_do_espirito_santo_.jpg?itok=7Ijfh6KP" medium="image" />
       <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
       <category>Cultura</category>
-    </item>
-    <item>
-      <title>Comissão fixa carga mínima de filosofia e sociologia no ensino médio</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-25-comissao-fixa-carga-mi-a4585a3ad6.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-25-comissao-fixa-carga-mi-a4585a3ad6.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/fzzk_eW0rm3F28OJyaFyuhdAJ2s=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/25/0d9a6416.jpg?itok=UI7mYSIT" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/fzzk_eW0rm3F28OJyaFyuhdAJ2s=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/25/0d9a6416.jpg?itok=UI7mYSIT" medium="image" />
-      <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Educação</category>
     </item>
   </channel>
 </rss>
