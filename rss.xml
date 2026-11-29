@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sun, 29 Nov 2026 20:45:34 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 21:00:52 GMT</lastBuildDate>
     <item>
       <title>Tempestade coloca Juiz de Fora (MG) em alerta máximo</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-tempestade-coloca-juiz-d7261ca35e.html</link>
@@ -68,6 +68,15 @@
       <media:content url="https://imagens.ebc.com.br/Wd28axWTcJue6--hz43Xpm3wBxg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/20/2026-08-20t010931z_1710105408_up1em8k037u34_rtrmadp_3_soccer-libertadores-fla-cru.jpg?itok=LWHtFtxv" medium="image" />
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>Esportes</category>
+    </item>
+    <item>
+      <title>Pluxee cancela cartões virtuais após incidente de segurança</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-pluxee-cancela-cartoes-f624aa1d49.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-pluxee-cancela-cartoes-f624aa1d49.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/HuvZQYDQuS8MlSpvp-_8faNXSRo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/11/12/_d6a8930.jpg?itok=4oG_1hbt" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/HuvZQYDQuS8MlSpvp-_8faNXSRo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/11/12/_d6a8930.jpg?itok=4oG_1hbt" medium="image" />
+      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+      <category>Economia</category>
     </item>
     <item>
       <title>PF prende investigado em 11ª fase da Operação Compliance Zero</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/QGQm4f94dZ0bwfAhGRBFqUILkug=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/antcrz_20181125_2110.jpg?itok=Pb4FoECG" medium="image" />
       <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
       <category>Educação</category>
-    </item>
-    <item>
-      <title>Desafio das mudanças climáticas mobiliza setor do turismo de natureza</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-28-desafio-das-mudancas-c-97f9736112.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-28-desafio-das-mudancas-c-97f9736112.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/x287CtCFmZS0zMEcNtvIxuj35cw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/27/whatsapp_image_2026-11-27_at_17.54.03_1.jpeg?itok=9j_6oKtr" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/x287CtCFmZS0zMEcNtvIxuj35cw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/27/whatsapp_image_2026-11-27_at_17.54.03_1.jpeg?itok=9j_6oKtr" medium="image" />
-      <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Meio Ambiente</category>
     </item>
   </channel>
 </rss>
