@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sun, 29 Nov 2026 22:45:32 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 23:00:44 GMT</lastBuildDate>
     <item>
       <title>Tragédia aérea da Chapecoense faz dez anos: &quot;Pra sempre lembrados</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-tragedia-aerea-da-chap-5835fa3d10.html</link>
@@ -122,6 +122,15 @@
       <media:content url="https://imagens.ebc.com.br/ZknnHaJ1JX0ZFgm3I3cbvuQ5tQg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/20230622_182751.jpg?itok=QnjfS3G4" medium="image" />
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>Geral</category>
+    </item>
+    <item>
+      <title>Matias Barbosa (MG) decreta situação de emergência e suspende aulas</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-matias-barbosa-mg-decr-6a17f7f2a9.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-matias-barbosa-mg-decr-6a17f7f2a9.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/4_QRSKYg50xT_eStk6Ty7jPgd0Q=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/matias_barbosa_mg_decreta_situacao_de_emergencia_e_suspende_aulas.jpg?itok=7mjPa6IV" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/4_QRSKYg50xT_eStk6Ty7jPgd0Q=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/matias_barbosa_mg_decreta_situacao_de_emergencia_e_suspende_aulas.jpg?itok=7mjPa6IV" medium="image" />
+      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+      <category>Meio Ambiente</category>
     </item>
     <item>
       <title>Lula participa de corrida do MEC em Brasília</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/TsMTV473V1BShoKFmCvQDvIZnOI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/28/live_lula_com_a_juventude03.jpg?itok=dG2PLXp5" medium="image" />
       <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
       <category>Política</category>
-    </item>
-    <item>
-      <title>Linha 17-Ouro do Metrô de São Paulo volta a operar após falha</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-28-linha-17-ouro-do-metro-28dc876c48.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-28-linha-17-ouro-do-metro-28dc876c48.html</guid>
-      <enclosure url="https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png" type="image/png" length="0" />
-      <media:content url="https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png" medium="image" />
-      <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Geral</category>
     </item>
   </channel>
 </rss>
