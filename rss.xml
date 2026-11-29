@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sun, 29 Nov 2026 19:00:42 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 19:15:32 GMT</lastBuildDate>
     <item>
       <title>Série original Meu Pedaço do Brasil faz turismo cívico em Brasília</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-serie-original-meu-ped-6e6079429a.html</link>
@@ -59,6 +59,15 @@
       <media:content url="https://imagens.ebc.com.br/Wd28axWTcJue6--hz43Xpm3wBxg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/20/2026-08-20t010931z_1710105408_up1em8k037u34_rtrmadp_3_soccer-libertadores-fla-cru.jpg?itok=LWHtFtxv" medium="image" />
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>Esportes</category>
+    </item>
+    <item>
+      <title>PF prende investigado em 11ª fase da Operação Compliance Zero</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-pf-prende-investigado-d8a010d595.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-pf-prende-investigado-d8a010d595.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/9H6zpS3mZhkMUAjvGFGP_sFxigg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/04/09/780fa474-5854-41f4-9502-dc65d01e640a.jpeg?itok=c6rpw1AH" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/9H6zpS3mZhkMUAjvGFGP_sFxigg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/04/09/780fa474-5854-41f4-9502-dc65d01e640a.jpeg?itok=c6rpw1AH" medium="image" />
+      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+      <category>Justiça</category>
     </item>
     <item>
       <title>Morre Oswaldo Lopes, ex-presidente da TV Encontro das Águas</title>
@@ -265,15 +274,6 @@
       <enclosure url="https://imagens.ebc.com.br/Zyut3kKTARaKcmceZGVfF1ns6UQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/28/_int7738.jpg?itok=GwHTZisS" type="image/jpeg" length="0" />
       <media:content url="https://imagens.ebc.com.br/Zyut3kKTARaKcmceZGVfF1ns6UQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/28/_int7738.jpg?itok=GwHTZisS" medium="image" />
       <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Cultura</category>
-    </item>
-    <item>
-      <title>Banda Novos Talentos conquista título estadual e leva o nome de Canoinhas para campeonato nacional</title>
-      <link>https://teuespaco.com.br/materia-banda-novos-talentos-conquista-titulo-estadual-e-857c290963.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-banda-novos-talentos-conquista-titulo-estadual-e-857c290963.html</guid>
-      <enclosure url="https://suitacdn.cloud-bricks.net/fotos/15912847/file/desktop/img_227D276724A019CFA3C0D9283B7DF1D7DB26E3AD_607x1120.jpeg?1795780195" type="image/jpeg" length="0" />
-      <media:content url="https://suitacdn.cloud-bricks.net/fotos/15912847/file/desktop/img_227D276724A019CFA3C0D9283B7DF1D7DB26E3AD_607x1120.jpeg?1795780195" medium="image" />
-      <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
       <category>Cultura</category>
     </item>
   </channel>
