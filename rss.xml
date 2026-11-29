@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sun, 29 Nov 2026 17:23:34 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 17:30:36 GMT</lastBuildDate>
     <item>
       <title>Série original Meu Pedaço do Brasil faz turismo cívico em Brasília</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-serie-original-meu-ped-6e6079429a.html</link>
@@ -50,6 +50,15 @@
       <media:content url="https://imagens.ebc.com.br/Wd28axWTcJue6--hz43Xpm3wBxg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/20/2026-08-20t010931z_1710105408_up1em8k037u34_rtrmadp_3_soccer-libertadores-fla-cru.jpg?itok=LWHtFtxv" medium="image" />
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>Esportes</category>
+    </item>
+    <item>
+      <title>Morre Oswaldo Lopes, ex-presidente da TV Encontro das Águas</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-morre-oswaldo-lopes-ex-7ce923df0d.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-morre-oswaldo-lopes-ex-7ce923df0d.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/SNEDmvJ0wRzoKoE--m6pZ9tFPGw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/oswaldo_lopes_ex-presidente_da_tv_encontro_das_aguas.jpg?itok=AsxN0vNF" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/SNEDmvJ0wRzoKoE--m6pZ9tFPGw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/oswaldo_lopes_ex-presidente_da_tv_encontro_das_aguas.jpg?itok=AsxN0vNF" medium="image" />
+      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+      <category>Geral</category>
     </item>
     <item>
       <title>Mega-Sena acumula, e próximo prêmio será de R$ 88 milhões</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/PMJEtkVGfTbnshDyPSDt8Jy8Y-g=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/27/sem-censura-virginia-kastrup-arnaldo-antunes-cissa-guimaraes-adriana-calcanhotto-gregorio-duvivier-e-fabiane-pereira-credito-rodrigo-peixoto-tv-brasil.jpg?itok=23H5zEsP" medium="image" />
       <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
       <category>Cultura</category>
-    </item>
-    <item>
-      <title>Polícia Civil prende líder de milícia no Rio de Janeiro</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-27-policia-civil-prende-l-83d283646a.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-27-policia-civil-prende-l-83d283646a.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/kgbTsn4dngjEcJ-2Dc0qlsZSZYA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/03/04/_d6a0270.jpg?itok=bmvmeLsm" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/kgbTsn4dngjEcJ-2Dc0qlsZSZYA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/03/04/_d6a0270.jpg?itok=bmvmeLsm" medium="image" />
-      <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Geral</category>
     </item>
   </channel>
 </rss>
