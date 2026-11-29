@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sun, 29 Nov 2026 15:45:40 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 16:00:40 GMT</lastBuildDate>
     <item>
       <title>Série original Meu Pedaço do Brasil faz turismo cívico em Brasília</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-serie-original-meu-ped-6e6079429a.html</link>
@@ -14,6 +14,15 @@
       <media:content url="https://imagens.ebc.com.br/oqjzC-Qcarq6tSYFWVWdF_K6Hfg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/27/meu-pedaco-do-brasil-apresentador-bruno-barros-em-brasilia-credito-joao-borsani-tv-brasil.jpg?itok=VWj1mJ86" medium="image" />
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>Cultura</category>
+    </item>
+    <item>
+      <title>Rio de Janeiro registra mais de 20 mil casos de covid-19 em 2026</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-rio-de-janeiro-registr-35adab5f47.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-rio-de-janeiro-registr-35adab5f47.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/NzxtCC5-t3sxGpQu7F4O_1Kfk40=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/10/15/orientacao-da-secretaria-de-saude-e-que-todas-as-175-ubss-facam-a-testagem.-foto-tony-winston-4-2048x1343.jpg?itok=cTq3UygP" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/NzxtCC5-t3sxGpQu7F4O_1Kfk40=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/10/15/orientacao-da-secretaria-de-saude-e-que-todas-as-175-ubss-facam-a-testagem.-foto-tony-winston-4-2048x1343.jpg?itok=cTq3UygP" medium="image" />
+      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+      <category>Saúde</category>
     </item>
     <item>
       <title>Recordar TV festeja os 79 anos da sambista Alcione neste domingo</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/_drCizYcQ2dTn5kZU6-8_TJzdE4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/28/_ja03456-3.jpg?itok=RhKFAzG4" medium="image" />
       <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
       <category>Economia</category>
-    </item>
-    <item>
-      <title>Trivia Trens retoma operação das linhas 11- Coral e 12-Safira</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-26-trivia-trens-retoma-op-8eba7d6a85.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-26-trivia-trens-retoma-op-8eba7d6a85.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/fuOSxRKk_RCOw_SsN0Ro1wpYsBU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/img_8425.jpg?itok=tSIMWXv9" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/fuOSxRKk_RCOw_SsN0Ro1wpYsBU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/img_8425.jpg?itok=tSIMWXv9" medium="image" />
-      <pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Geral</category>
     </item>
   </channel>
 </rss>
