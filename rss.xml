@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sun, 29 Nov 2026 16:45:28 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 17:00:40 GMT</lastBuildDate>
     <item>
       <title>Série original Meu Pedaço do Brasil faz turismo cívico em Brasília</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-serie-original-meu-ped-6e6079429a.html</link>
@@ -14,6 +14,15 @@
       <media:content url="https://imagens.ebc.com.br/oqjzC-Qcarq6tSYFWVWdF_K6Hfg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/27/meu-pedaco-do-brasil-apresentador-bruno-barros-em-brasilia-credito-joao-borsani-tv-brasil.jpg?itok=VWj1mJ86" medium="image" />
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>Cultura</category>
+    </item>
+    <item>
+      <title>Santarém tem 172 casos de intoxicação por fumaça e decreta emergência</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-santarem-tem-172-casos-9849251996.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-santarem-tem-172-casos-9849251996.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/ZfzehCSPuyRoFGV52Iz_Uy-yWPY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/santarem_encoberta_por_densa_camada_de_fumaca.jpg?itok=Dk32D3XD" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/ZfzehCSPuyRoFGV52Iz_Uy-yWPY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/santarem_encoberta_por_densa_camada_de_fumaca.jpg?itok=Dk32D3XD" medium="image" />
+      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+      <category>Meio Ambiente</category>
     </item>
     <item>
       <title>Rio de Janeiro registra mais de 20 mil casos de covid-19 em 2026</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/JLbtjH4Hj6l4sEQz0QvG2OioErA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/27/fumaca_em_manaus.jpg?itok=PZwO3z9y" medium="image" />
       <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
       <category>Meio Ambiente</category>
-    </item>
-    <item>
-      <title>Fachin prorroga por 60 dias investigação da PF sobre filme Dark Horse</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-27-fachin-prorroga-por-60-ae144a1bb0.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-27-fachin-prorroga-por-60-ae144a1bb0.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/hKqOcr77UO-08gYGk690f89Dgi8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/09/11/_mg_0886.jpg?itok=c5-zpTwn" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/hKqOcr77UO-08gYGk690f89Dgi8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/09/11/_mg_0886.jpg?itok=c5-zpTwn" medium="image" />
-      <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Justiça</category>
     </item>
   </channel>
 </rss>
