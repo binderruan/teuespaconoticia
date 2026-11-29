@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sat, 28 Nov 2026 23:45:34 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:00:41 GMT</lastBuildDate>
     <item>
       <title>Vocês vão ter muito orgulho dele”, diz Lula sobre Trabuco</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-28-voces-vao-ter-muito-or-3c6527ec8c.html</link>
@@ -32,6 +32,15 @@
       <media:content url="https://imagens.ebc.com.br/l6nOTcLFezmCDPvQTxqnf5jAMTw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/28/radio_mec_apresenta_novo_album_do_compositor_pedro_eleftheriou01.jpg?itok=_G87e2KI" medium="image" />
       <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
       <category>Cultura</category>
+    </item>
+    <item>
+      <title>Palmeiras conquista pela quarta vez a Libertadores da América</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-28-palmeiras-conquista-pe-8603df323b.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-28-palmeiras-conquista-pe-8603df323b.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/3BecDhAgL5eRxxhf3PI6ecAOV6w=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/28/palmeiras-libertadores1.jpg?itok=Y5R7NP7a" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/3BecDhAgL5eRxxhf3PI6ecAOV6w=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/28/palmeiras-libertadores1.jpg?itok=Y5R7NP7a" medium="image" />
+      <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
+      <category>Esportes</category>
     </item>
     <item>
       <title>Mega-Sena sorteia prêmio de R$ 82 milhões neste domingo</title>
@@ -266,15 +275,6 @@
       <media:content url="https://suitacdn.cloud-bricks.net/fotos/15912470/file/desktop/99a42525-8440-4eea-a0d0-aab5b51a480b.jpeg?1795616977" medium="image" />
       <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
       <category>Porto União</category>
-    </item>
-    <item>
-      <title>Tempestades e frente fria devem atingir Centro-Sul até sexta-feira</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-25-tempestades-e-frente-f-6694d62910.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-25-tempestades-e-frente-f-6694d62910.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/dnWJJgMEdECqpEx10INqn5RBu_Q=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/05/02/chuvas_no_rio_grande_do_sul01.jpg?itok=3iO7rJTz" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/dnWJJgMEdECqpEx10INqn5RBu_Q=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/05/02/chuvas_no_rio_grande_do_sul01.jpg?itok=3iO7rJTz" medium="image" />
-      <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Geral</category>
     </item>
   </channel>
 </rss>
