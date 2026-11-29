@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sun, 29 Nov 2026 15:30:37 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 15:45:40 GMT</lastBuildDate>
     <item>
       <title>Série original Meu Pedaço do Brasil faz turismo cívico em Brasília</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-serie-original-meu-ped-6e6079429a.html</link>
@@ -50,6 +50,15 @@
       <media:content url="https://imagens.ebc.com.br/lQLiKnpGyZng2C-NSSxvRdxhWHU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/pzzb1795.jpg?itok=92jrRONO" medium="image" />
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>Educação</category>
+    </item>
+    <item>
+      <title>Inmet emite alerta de chuvas e risco de alagamentos em 11 estados</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-inmet-emite-alerta-de-a116a4a797.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-inmet-emite-alerta-de-a116a4a797.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/yRvGZ4zp62CUyxDfo9vx2cNNeJ4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/09/10/_int8913.jpg?itok=b6Xv0DdH" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/yRvGZ4zp62CUyxDfo9vx2cNNeJ4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/09/10/_int8913.jpg?itok=b6Xv0DdH" medium="image" />
+      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+      <category>Meio Ambiente</category>
     </item>
     <item>
       <title>Futebol de botão sobrevive na era digital</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/fuOSxRKk_RCOw_SsN0Ro1wpYsBU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/img_8425.jpg?itok=tSIMWXv9" medium="image" />
       <pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
       <category>Geral</category>
-    </item>
-    <item>
-      <title>Quase 70% dos consumidores já se sentiram enganados na Black Friday</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-26-quase-70-dos-consumido-1bcfeb8684.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-26-quase-70-dos-consumido-1bcfeb8684.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/wgU_kP_mIvP5BnhffGwKqixQ3qs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/986997-aaa__abr2309-006.jpg?itok=HGUEI4e9" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/wgU_kP_mIvP5BnhffGwKqixQ3qs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/986997-aaa__abr2309-006.jpg?itok=HGUEI4e9" medium="image" />
-      <pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Economia</category>
     </item>
   </channel>
 </rss>
