@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sun, 29 Nov 2026 12:15:30 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 12:30:35 GMT</lastBuildDate>
     <item>
       <title>Rádio Nacional transmite Coritiba x Flamengo pelo Brasileirão</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-radio-nacional-transmi-13a7c975a3.html</link>
@@ -21,6 +21,15 @@
       <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-futebol-de-botao-sobre-21adc53633.html</guid>
       <enclosure url="https://imagens.ebc.com.br/ByEJ2UJ-8gsKbfrSJrxfx1RO3O0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/23/futbotao01.jpg?itok=hGlXUkin" type="image/jpeg" length="0" />
       <media:content url="https://imagens.ebc.com.br/ByEJ2UJ-8gsKbfrSJrxfx1RO3O0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/23/futbotao01.jpg?itok=hGlXUkin" medium="image" />
+      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+      <category>Cultura</category>
+    </item>
+    <item>
+      <title>Festival de Música Rádio Nacional encerra votação neste domingo</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-festival-de-musica-rad-0fb2bb02cd.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-festival-de-musica-rad-0fb2bb02cd.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/_yu1mkBn_9SvgZLPeHV-jd3DgVM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/11/08/radio_nacional_transmite_botafogo_x_cuiaba.jpg?itok=qwgtzncf" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/_yu1mkBn_9SvgZLPeHV-jd3DgVM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/11/08/radio_nacional_transmite_botafogo_x_cuiaba.jpg?itok=qwgtzncf" medium="image" />
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>Cultura</category>
     </item>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/T1lK2p8k6baB3jREY68mBnD9FpQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/26/caixa_cultural_em_fortaleza_recebe_exposicao_com_nomes_do_modernismo.jpg?itok=fb72lUwY" medium="image" />
       <pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
       <category>Cultura</category>
-    </item>
-    <item>
-      <title>Black Friday: veja dicas para evitar golpes nas compras on-line</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-26-black-friday-veja-dica-069bda3a68.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-26-black-friday-veja-dica-069bda3a68.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/Gor3qR1fF6JLar_wF8PyAHwQ0ww=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/compra_online2411203173.jpg?itok=r3FUuIhM" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/Gor3qR1fF6JLar_wF8PyAHwQ0ww=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/compra_online2411203173.jpg?itok=r3FUuIhM" medium="image" />
-      <pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Economia</category>
     </item>
   </channel>
 </rss>
