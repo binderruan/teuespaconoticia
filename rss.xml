@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sun, 29 Nov 2026 22:00:39 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 22:15:31 GMT</lastBuildDate>
     <item>
       <title>Tragédia aérea da Chapecoense faz dez anos: &quot;Pra sempre lembrados</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-tragedia-aerea-da-chap-5835fa3d10.html</link>
@@ -169,6 +169,15 @@
       <category>Cultura</category>
     </item>
     <item>
+      <title>Flamengo empata com Coritiba e Pedro vira artilheiro do Brasileirão</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-flamengo-empata-com-co-f11c5f5c60.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-flamengo-empata-com-co-f11c5f5c60.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/TiQpVl_MbTVYU_yv4y0eLA7ctGg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/2026-11-29t194633z_837544166_up1embt1ixkz4_rtrmadp_3_soccer-brazil-cba-fla.jpg?itok=kL0nG4Po" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/TiQpVl_MbTVYU_yv4y0eLA7ctGg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/2026-11-29t194633z_837544166_up1embt1ixkz4_rtrmadp_3_soccer-brazil-cba-fla.jpg?itok=kL0nG4Po" medium="image" />
+      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+      <category>Esportes</category>
+    </item>
+    <item>
       <title>Festival de Música Rádio Nacional encerra votação neste domingo</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-festival-de-musica-rad-0fb2bb02cd.html</link>
       <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-festival-de-musica-rad-0fb2bb02cd.html</guid>
@@ -266,15 +275,6 @@
       <media:content url="https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png" medium="image" />
       <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
       <category>Geral</category>
-    </item>
-    <item>
-      <title>Festival Arpoarte valoriza trabalho de artesãos do Brasil</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-28-festival-arpoarte-valo-88029766f5.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-28-festival-arpoarte-valo-88029766f5.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/5CpmkrEAcuJDuCO9cvZug29kDe0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/27/pecas_produzidas_por_rodney_paiva_ramos_para_sua_marca_cores_da_mata.jpg?itok=h-SNbafw" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/5CpmkrEAcuJDuCO9cvZug29kDe0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/27/pecas_produzidas_por_rodney_paiva_ramos_para_sua_marca_cores_da_mata.jpg?itok=h-SNbafw" medium="image" />
-      <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Cultura</category>
     </item>
   </channel>
 </rss>
