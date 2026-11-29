@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sun, 29 Nov 2026 23:30:40 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 23:45:32 GMT</lastBuildDate>
     <item>
       <title>Tragédia aérea da Chapecoense faz dez anos: &quot;Pra sempre lembrados</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-tragedia-aerea-da-chap-5835fa3d10.html</link>
@@ -241,6 +241,15 @@
       <category>Meio Ambiente</category>
     </item>
     <item>
+      <title>Direita espanhola vence eleições e pode governar com extrema-direita</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-direita-espanhola-venc-e4c4c1c721.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-direita-espanhola-venc-e4c4c1c721.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/6Z9UJxFoKz4l8DlLI0lN5v56tLM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/2026-11-29t212645z_1399694094_rc2xxoaaa4sk_rtrmadp_3_spain-election.jpg?itok=wQz5huYV" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/6Z9UJxFoKz4l8DlLI0lN5v56tLM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/2026-11-29t212645z_1399694094_rc2xxoaaa4sk_rtrmadp_3_spain-election.jpg?itok=wQz5huYV" medium="image" />
+      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+      <category>Internacional</category>
+    </item>
+    <item>
       <title>Vocês vão ter muito orgulho dele”, diz Lula sobre Trabuco</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-28-voces-vao-ter-muito-or-3c6527ec8c.html</link>
       <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-28-voces-vao-ter-muito-or-3c6527ec8c.html</guid>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/l6nOTcLFezmCDPvQTxqnf5jAMTw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/28/radio_mec_apresenta_novo_album_do_compositor_pedro_eleftheriou01.jpg?itok=_G87e2KI" medium="image" />
       <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
       <category>Cultura</category>
-    </item>
-    <item>
-      <title>Palmeiras conquista pela quarta vez a Libertadores da América</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-28-palmeiras-conquista-pe-8603df323b.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-28-palmeiras-conquista-pe-8603df323b.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/3BecDhAgL5eRxxhf3PI6ecAOV6w=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/28/palmeiras-libertadores1.jpg?itok=Y5R7NP7a" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/3BecDhAgL5eRxxhf3PI6ecAOV6w=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/28/palmeiras-libertadores1.jpg?itok=Y5R7NP7a" medium="image" />
-      <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Esportes</category>
     </item>
   </channel>
 </rss>
