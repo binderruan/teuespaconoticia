@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sun, 29 Nov 2026 11:15:37 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 11:30:34 GMT</lastBuildDate>
+    <item>
+      <title>Futebol de botão sobrevive na era digital</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-futebol-de-botao-sobre-21adc53633.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-futebol-de-botao-sobre-21adc53633.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/ByEJ2UJ-8gsKbfrSJrxfx1RO3O0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/23/futbotao01.jpg?itok=hGlXUkin" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/ByEJ2UJ-8gsKbfrSJrxfx1RO3O0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/23/futbotao01.jpg?itok=hGlXUkin" medium="image" />
+      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+      <category>Cultura</category>
+    </item>
     <item>
       <title>Vocês vão ter muito orgulho dele”, diz Lula sobre Trabuco</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-28-voces-vao-ter-muito-or-3c6527ec8c.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/zs7yRrPVrUi_tzYg-h-iAaXhwlY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/16/0d7a8404.jpg.jpeg?itok=czNVGrWL" medium="image" />
       <pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
       <category>Economia</category>
-    </item>
-    <item>
-      <title>Celesc mobiliza 11 equipes para restabelecer o fornecimento de energia em Porto União após temporal</title>
-      <link>https://teuespaco.com.br/materia-celesc-mobiliza-11-equipes-para-restabelecer-o-f-5bc07c126d.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-celesc-mobiliza-11-equipes-para-restabelecer-o-f-5bc07c126d.html</guid>
-      <enclosure url="https://suitacdn.cloud-bricks.net/fotos/15912470/file/desktop/99a42525-8440-4eea-a0d0-aab5b51a480b.jpeg?1795616977" type="image/jpeg" length="0" />
-      <media:content url="https://suitacdn.cloud-bricks.net/fotos/15912470/file/desktop/99a42525-8440-4eea-a0d0-aab5b51a480b.jpeg?1795616977" medium="image" />
-      <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Porto União</category>
     </item>
   </channel>
 </rss>
