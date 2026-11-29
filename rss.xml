@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sun, 29 Nov 2026 17:00:40 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 17:15:43 GMT</lastBuildDate>
     <item>
       <title>Série original Meu Pedaço do Brasil faz turismo cívico em Brasília</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-serie-original-meu-ped-6e6079429a.html</link>
@@ -50,6 +50,15 @@
       <media:content url="https://imagens.ebc.com.br/Wd28axWTcJue6--hz43Xpm3wBxg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/20/2026-08-20t010931z_1710105408_up1em8k037u34_rtrmadp_3_soccer-libertadores-fla-cru.jpg?itok=LWHtFtxv" medium="image" />
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>Esportes</category>
+    </item>
+    <item>
+      <title>Mega-Sena acumula, e próximo prêmio será de R$ 88 milhões</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-mega-sena-acumula-e-pr-9746e5e47a.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-mega-sena-acumula-e-pr-9746e5e47a.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/ZknnHaJ1JX0ZFgm3I3cbvuQ5tQg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/20230622_182751.jpg?itok=QnjfS3G4" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/ZknnHaJ1JX0ZFgm3I3cbvuQ5tQg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/20230622_182751.jpg?itok=QnjfS3G4" medium="image" />
+      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+      <category>Geral</category>
     </item>
     <item>
       <title>Lula participa de corrida do MEC em Brasília</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/kgbTsn4dngjEcJ-2Dc0qlsZSZYA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/03/04/_d6a0270.jpg?itok=bmvmeLsm" medium="image" />
       <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
       <category>Geral</category>
-    </item>
-    <item>
-      <title>Manaus suspende atividades em parques após piora na qualidade do ar</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-27-manaus-suspende-ativid-311d68d93b.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-27-manaus-suspende-ativid-311d68d93b.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/JLbtjH4Hj6l4sEQz0QvG2OioErA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/27/fumaca_em_manaus.jpg?itok=PZwO3z9y" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/JLbtjH4Hj6l4sEQz0QvG2OioErA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/27/fumaca_em_manaus.jpg?itok=PZwO3z9y" medium="image" />
-      <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Meio Ambiente</category>
     </item>
   </channel>
 </rss>
