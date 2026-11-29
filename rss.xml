@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sun, 29 Nov 2026 23:15:33 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 23:30:40 GMT</lastBuildDate>
     <item>
       <title>Tragédia aérea da Chapecoense faz dez anos: &quot;Pra sempre lembrados</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-tragedia-aerea-da-chap-5835fa3d10.html</link>
@@ -104,6 +104,15 @@
       <media:content url="https://imagens.ebc.com.br/SNEDmvJ0wRzoKoE--m6pZ9tFPGw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/oswaldo_lopes_ex-presidente_da_tv_encontro_das_aguas.jpg?itok=AsxN0vNF" medium="image" />
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>Geral</category>
+    </item>
+    <item>
+      <title>Ministério da Segurança é chance de fazer direito, diz especialista</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-ministerio-da-seguranc-ae331de510.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-ministerio-da-seguranc-ae331de510.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/jdV-K20OpqsYxbqw7qSQHjjzTVE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/22/img_4738.jpg?itok=SzjWq6Na" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/jdV-K20OpqsYxbqw7qSQHjjzTVE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/22/img_4738.jpg?itok=SzjWq6Na" medium="image" />
+      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+      <category>Justiça</category>
     </item>
     <item>
       <title>Ministério da Segurança é chance de enfrentar crime, diz especialista</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/3BecDhAgL5eRxxhf3PI6ecAOV6w=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/28/palmeiras-libertadores1.jpg?itok=Y5R7NP7a" medium="image" />
       <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
       <category>Esportes</category>
-    </item>
-    <item>
-      <title>Mega-Sena sorteia prêmio de R$ 82 milhões neste domingo</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-28-mega-sena-sorteia-prem-15177d2082.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-28-mega-sena-sorteia-prem-15177d2082.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/FHmy3erv9J18ISJ-_eyiD5qmOhw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/mcamg_abr_08052019_8678_1.jpg?itok=TnVYABtq" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/FHmy3erv9J18ISJ-_eyiD5qmOhw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/mcamg_abr_08052019_8678_1.jpg?itok=TnVYABtq" medium="image" />
-      <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Geral</category>
     </item>
   </channel>
 </rss>
