@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sun, 29 Nov 2026 20:30:43 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 20:45:34 GMT</lastBuildDate>
+    <item>
+      <title>Tempestade coloca Juiz de Fora (MG) em alerta máximo</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-tempestade-coloca-juiz-d7261ca35e.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-tempestade-coloca-juiz-d7261ca35e.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/SU40Ff5KUFZlBnZqpB4GhIQ7NoY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/tempestade_coloca_juiz_de_fora_mg_em_alerta_maximo.jpg?itok=tbwTDqWX" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/SU40Ff5KUFZlBnZqpB4GhIQ7NoY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/tempestade_coloca_juiz_de_fora_mg_em_alerta_maximo.jpg?itok=tbwTDqWX" medium="image" />
+      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+      <category>Geral</category>
+    </item>
     <item>
       <title>Série original Meu Pedaço do Brasil faz turismo cívico em Brasília</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-serie-original-meu-ped-6e6079429a.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/x287CtCFmZS0zMEcNtvIxuj35cw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/27/whatsapp_image_2026-11-27_at_17.54.03_1.jpeg?itok=9j_6oKtr" medium="image" />
       <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
       <category>Meio Ambiente</category>
-    </item>
-    <item>
-      <title>Decoração de Natal da cidade de São Paulo é alvo de críticas</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-28-decoracao-de-natal-da-90028d2f6e.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-28-decoracao-de-natal-da-90028d2f6e.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/eZ63P22_n3kvAwpMnVJgrKz43eA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/27/decoracao_natal_sp02-2.jpg?itok=Ck0ShMUP" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/eZ63P22_n3kvAwpMnVJgrKz43eA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/27/decoracao_natal_sp02-2.jpg?itok=Ck0ShMUP" medium="image" />
-      <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Geral</category>
     </item>
   </channel>
 </rss>
