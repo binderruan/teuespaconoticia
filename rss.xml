@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:45:32 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 14:00:39 GMT</lastBuildDate>
     <item>
       <title>Série original Meu Pedaço do Brasil faz turismo cívico em Brasília</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-serie-original-meu-ped-6e6079429a.html</link>
@@ -23,6 +23,15 @@
       <media:content url="https://imagens.ebc.com.br/Wd28axWTcJue6--hz43Xpm3wBxg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/20/2026-08-20t010931z_1710105408_up1em8k037u34_rtrmadp_3_soccer-libertadores-fla-cru.jpg?itok=LWHtFtxv" medium="image" />
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>Esportes</category>
+    </item>
+    <item>
+      <title>Lula participa de corrida do MEC em Brasília</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-lula-participa-de-corr-5719eca9f4.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-lula-participa-de-corr-5719eca9f4.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/E-tyVL-yHclNCiEjYYBvGz8CBRc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/pzzb1764.jpg?itok=Xttt5bIG" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/E-tyVL-yHclNCiEjYYBvGz8CBRc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/pzzb1764.jpg?itok=Xttt5bIG" medium="image" />
+      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+      <category>Educação</category>
     </item>
     <item>
       <title>Futebol de botão sobrevive na era digital</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/Z2mNsQ5lWQL4xHhftpdFlqEw8ws=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/15/pzzb0527.jpg?itok=LIjqokwH" medium="image" />
       <pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
       <category>Educação</category>
-    </item>
-    <item>
-      <title>Itaipu atrai estudantes e empreendedores para festival de inovação</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-26-itaipu-atrai-estudante-0d8813ba99.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-26-itaipu-atrai-estudante-0d8813ba99.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/jVVQFcbzBumGKm9jqXcB7Gw9pZA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/26/festival_iguassu_inova.jpg?itok=1cUPmVFS" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/jVVQFcbzBumGKm9jqXcB7Gw9pZA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/26/festival_iguassu_inova.jpg?itok=1cUPmVFS" medium="image" />
-      <pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Geral</category>
     </item>
   </channel>
 </rss>
