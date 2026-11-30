@@ -1,8 +1,8 @@
 name: Publicar patrocinadores no Facebook e Instagram
 
 on:
-  schedule:
-    - cron: "*/5 * * * *"
+  repository_dispatch:
+    types: [teuespaco-cada-5-minutos]
   workflow_dispatch:
 
 permissions:
@@ -26,7 +26,7 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Publicar um patrocinador por horário
+      - name: Publicar um patrocinador no Facebook e Instagram
         env:
           FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
           FACEBOOK_PAGE_ACCESS_TOKEN: ${{ secrets.FACEBOOK_PAGE_ACCESS_TOKEN }}
