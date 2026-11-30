@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Mon, 30 Nov 2026 11:00:42 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:18:48 GMT</lastBuildDate>
+    <item>
+      <title>Três Barras inaugura Casa do Papai Noel e anuncia desfiles natalinos</title>
+      <link>https://teuespaco.com.br/materia-tres-barras-inaugura-casa-do-papai-noel-e-anunci-79eca2469f.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-tres-barras-inaugura-casa-do-papai-noel-e-anunci-79eca2469f.html</guid>
+      <enclosure url="https://canoinhasonline.com.br/wp-content/uploads/2026/11/PAPAI-NOEL-TRES-BARRAS.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://canoinhasonline.com.br/wp-content/uploads/2026/11/PAPAI-NOEL-TRES-BARRAS.jpg" medium="image" />
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <category>Natal</category>
+    </item>
     <item>
       <title>Tragédia aérea da Chapecoense faz dez anos: &quot;Pra sempre lembrados</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-tragedia-aerea-da-chap-5835fa3d10.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/kScZImAJx1yttMFiP8F9QAFDgb0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/mca_abr_161019893.jpg?itok=HNZVWKoe" medium="image" />
       <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
       <category>Justiça</category>
-    </item>
-    <item>
-      <title>Rádio MEC apresenta novo álbum do compositor Pedro Eleftheriou</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-28-radio-mec-apresenta-no-cbebd98b1a.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-28-radio-mec-apresenta-no-cbebd98b1a.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/l6nOTcLFezmCDPvQTxqnf5jAMTw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/28/radio_mec_apresenta_novo_album_do_compositor_pedro_eleftheriou01.jpg?itok=_G87e2KI" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/l6nOTcLFezmCDPvQTxqnf5jAMTw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/28/radio_mec_apresenta_novo_album_do_compositor_pedro_eleftheriou01.jpg?itok=_G87e2KI" medium="image" />
-      <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Cultura</category>
     </item>
   </channel>
 </rss>
