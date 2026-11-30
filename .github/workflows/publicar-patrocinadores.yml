@@ -43,5 +43,14 @@ jobs:
             echo "Nenhuma alteração no controle dos patrocinadores."
           else
             git commit -m "Atualiza rotação de patrocinadores publicados"
-            git push
+            for tentativa in 1 2 3; do
+              git pull --rebase origin main
+              if git push; then
+                exit 0
+              fi
+              echo "Push recusado; tentando novamente ($tentativa/3)..."
+              sleep 2
+            done
+            echo "Não foi possível salvar o controle da rotação após 3 tentativas."
+            exit 1
           fi
