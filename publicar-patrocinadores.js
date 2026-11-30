@@ -109,16 +109,16 @@ async function main() {
 
   await validateFacebook();
 
-  // Artes de Natal: uma por dia, de 1º a 10 de dezembro de 2026.
-  // Como o acionador externo executa a cada 6 horas, a primeira execução do dia publica a arte.
+  // Artes de Natal: uma por dia, de 1º a 7 de dezembro de 2026, usando 16.png a 22.png.
+  // A primeira execução do dia publica a arte correspondente.
   const christmasStart = new Date("2026-12-01T12:00:00Z");
-  const christmasEnd = new Date("2026-12-11T00:00:00Z");
+  const christmasEnd = new Date("2026-12-08T00:00:00Z");
   const localDate = new Date(local + "T12:00:00Z");
   const christmasDay = Math.round((localDate - new Date("2026-12-01T12:00:00Z")) / 86400000) + 1;
 
-  if (localDate >= christmasStart && localDate < christmasEnd && christmasDay >= 1 && christmasDay <= 10) {
+  if (localDate >= christmasStart && localDate < christmasEnd && christmasDay >= 1 && christmasDay <= 7) {
     if (!config.christmas_published[local]) {
-      const filename = (christmasDay + 12) + ".png";
+      const filename = (christmasDay + 15) + ".png";
       await publishBoth(filename, config.christmas_caption, "da arte de Natal");
       config.christmas_published[local] = {
         file: filename,
@@ -126,7 +126,7 @@ async function main() {
         facebook: true,
         instagram: true
       };
-      fs.writeFileSync(CONFIG_PATH, JSON.stringify(config, null, 2) + "\n", "utf8");
+      fs.writeFileSync(CONFIG_PATH, JSON.stringify(config, null, 2) + "\\n", "utf8");
       console.log("Arte de Natal do dia publicada: " + filename);
     } else {
       console.log("A arte de Natal de hoje já foi publicada: " + config.christmas_published[local].file);
