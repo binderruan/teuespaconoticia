@@ -62,5 +62,16 @@
     }
   },
   "christmas_caption": "Neste momento especial, deixamos nosso agradecimento a todos que estiveram conosco, pela confiança, pelo carinho e pelo apoio ao longo deste ano.\n\nSão os nossos votos de um Natal repleto de paz, amor e união, e de um 2027 com muita saúde, prosperidade e realizações.\n\nBoas festas e um feliz Ano Novo! ❤️🎄",
-  "christmas_published": {}
+  "christmas_published": {},
+  "christmas_start": "2026-12-01",
+  "christmas_end_exclusive": "2026-12-08",
+  "christmas_assets": [
+    "16.png",
+    "17.png",
+    "18.png",
+    "19.png",
+    "20.png",
+    "21.png",
+    "22.png"
+  ]
 }
