@@ -97,8 +97,8 @@ async function main() {
   required(IG_TOKEN, "INSTAGRAM_ACCESS_TOKEN");
 
   const config = JSON.parse(fs.readFileSync(CONFIG_PATH, "utf8"));
-  if (!Array.isArray(config.assets) || config.assets.length !== 13) {
-    throw new Error("A lista de patrocinadores deve conter as imagens 1 a 12 e anuncie.png.");
+  if (!Array.isArray(config.assets) || config.assets.length !== 16) {
+    throw new Error("A lista de patrocinadores deve conter as imagens 1 a 15 e anuncie.png.");
   }
 
   const now = new Date();
