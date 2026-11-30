@@ -45,7 +45,7 @@ async function publishFacebook(imageUrl, caption) {
     PAGE_TOKEN
   );
   if (!data.id && !data.post_id) throw new Error("Facebook não retornou ID da publicação.");
-  console.log("Patrocinador publicado no Facebook: " + (data.post_id || data.id));
+  console.log("Publicado no Facebook: " + (data.post_id || data.id));
 }
 
 async function waitForInstagramContainer(containerId) {
@@ -78,7 +78,16 @@ async function publishInstagram(imageUrl, caption) {
     IG_TOKEN
   );
   if (!published.id) throw new Error("Instagram não confirmou a publicação.");
-  console.log("Patrocinador publicado no Instagram: " + published.id);
+  console.log("Publicado no Instagram: " + published.id);
+}
+
+async function publishBoth(filename, caption, label) {
+  const filePath = path.join(CLIENTS_DIR, filename);
+  if (!fs.existsSync(filePath)) throw new Error("Imagem não encontrada: " + filename);
+  const imageUrl = "https://teuespaco.com.br/images/clients/" + encodeURIComponent(filename);
+  console.log("Iniciando publicação " + label + ": " + filename);
+  await publishFacebook(imageUrl, caption);
+  await publishInstagram(imageUrl, caption);
 }
 
 async function main() {
@@ -88,8 +97,8 @@ async function main() {
   required(IG_TOKEN, "INSTAGRAM_ACCESS_TOKEN");
 
   const config = JSON.parse(fs.readFileSync(CONFIG_PATH, "utf8"));
-  if (!Array.isArray(config.assets) || config.assets.length !== 22) {
-    throw new Error("A lista oficial deve conter exatamente 22 imagens.");
+  if (!Array.isArray(config.assets) || config.assets.length !== 13) {
+    throw new Error("A lista de patrocinadores deve conter as imagens 1 a 12 e anuncie.png.");
   }
 
   const now = new Date();
@@ -97,6 +106,34 @@ async function main() {
     timeZone: "America/Sao_Paulo",
     year: "numeric", month: "2-digit", day: "2-digit"
   }).format(now);
+
+  await validateFacebook();
+
+  // Artes de Natal: uma por dia, de 1º a 10 de dezembro de 2026.
+  // Como o acionador externo executa a cada 6 horas, a primeira execução do dia publica a arte.
+  const christmasStart = new Date("2026-12-01T12:00:00Z");
+  const christmasEnd = new Date("2026-12-11T00:00:00Z");
+  const localDate = new Date(local + "T12:00:00Z");
+  const christmasDay = Math.round((localDate - new Date("2026-12-01T12:00:00Z")) / 86400000) + 1;
+
+  if (localDate >= christmasStart && localDate < christmasEnd && christmasDay >= 1 && christmasDay <= 10) {
+    if (!config.christmas_published[local]) {
+      const filename = (christmasDay + 12) + ".png";
+      await publishBoth(filename, config.christmas_caption, "da arte de Natal");
+      config.christmas_published[local] = {
+        file: filename,
+        published_at: new Date().toISOString(),
+        facebook: true,
+        instagram: true
+      };
+      fs.writeFileSync(CONFIG_PATH, JSON.stringify(config, null, 2) + "\n", "utf8");
+      console.log("Arte de Natal do dia publicada: " + filename);
+    } else {
+      console.log("A arte de Natal de hoje já foi publicada: " + config.christmas_published[local].file);
+    }
+  }
+
+  // A rotação normal dos patrocinadores continua independente das artes de Natal.
   const hour = Number(new Intl.DateTimeFormat("en-US", {
     timeZone: "America/Sao_Paulo", hour: "2-digit", hourCycle: "h23"
   }).format(now));
@@ -106,36 +143,24 @@ async function main() {
   const currentMinutes = hour * 60 + minute;
   const isScheduledRun = process.env.GITHUB_EVENT_NAME === "schedule";
   const scheduledSlots = [10, 14, 19];
-  // O GitHub Actions pode iniciar alguns minutos depois do cron.
-  // Aceita o horário programado por até 3 horas, sem confundir execução manual.
   const slot = isScheduledRun
     ? scheduledSlots.filter(h => currentMinutes >= h * 60 && currentMinutes - h * 60 <= 60)
         .sort((a, b) => b - a)[0]
     : null;
 
   if (isScheduledRun && !slot) {
-    console.log("Execução agendada fora da janela dos horários 10h, 14h e 19h. Nenhuma publicação realizada.");
+    console.log("Execução agendada fora da janela dos horários 10h, 14h e 19h. Nenhuma publicação de patrocinador realizada.");
     return;
   }
 
-  const publicationKey = local + "-" + (slot || "manual-" + now.toISOString().slice(11,16));
-
+  const publicationKey = local + "-" + (slot || "manual-" + now.toISOString().slice(11, 16));
   if (config.published[publicationKey]) {
-    console.log("Este horário já foi processado: " + publicationKey);
+    console.log("Este horário de patrocinador já foi processado: " + publicationKey);
     return;
   }
 
   const filename = config.assets[(config.last_index + 1) % config.assets.length];
-  const filePath = path.join(CLIENTS_DIR, filename);
-  if (!fs.existsSync(filePath)) throw new Error("Imagem não encontrada: " + filename);
-
-  const imageUrl = "https://teuespaco.com.br/images/clients/" + encodeURIComponent(filename);
-  const caption = config.caption;
-
-  await validateFacebook();
-  await publishFacebook(imageUrl, caption);
-  await publishInstagram(imageUrl, caption);
-
+  await publishBoth(filename, config.caption, "de patrocinador");
   config.last_index = (config.last_index + 1) % config.assets.length;
   config.published[publicationKey] = {
     file: filename,
@@ -144,7 +169,7 @@ async function main() {
     instagram: true
   };
   fs.writeFileSync(CONFIG_PATH, JSON.stringify(config, null, 2) + "\n", "utf8");
-  console.log("Concluído: " + filename + " para Facebook e Instagram.");
+  console.log("Patrocinador publicado: " + filename);
 }
 
 main().catch(error => {
