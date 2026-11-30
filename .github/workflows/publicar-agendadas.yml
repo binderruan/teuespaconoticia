@@ -32,11 +32,17 @@ jobs:
           FACEBOOK_PAGE_ACCESS_TOKEN: ${{ secrets.FACEBOOK_PAGE_ACCESS_TOKEN }}
         run: node publicar-agendadas.js
       - name: Buscar uma notícia nova da Agência Brasil
-        if: github.event_name == 'schedule' || github.event_name == 'repository_dispatch' || github.event_name == 'repository_dispatch'
+        if: github.event_name == 'schedule' || github.event_name == 'repository_dispatch'
         run: node publicar-agencia-brasil.js
       - name: Atualizar páginas e feed da notícia
         if: github.event_name == 'schedule' || github.event_name == 'repository_dispatch'
         run: node gerar-posts.js
+      - name: Publicar notícia nova da Agência Brasil no Facebook
+        if: github.event_name == 'schedule' || github.event_name == 'repository_dispatch'
+        env:
+          FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
+          FACEBOOK_PAGE_ACCESS_TOKEN: ${{ secrets.FACEBOOK_PAGE_ACCESS_TOKEN }}
+        run: node publicar-facebook.js
       - name: Salvar todas as alterações em um único commit
         run: |
           git config user.name "github-actions[bot]"
@@ -47,5 +53,4 @@ jobs:
           else
             git commit -m "Atualiza notícias e controles de publicação"
             git push
-          fi
           fi
