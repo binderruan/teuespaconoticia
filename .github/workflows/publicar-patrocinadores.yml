@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: publicar-patrocinadores
+  group: teuespaco-publicacoes
   cancel-in-progress: false
 
 jobs:
