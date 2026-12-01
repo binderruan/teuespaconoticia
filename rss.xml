@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Tue, 01 Dec 2026 09:00:44 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 15:01:50 GMT</lastBuildDate>
+    <item>
+      <title>Governo publica programação orçamentária, com liberação de R$ 3,43 bi</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-01-governo-publica-progra-7efb90646a.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-01-governo-publica-progra-7efb90646a.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/9ABzwf5Dy1EKSj5qw5FYj9Yp5ok=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/_raf0999_1.jpg?itok=_22uV-fX" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/9ABzwf5Dy1EKSj5qw5FYj9Yp5ok=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/_raf0999_1.jpg?itok=_22uV-fX" medium="image" />
+      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Economia</category>
+    </item>
     <item>
       <title>Governo autoriza prorrogação de contratos temporários de brigadistas</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-01-governo-autoriza-prorr-5b332f1cc3.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/kEcj3NfJwmnN11eLpXgef6C2J4U=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/cataoes_credito.jpg?itok=hxUhOH-_" medium="image" />
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>Economia</category>
-    </item>
-    <item>
-      <title>Enade: universitários de 18 áreas da graduação fazem prova nesta tarde</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-enade-universitarios-d-1b998b24d0.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-enade-universitarios-d-1b998b24d0.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/Z2mNsQ5lWQL4xHhftpdFlqEw8ws=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/15/pzzb0527.jpg?itok=LIjqokwH" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/Z2mNsQ5lWQL4xHhftpdFlqEw8ws=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/15/pzzb0527.jpg?itok=LIjqokwH" medium="image" />
-      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Educação</category>
     </item>
   </channel>
 </rss>
