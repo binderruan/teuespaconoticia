@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Tue, 01 Dec 2026 03:01:45 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:00:44 GMT</lastBuildDate>
+    <item>
+      <title>Governo autoriza prorrogação de contratos temporários de brigadistas</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-01-governo-autoriza-prorr-5b332f1cc3.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-01-governo-autoriza-prorr-5b332f1cc3.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/DqznaLp41rmOyyQhFYUFK5uBNdQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/06/30/kalungas-no-pantanal_mcamgo_abr_30062024-21.jpg?itok=KKibk1Zv" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/DqznaLp41rmOyyQhFYUFK5uBNdQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/06/30/kalungas-no-pantanal_mcamgo_abr_30062024-21.jpg?itok=KKibk1Zv" medium="image" />
+      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Meio Ambiente</category>
+    </item>
     <item>
       <title>Comitiva de ministros vai ao Pará reforçar combate a incêndios</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-01-comitiva-de-ministros-c038343377.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/Z2mNsQ5lWQL4xHhftpdFlqEw8ws=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/15/pzzb0527.jpg?itok=LIjqokwH" medium="image" />
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>Educação</category>
-    </item>
-    <item>
-      <title>Emissário Submarino de Ipanema é revitalizado após mais de 50 anos</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-emissario-submarino-de-ef35efbe0f.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-emissario-submarino-de-ef35efbe0f.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/yx_MyMh0DCphKraiVoluBx5Dg5Q=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/emissario_submarino_de_ipanema_passa_por_revitalizacao_inedita_apos_51_anos_de_operacao.jpg?itok=_zzc5IQQ" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/yx_MyMh0DCphKraiVoluBx5Dg5Q=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/emissario_submarino_de_ipanema_passa_por_revitalizacao_inedita_apos_51_anos_de_operacao.jpg?itok=_zzc5IQQ" medium="image" />
-      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Meio Ambiente</category>
     </item>
   </channel>
 </rss>
