@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Mon, 30 Nov 2026 21:00:47 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 03:01:45 GMT</lastBuildDate>
+    <item>
+      <title>Comitiva de ministros vai ao Pará reforçar combate a incêndios</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-01-comitiva-de-ministros-c038343377.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-01-comitiva-de-ministros-c038343377.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/ZfzehCSPuyRoFGV52Iz_Uy-yWPY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/santarem_encoberta_por_densa_camada_de_fumaca.jpg?itok=Dk32D3XD" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/ZfzehCSPuyRoFGV52Iz_Uy-yWPY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/santarem_encoberta_por_densa_camada_de_fumaca.jpg?itok=Dk32D3XD" medium="image" />
+      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Meio Ambiente</category>
+    </item>
     <item>
       <title>Três Barras inaugura Casa do Papai Noel e anuncia desfiles natalinos</title>
       <link>https://teuespaco.com.br/materia-tres-barras-inaugura-casa-do-papai-noel-e-anunci-79eca2469f.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/yx_MyMh0DCphKraiVoluBx5Dg5Q=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/emissario_submarino_de_ipanema_passa_por_revitalizacao_inedita_apos_51_anos_de_operacao.jpg?itok=_zzc5IQQ" medium="image" />
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>Meio Ambiente</category>
-    </item>
-    <item>
-      <title>Direita espanhola vence eleições e pode governar com extrema-direita</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-direita-espanhola-venc-e4c4c1c721.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-direita-espanhola-venc-e4c4c1c721.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/6Z9UJxFoKz4l8DlLI0lN5v56tLM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/2026-11-29t212645z_1399694094_rc2xxoaaa4sk_rtrmadp_3_spain-election.jpg?itok=wQz5huYV" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/6Z9UJxFoKz4l8DlLI0lN5v56tLM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/2026-11-29t212645z_1399694094_rc2xxoaaa4sk_rtrmadp_3_spain-election.jpg?itok=wQz5huYV" medium="image" />
-      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Internacional</category>
     </item>
   </channel>
 </rss>
