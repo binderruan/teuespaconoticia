@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Tue, 01 Dec 2026 15:01:50 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 21:00:47 GMT</lastBuildDate>
+    <item>
+      <title>Trabuco defende parceria entre poderes na condução da economia do país</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-01-trabuco-defende-parcer-f36109c372.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-01-trabuco-defende-parcer-f36109c372.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/P3gislZRCGxEqAldmw888wrNm1A=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/01/_int6076.jpg?itok=cNx5PSa3" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/P3gislZRCGxEqAldmw888wrNm1A=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/01/_int6076.jpg?itok=cNx5PSa3" medium="image" />
+      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Economia</category>
+    </item>
     <item>
       <title>Governo publica programação orçamentária, com liberação de R$ 3,43 bi</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-01-governo-publica-progra-7efb90646a.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/_yu1mkBn_9SvgZLPeHV-jd3DgVM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/11/08/radio_nacional_transmite_botafogo_x_cuiaba.jpg?itok=qwgtzncf" medium="image" />
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>Cultura</category>
-    </item>
-    <item>
-      <title>Entenda as mudanças no rotativo do cartão de crédito</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-entenda-as-mudancas-no-b0cbfd5789.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-entenda-as-mudancas-no-b0cbfd5789.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/kEcj3NfJwmnN11eLpXgef6C2J4U=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/cataoes_credito.jpg?itok=hxUhOH-_" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/kEcj3NfJwmnN11eLpXgef6C2J4U=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/cataoes_credito.jpg?itok=hxUhOH-_" medium="image" />
-      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Economia</category>
     </item>
   </channel>
 </rss>
