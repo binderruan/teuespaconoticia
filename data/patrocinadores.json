@@ -19,7 +19,7 @@
     "anuncie.png"
   ],
   "caption": "🤝 Quem apoia o Teu Espaço também faz parte dessa história!\n\nConheça nossos patrocinadores e parceiros, prestigie o comércio local e valorize quem acredita na comunicação regional. 💙\n\n📻 Teu Espaço – Informação, comunicação e conexão!\n\n#TeuEspaço #Patrocinadores #Parceiros #ComércioLocal #Canoinhas #Região #SantaCatarina",
-  "last_index": 13,
+  "last_index": 14,
   "published": {
     "2026-11-24-manual-21:29": {
       "file": "2.png",
@@ -96,6 +96,12 @@
     "2026-12-02-manual-03:01": {
       "file": "14.png",
       "published_at": "2026-12-02T03:02:39.378Z",
+      "facebook": true,
+      "instagram": true
+    },
+    "2026-12-02-manual-09:00": {
+      "file": "15.png",
+      "published_at": "2026-12-02T09:01:17.498Z",
       "facebook": true,
       "instagram": true
     }
