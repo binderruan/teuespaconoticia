@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Wed, 02 Dec 2026 15:01:44 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 21:00:46 GMT</lastBuildDate>
     <item>
       <title>Papa Leão critica ataques “racistas” contra igrejas palestinas</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-02-papa-leao-critica-ataq-86411dc2d0.html</link>
@@ -32,6 +32,15 @@
       <media:content url="https://imagens.ebc.com.br/DIIg6Wh8EaptwRMrmOIFwhSygek=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/20230622_183248.jpg?itok=T8szCyPL" medium="image" />
       <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
       <category>Geral</category>
+    </item>
+    <item>
+      <title>Lula envia ao Congresso PL sobre empresas ligadas a facções criminosas</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-02-lula-envia-ao-congress-7a1fe51f2d.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-02-lula-envia-ao-congress-7a1fe51f2d.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/6zt0sA7dbQh5OH4GF7y0EVt5N-w=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/lula-centrais-sindicais2_mcamgo_abr_180120231818-8.jpg?itok=-tePCtd2" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/6zt0sA7dbQh5OH4GF7y0EVt5N-w=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/lula-centrais-sindicais2_mcamgo_abr_180120231818-8.jpg?itok=-tePCtd2" medium="image" />
+      <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Política</category>
     </item>
     <item>
       <title>Trabuco defende parceria entre poderes na condução da economia do país</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/yRvGZ4zp62CUyxDfo9vx2cNNeJ4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/09/10/_int8913.jpg?itok=b6Xv0DdH" medium="image" />
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>Meio Ambiente</category>
-    </item>
-    <item>
-      <title>Futebol de botão sobrevive na era digital</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-futebol-de-botao-sobre-21adc53633.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-futebol-de-botao-sobre-21adc53633.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/ByEJ2UJ-8gsKbfrSJrxfx1RO3O0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/23/futbotao01.jpg?itok=hGlXUkin" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/ByEJ2UJ-8gsKbfrSJrxfx1RO3O0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/23/futbotao01.jpg?itok=hGlXUkin" medium="image" />
-      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Cultura</category>
     </item>
   </channel>
 </rss>
