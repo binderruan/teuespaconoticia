@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Tue, 01 Dec 2026 21:00:47 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 03:01:01 GMT</lastBuildDate>
+    <item>
+      <title>Operação da PF investiga organização por fraudes com criptomoedas</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-02-operacao-da-pf-investi-f21041fc14.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-02-operacao-da-pf-investi-f21041fc14.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/etJn7KwU4nEmbFyB4HEO6rxJjBU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/27/2795d4c4-d25f-4727-ba79-448ee05fe241.jpeg?itok=kFx3hFJD" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/etJn7KwU4nEmbFyB4HEO6rxJjBU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/27/2795d4c4-d25f-4727-ba79-448ee05fe241.jpeg?itok=kFx3hFJD" medium="image" />
+      <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Justiça</category>
+    </item>
     <item>
       <title>Trabuco defende parceria entre poderes na condução da economia do país</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-01-trabuco-defende-parcer-f36109c372.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/TiQpVl_MbTVYU_yv4y0eLA7ctGg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/2026-11-29t194633z_837544166_up1embt1ixkz4_rtrmadp_3_soccer-brazil-cba-fla.jpg?itok=kL0nG4Po" medium="image" />
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>Esportes</category>
-    </item>
-    <item>
-      <title>Festival de Música Rádio Nacional encerra votação neste domingo</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-festival-de-musica-rad-0fb2bb02cd.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-festival-de-musica-rad-0fb2bb02cd.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/_yu1mkBn_9SvgZLPeHV-jd3DgVM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/11/08/radio_nacional_transmite_botafogo_x_cuiaba.jpg?itok=qwgtzncf" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/_yu1mkBn_9SvgZLPeHV-jd3DgVM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/11/08/radio_nacional_transmite_botafogo_x_cuiaba.jpg?itok=qwgtzncf" medium="image" />
-      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Cultura</category>
     </item>
   </channel>
 </rss>
