@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Wed, 02 Dec 2026 09:01:45 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 15:01:44 GMT</lastBuildDate>
+    <item>
+      <title>Papa Leão critica ataques “racistas” contra igrejas palestinas</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-02-papa-leao-critica-ataq-86411dc2d0.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-02-papa-leao-critica-ataq-86411dc2d0.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/R9LJXR4d4JM056HF0aG0gdljdXQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/03/2026-11-03t172843z_1_lynxnpema21mp_rtroptp_4_pope-latam-health.jpg?itok=WIdrS-5g" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/R9LJXR4d4JM056HF0aG0gdljdXQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/03/2026-11-03t172843z_1_lynxnpema21mp_rtroptp_4_pope-latam-health.jpg?itok=WIdrS-5g" medium="image" />
+      <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Internacional</category>
+    </item>
     <item>
       <title>Operação da PF investiga organização por fraudes com criptomoedas</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-02-operacao-da-pf-investi-f21041fc14.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/ByEJ2UJ-8gsKbfrSJrxfx1RO3O0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/23/futbotao01.jpg?itok=hGlXUkin" medium="image" />
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>Cultura</category>
-    </item>
-    <item>
-      <title>Foguete sul-coreano é lançado com sucesso de Alcântara, no Maranhão</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-foguete-sul-coreano-e-3c62b1b8f2.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-foguete-sul-coreano-e-3c62b1b8f2.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/6-CfZR-KTUwuSA3Gn2qbZDO_YFY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/fab_conclui_lancamento_comercial_em_alcantara.jpg?itok=5F1OVaDH" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/6-CfZR-KTUwuSA3Gn2qbZDO_YFY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/fab_conclui_lancamento_comercial_em_alcantara.jpg?itok=5F1OVaDH" medium="image" />
-      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Geral</category>
     </item>
   </channel>
 </rss>
