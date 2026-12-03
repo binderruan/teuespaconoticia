@@ -5,13 +5,22 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Thu, 03 Dec 2026 03:01:47 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:01:26 GMT</lastBuildDate>
     <item>
       <title>Maior vencedora, Rebeca Andrade é penta no Prêmio Brasil Olímpico</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-03-maior-vencedora-rebeca-058ef00ba3.html</link>
       <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-03-maior-vencedora-rebeca-058ef00ba3.html</guid>
       <enclosure url="https://imagens.ebc.com.br/frhububNEXBAyBOMjPIoaMpW9VU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/02/premio_brasil_olimpico.jpg?itok=6yuflBJw" type="image/jpeg" length="0" />
       <media:content url="https://imagens.ebc.com.br/frhububNEXBAyBOMjPIoaMpW9VU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/02/premio_brasil_olimpico.jpg?itok=6yuflBJw" medium="image" />
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Esportes</category>
+    </item>
+    <item>
+      <title>Brasileirão: Inter é rebaixado e Botafogo cai pela quarta vez</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-03-brasileirao-inter-e-re-1fe18b0624.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-03-brasileirao-inter-e-re-1fe18b0624.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/10pVQQygTOuTKX-p9f6bYS4y_Sk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/03/intercruzeirocrismottareuters.jpg?itok=upKOiBDA" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/10pVQQygTOuTKX-p9f6bYS4y_Sk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/03/intercruzeirocrismottareuters.jpg?itok=upKOiBDA" medium="image" />
       <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
       <category>Esportes</category>
     </item>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/lQLiKnpGyZng2C-NSSxvRdxhWHU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/pzzb1795.jpg?itok=92jrRONO" medium="image" />
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>Educação</category>
-    </item>
-    <item>
-      <title>Justiça mantém prisão preventiva do atacante David Corrêa, do Vasco</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-justica-mantem-prisao-a7e6e1eb12.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-justica-mantem-prisao-a7e6e1eb12.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/ihZKDxjfxtNl54UfYXgtQq45bik=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/26/davidvasco.jpg?itok=cVlmQlLh" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/ihZKDxjfxtNl54UfYXgtQq45bik=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/26/davidvasco.jpg?itok=cVlmQlLh" medium="image" />
-      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Justiça</category>
     </item>
   </channel>
 </rss>
