@@ -643,67 +643,91 @@ let paginaAtual = 1;
 const porPagina = 10;
 let todasNoticias = [];
 
-async function carregarTodasNoticias() {
+async function buscarMetadadosNoticia(nome) {
+  try {
+    const resposta = await fetch("/noticias/" + encodeURIComponent(nome));
+    if (!resposta.ok) return null;
 
-  const lista = await fetch("/noticias/posts.json").then(r => r.json());
+    const md = await resposta.text();
+    const { data } = parseFrontmatter(md);
 
-  todasNoticias = [];
-
-  for (const nome of lista) {
-    const md = await fetch("/noticias/" + nome).then(r => r.text());
-
-    const tituloMatch = md.match(/^title:\s*(.*)(?:\r?\n\s+(.*))?/m);
-    let titulo = "Sem título";
-    if (tituloMatch) {
-      titulo = ((tituloMatch[1] || "") + " " + (tituloMatch[2] || ""))
-        .replace(/\s+/g, " ")
-        .trim();
-    }
-
-    const dataMatch = md.match(/^date:\s*(.*)$/m);
-    const data = dataMatch ? dataMatch[1].trim() : "";
-
-    const imgMatch = md.match(/^thumbnail:\s*(.*)$/m);
-    const imagem = imgMatch ? imgMatch[1].trim() : "images/logo.png";
-
-    todasNoticias.push({ nome, titulo, data, imagem });
+    return {
+      nome,
+      titulo: (data.title || "Sem título").trim(),
+      data: (data.date || "").trim(),
+      imagem: data.thumbnail ? normalizarUrlImagem(data.thumbnail.trim()) : "images/logo.png"
+    };
+  } catch (erro) {
+    console.warn("Não foi possível carregar a notícia:", nome, erro);
+    return null;
   }
+}
 
-  // ordenar por data
-  todasNoticias.sort((a, b) => {
-    const da = new Date(a.data.split("/").reverse().join("-"));
-    const db = new Date(b.data.split("/").reverse().join("-"));
-    return db - da;
-  });
+async function carregarTodasNoticias() {
+  const container = document.getElementById("lista-todas-noticias");
+  container.innerHTML = '<div class="col-12 text-center py-4">Carregando notícias...</div>';
 
-  renderizarPagina();
+  try {
+    const resposta = await fetch("/noticias/posts.json");
+    if (!resposta.ok) throw new Error("Não foi possível carregar a lista de notícias.");
+
+    const lista = await resposta.json();
+    const resultados = new Array(lista.length);
+    let proximo = 0;
+
+    // Limita as requisições simultâneas para não sobrecarregar o navegador ou o GitHub.
+    const trabalhadores = Array.from({ length: 12 }, async () => {
+      while (true) {
+        const indice = proximo++;
+        if (indice >= lista.length) return;
+        resultados[indice] = await buscarMetadadosNoticia(lista[indice]);
+      }
+    });
+
+    await Promise.all(trabalhadores);
+    todasNoticias = resultados.filter(Boolean);
+
+    todasNoticias.sort((a, b) => {
+      const converter = valor => {
+        const partes = valor.split("/");
+        if (partes.length !== 3) return 0;
+        return new Date(Number(partes[2]), Number(partes[1]) - 1, Number(partes[0])).getTime();
+      };
+      return converter(b.data) - converter(a.data);
+    });
+
+    paginaAtual = 1;
+    renderizarPagina();
+  } catch (erro) {
+    console.error(erro);
+    container.innerHTML = '<div class="col-12 text-center py-4">Não foi possível carregar as notícias. Tente novamente.</div>';
+  }
 }
 
 function renderizarPagina() {
-
   const container = document.getElementById("lista-todas-noticias");
-
   const inicio = (paginaAtual - 1) * porPagina;
-  const fim = inicio + porPagina;
-
-  const paginaNoticias = todasNoticias.slice(inicio, fim);
+  const paginaNoticias = todasNoticias.slice(inicio, inicio + porPagina);
 
   container.innerHTML = "";
 
   for (const n of paginaNoticias) {
-    container.innerHTML += `
-      <div class="col-lg-4 mb-4 d-inline-flex">
-        <div class="card m-2 videos h-100">
-          <img src="${n.imagem}" class="card-img-top img-fluid">
-          <div class="card-block">
-            <h4 class="card-nome">${n.titulo}</h4>
-          </div>
-          <div class="card-body data">
-            <a href="/noticia.html?post=${n.nome}" class="btn btn-primary btn-sm mtn">» Leia mais...</a>
-          </div>
+    const card = document.createElement("div");
+    card.className = "col-lg-4 mb-4 d-inline-flex";
+    card.innerHTML = `
+      <div class="card m-2 videos h-100">
+        <img src="${n.imagem}" class="card-img-top img-fluid" alt="" loading="lazy" decoding="async">
+        <div class="card-block">
+          <h4 class="card-nome"></h4>
+        </div>
+        <div class="card-body data">
+          <a class="btn btn-primary btn-sm mtn">» Leia mais...</a>
         </div>
       </div>
     `;
+    card.querySelector(".card-nome").textContent = n.titulo;
+    card.querySelector("a").href = "/noticia.html?post=" + encodeURIComponent(n.nome);
+    container.appendChild(card);
   }
 
   atualizarControles();
@@ -711,26 +735,27 @@ function renderizarPagina() {
 
 function atualizarControles() {
   const totalPaginas = Math.ceil(todasNoticias.length / porPagina);
-
   document.getElementById("pagina-info").innerText =
-    `Página ${paginaAtual} de ${totalPaginas}`;
+    totalPaginas ? `Página ${paginaAtual} de ${totalPaginas}` : "Nenhuma notícia encontrada";
 
-  document.getElementById("btn-anterior").disabled = paginaAtual === 1;
-  document.getElementById("btn-proximo").disabled = paginaAtual === totalPaginas;
+  document.getElementById("btn-anterior").disabled = paginaAtual <= 1;
+  document.getElementById("btn-proximo").disabled = paginaAtual >= totalPaginas;
 }
 
-// eventos
 document.getElementById("btn-anterior").addEventListener("click", () => {
-  paginaAtual--;
-  renderizarPagina();
+  if (paginaAtual > 1) {
+    paginaAtual--;
+    renderizarPagina();
+  }
 });
 
 document.getElementById("btn-proximo").addEventListener("click", () => {
-  paginaAtual++;
-  renderizarPagina();
+  if (paginaAtual < Math.ceil(todasNoticias.length / porPagina)) {
+    paginaAtual++;
+    renderizarPagina();
+  }
 });
 
-// iniciar
 carregarTodasNoticias();
 </script>
 
