@@ -198,22 +198,22 @@
                         <div class="carousel slide" data-ride="carousel">
                             <div class="carousel-inner">
                                 <div class="carousel-item active">
-                                    <img class="d-block w-100" src="images/clients/banner5.png" alt="First slide">
+                                    <img class="d-block w-100" src="images/clients/banner5.png" alt="Banner de patrocinador" fetchpriority="high" decoding="async">
                                 </div>
                                 <div class="carousel-item">
-                                    <img class="d-block w-100" src="images/clients/banner4.png" alt="Second slide">
+                                    <img class="d-block w-100" src="images/clients/banner4.png" alt="Banner de patrocinador" loading="lazy" decoding="async">
                                 </div>
                                 <div class="carousel-item">
-                                    <img class="d-block w-100" src="images/clients/banner2.png" alt="Second slide">
+                                    <img class="d-block w-100" src="images/clients/banner2.png" alt="Banner de patrocinador" loading="lazy" decoding="async">
                                 </div>
                                 <div class="carousel-item">
-                                    <img class="d-block w-100" src="images/clients/banner.png" alt="Second slide">
+                                    <img class="d-block w-100" src="images/clients/banner.png" alt="Banner de patrocinador" loading="lazy" decoding="async">
                                 </div>
                                 <div class="carousel-item">
-                                    <img class="d-block w-100" src="images/clients/banner3.png" alt="Second slide">
+                                    <img class="d-block w-100" src="images/clients/banner3.png" alt="Banner de patrocinador" loading="lazy" decoding="async">
                                 </div>
                                 <div class="carousel-item">
-                                    <img class="d-block w-100" src="images/clients/banner1.png" alt="Second slide">
+                                    <img class="d-block w-100" src="images/clients/banner1.png" alt="Banner de patrocinador" loading="lazy" decoding="async">
                                 </div>
                             </div>
                         </div>
@@ -238,11 +238,11 @@
   <div class="col-sm-4 sing-sbar">
     <ul class="nav nav-pills mb-3 mt-2">
       <li class="nav-item ml-2">
-        <img src="images/clients/1.png" class="img-fluid">
-        <img src="images/clients/2.png" class="img-fluid">
-        <img src="images/clients/3.png" class="img-fluid">
-        <img src="images/clients/4.png" class="img-fluid">
-        <img src="images/clients/5.png" class="img-fluid">
+        <img src="images/clients/1.png" class="img-fluid" loading="lazy" decoding="async" alt="Patrocinador">
+        <img src="images/clients/2.png" class="img-fluid" loading="lazy" decoding="async" alt="Patrocinador">
+        <img src="images/clients/3.png" class="img-fluid" loading="lazy" decoding="async" alt="Patrocinador">
+        <img src="images/clients/4.png" class="img-fluid" loading="lazy" decoding="async" alt="Patrocinador">
+        <img src="images/clients/5.png" class="img-fluid" loading="lazy" decoding="async" alt="Patrocinador">
       </li>
     </ul>
   </div>
@@ -375,26 +375,24 @@
 
                 <!-- Optional JavaScript -->
                 <!-- jQuery first, then Popper.js, then Bootstrap JS -->
-                <script src="./teuespaco/jquery.js(1).download"></script>
                 <script src="./teuespaco/popper.js.download"></script>
                 <script src="./teuespaco/bootstrap.js.download"></script>
 <script>
-fetch("/programacao.json")
-  .then(res => res.json())
-  .then(data => {
+(async function carregarProgramacao() {
+  const container = document.getElementById("programacao");
+  container.innerHTML = '<p>Carregando programação...</p>';
 
-    const container = document.getElementById("programacao");
+  try {
+    const resposta = await fetch("/programacao.json");
+    if (!resposta.ok) throw new Error("Falha ao carregar programacao.json");
+    const data = await resposta.json();
     const grupos = {};
 
-    // 🔥 NORMALIZA OS DIAS (aceita qualquer jeito escrito)
     function normalizarDias(texto) {
       if (!texto) return ["outros"];
-
       const t = texto.toLowerCase();
       const dias = [];
-
       if (t.includes("diariamente")) return ["diariamente"];
-
       if (t.includes("seg")) dias.push("segunda");
       if (t.includes("ter")) dias.push("terça");
       if (t.includes("qua")) dias.push("quarta");
@@ -402,78 +400,63 @@ fetch("/programacao.json")
       if (t.includes("sex")) dias.push("sexta");
       if (t.includes("sáb") || t.includes("sab")) dias.push("sábado");
       if (t.includes("dom")) dias.push("domingo");
-
-      if (dias.length === 0) dias.push("outros");
-
-      return dias;
+      return dias.length ? dias : ["outros"];
     }
 
-    // 🔁 AGRUPA POR DIA
-    data.forEach(item => {
-      const dias = normalizarDias(item.dias);
+    function extrairHora(horario) {
+      const match = (horario || "").match(/(\d{1,2}):(\d{2})/);
+      return match ? Number(match[1]) * 60 + Number(match[2]) : 9999;
+    }
 
-      dias.forEach(dia => {
-        if (!grupos[dia]) grupos[dia] = [];
-        grupos[dia].push(item);
+    data.forEach(item => {
+      normalizarDias(item.dias).forEach(dia => {
+        (grupos[dia] ||= []).push(item);
       });
     });
 
-    // 📅 ORDEM CERTA
-    const ordemDias = [
-      "diariamente",
-      "segunda",
-      "terça",
-      "quarta",
-      "quinta",
-      "sexta",
-      "sábado",
-      "domingo",
-      "outros"
-    ];
+    const ordemDias = ["diariamente", "segunda", "terça", "quarta", "quinta", "sexta", "sábado", "domingo", "outros"];
+    const fragmento = document.createDocumentFragment();
 
-    // 🧠 ORDENA POR HORÁRIO
-    function extrairHora(horario) {
-      if (!horario) return 9999;
-      const match = horario.match(/(\d{1,2}):(\d{2})/);
-      if (!match) return 9999;
-      return parseInt(match[1]) * 60 + parseInt(match[2]);
-    }
-
-    container.innerHTML = "";
-
-    // 🖥️ EXIBE NA TELA
     ordemDias.forEach(dia => {
-      if (grupos[dia]) {
+      if (!grupos[dia]) return;
+      grupos[dia].sort((a, b) => extrairHora(a.horario) - extrairHora(b.horario));
 
-        grupos[dia].sort((a, b) => extrairHora(a.horario) - extrairHora(b.horario));
+      const titulo = document.createElement("h2");
+      titulo.textContent = dia === "outros" ? "OUTROS / NÃO INFORMADO" : dia.toUpperCase();
+      fragmento.appendChild(titulo);
 
-        const titulo = document.createElement("h2");
-        titulo.innerText = dia === "outros"
-          ? "OUTROS / NÃO INFORMADO"
-          : dia.toUpperCase();
+      grupos[dia].forEach(item => {
+        const programa = document.createElement("div");
+        programa.className = "program";
 
-        container.appendChild(titulo);
+        const imagem = document.createElement("img");
+        imagem.src = item.image || "images/logo.png";
+        imagem.alt = item.title || "Programa da rádio";
+        imagem.loading = "lazy";
+        imagem.decoding = "async";
 
-        grupos[dia].forEach(item => {
-          container.innerHTML += `
-            <div class="program">
-              <img src="${item.image}" alt="${item.title}">
-              <div class="program-info">
-                <h2>${item.title}</h2>
-                <p>${item.dias || "Não informado"}</p>
-                <p>Horário: ${item.horario || "Não informado"}</p>
-              </div>
-            </div>
-          `;
-        });
+        const info = document.createElement("div");
+        info.className = "program-info";
 
-      }
+        const nome = document.createElement("h2");
+        nome.textContent = item.title || "Programa";
+        const dias = document.createElement("p");
+        dias.textContent = item.dias || "Não informado";
+        const horario = document.createElement("p");
+        horario.textContent = "Horário: " + (item.horario || "Não informado");
+
+        info.append(nome, dias, horario);
+        programa.append(imagem, info);
+        fragmento.appendChild(programa);
+      });
     });
 
-  })
-  .catch(err => {
-    console.error("Erro ao carregar programação:", err);
-  });
+    container.replaceChildren(fragmento);
+  } catch (erro) {
+    console.error("Erro ao carregar programação:", erro);
+    container.innerHTML = "<p>Não foi possível carregar a programação. Tente novamente mais tarde.</p>";
+  }
+})();
 </script>
 
         </body>
