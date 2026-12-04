@@ -464,7 +464,7 @@
     function createStreamItem(station, index, currentStation, callback) {
         const $button = document.createElement("button");
         $button.classList.add("station");
-        $button.innerHTML = `<img class="station-img" src="${station.album}" alt="station" height="160" width="160">`;
+        $button.innerHTML = `<img class="station-img" src="${station.album}" alt="station" height="160" width="160" loading="lazy" decoding="async">`;
         $button.dataset.index = index;
         $button.dataset.hash = station.hash;
         if (currentStation.stream_url === station.stream_url) {
