@@ -479,6 +479,22 @@
             text-align:left !important;
             white-space:normal !important;
           }
+
+          /* Reduz artwork para evitar sobreposição no player */
+          .player-artwork {
+            width:min(68vw,340px) !important;
+            max-width:340px !important;
+            flex:0 1 340px !important;
+            margin-left:auto !important;
+            margin-right:auto !important;
+          }
+          @media (max-width:767px) {
+            .player-artwork {
+              width:min(76vw,290px) !important;
+              max-width:290px !important;
+              flex-basis:290px !important;
+            }
+          }
         </style>
     </head>
     <body class="preload">
