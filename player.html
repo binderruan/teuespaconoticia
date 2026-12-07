@@ -179,57 +179,69 @@
           @media(max-width:480px){.site-player-header .header-wrapper{width:calc(100% - 24px)}.site-player-header .toggle-options .btn{font-size:12px;padding:8px}.site-player-nav{gap:2px}.site-player-nav a{font-size:12px;padding:8px}}
         </style>
     
-        /* Ajustes mobile: remove a faixa vazia do cabeçalho e centraliza o player */
-        @media (max-width: 767px) {
-          html, body { width:100%; height:100%; overflow:hidden; }
-          .app { width:100%; height:100vh; height:100dvh; min-height:100svh; }
-          .site-player-header { display:none !important; }
-          .player.song-now {
-            position:fixed;
-            inset:0;
-            padding:16px 18px calc(22px + env(safe-area-inset-bottom)) !important;
-            overflow-y:auto;
-            display:flex;
-            align-items:center;
-            justify-content:center;
+        <style id="player-mobile-fix">
+          @media (max-width: 767px) {
+            html, body { width:100%; min-height:100%; overflow:hidden; }
+            .app { width:100%; height:100vh; height:100dvh; min-height:100svh; overflow:hidden; }
+            .site-player-header { display:none !important; }
+            .player.song-now {
+              position:fixed;
+              inset:0;
+              height:100vh;
+              height:100dvh;
+              box-sizing:border-box;
+              padding:18px 18px calc(20px + env(safe-area-inset-bottom)) !important;
+              overflow-y:auto;
+              display:flex;
+              flex-direction:column;
+              align-items:center;
+              justify-content:center;
+            }
+            .player.song-now .player-wrapper {
+              width:100%;
+              max-width:520px;
+              margin:auto 0;
+              padding:0;
+            }
+            .player-cover {
+              width:100%;
+              gap:14px !important;
+            }
+            .player-cover-title {
+              width:100%;
+              padding:0 4px;
+              flex:0 0 auto;
+            }
+            .player-cover-title .station-description {
+              font-size:clamp(17px,4.5vw,22px) !important;
+              line-height:1.25;
+            }
+            .player-cover-title .station-name {
+              font-size:clamp(21px,5.4vw,28px) !important;
+              line-height:1.2;
+            }
+            .player-artwork {
+              width:min(82vw,390px);
+              max-width:390px;
+              flex:0 0 auto;
+              margin:0 auto;
+              aspect-ratio:1/1;
+            }
+            .player-controller {
+              margin-top:4px;
+              justify-content:center;
+              gap:clamp(22px,7vw,42px);
+              flex:0 0 auto;
+            }
+            .player-button-play { flex:0 0 auto; }
+            .mobile-menu { display:none !important; }
           }
-          .player.song-now .player-wrapper {
-            width:100%;
-            margin:auto 0;
-            padding:0;
+          @media (max-width:380px) {
+            .player.song-now { padding:12px 14px calc(16px + env(safe-area-inset-bottom)) !important; }
+            .player-cover { gap:10px !important; }
+            .player-artwork { width:min(78vw,340px); }
           }
-          .player-cover {
-            width:100%;
-            gap:14px !important;
-          }
-          .player-cover-title { width:100%; padding:0 4px; }
-          .player-cover-title .station-description {
-            font-size:clamp(17px,4.5vw,22px) !important;
-            line-height:1.25;
-          }
-          .player-cover-title .station-name {
-            font-size:clamp(21px,5.4vw,28px) !important;
-            line-height:1.2;
-          }
-          .player-artwork {
-            width:min(82vw,390px);
-            max-width:390px;
-            flex:0 0 auto;
-            margin:0 auto;
-          }
-          .player-controller {
-            margin-top:4px;
-            justify-content:center;
-            gap:clamp(22px,7vw,42px);
-          }
-          .player-button-play { flex:0 0 auto; }
-        }
-        @media (max-width:380px) {
-          .player.song-now { padding:12px 14px calc(16px + env(safe-area-inset-bottom)) !important; }
-          .player-cover { gap:10px !important; }
-          .player-artwork { width:min(78vw,340px); }
-        }
-
+        </style>
     </head>
     <body class="preload">
         <div class="app">
