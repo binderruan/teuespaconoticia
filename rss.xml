@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Fri, 04 Dec 2026 15:03:19 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:05:30 GMT</lastBuildDate>
+    <item>
+      <title>Mercado eleva previsão da inflação para 5,18% em 2026</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-07-mercado-eleva-previsao-f88882708a.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-07-mercado-eleva-previsao-f88882708a.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/5ACOjU0BmGT_Z-dyrOe8MeNxubI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/economia_1609210412_0.jpg?itok=pEt_terf" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/5ACOjU0BmGT_Z-dyrOe8MeNxubI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/economia_1609210412_0.jpg?itok=pEt_terf" medium="image" />
+      <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Economia</category>
+    </item>
     <item>
       <title>Polícia Civil de Santa Cecília procura dois suspeitos e pede ajuda da população</title>
       <link>https://teuespaco.com.br/materia-policia-civil-de-santa-cecilia-procura-dois-susp-e1bf6ce386.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/4_QRSKYg50xT_eStk6Ty7jPgd0Q=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/matias_barbosa_mg_decreta_situacao_de_emergencia_e_suspende_aulas.jpg?itok=7mjPa6IV" medium="image" />
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>Meio Ambiente</category>
-    </item>
-    <item>
-      <title>Lula participa de corrida do MEC em Brasília</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-lula-participa-de-corr-5719eca9f4.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-lula-participa-de-corr-5719eca9f4.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/E-tyVL-yHclNCiEjYYBvGz8CBRc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/pzzb1764.jpg?itok=Xttt5bIG" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/E-tyVL-yHclNCiEjYYBvGz8CBRc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/pzzb1764.jpg?itok=Xttt5bIG" medium="image" />
-      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Educação</category>
     </item>
   </channel>
 </rss>
