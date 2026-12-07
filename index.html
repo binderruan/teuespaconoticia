@@ -1,7 +1,39 @@
 <!doctype html>
-<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Rádio e Jornal Teu Espaço — notícias de Canoinhas, região, Santa Catarina e Brasil."><meta property="og:title" content="Rádio e Jornal Teu Espaço"><meta property="og:image" content="images/clients/bannernews.png"><title>Rádio e Jornal Teu Espaço | Notícias da nossa região</title><link rel="icon" href="/images/logo.png"><link rel="stylesheet" href="/teuespaco/novo-layout.css"></head>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Rádio e Jornal Teu Espaço — notícias de Canoinhas, região, Santa Catarina e Brasil."><meta property="og:title" content="Rádio e Jornal Teu Espaço"><meta property="og:image" content="images/clients/bannernews.png"><title>Rádio e Jornal Teu Espaço | Notícias da nossa região</title><link rel="icon" href="/images/logo.png"><link rel="stylesheet" href="/teuespaco/novo-layout.css">
+<style id="christmas-carousel-styles">
+.christmas-carousel{margin:28px 0 34px;padding:clamp(18px,3vw,30px);border-radius:22px;background:linear-gradient(135deg,#102c24 0%,#174b38 48%,#0d2b24 100%);color:#fff;position:relative;overflow:hidden}
+.christmas-carousel:before,.christmas-carousel:after{content:"✦";position:absolute;color:#e9c878;opacity:.35;font-size:34px;pointer-events:none}
+.christmas-carousel:before{top:14px;left:20px}.christmas-carousel:after{right:24px;bottom:12px}
+.christmas-carousel-head{text-align:center;margin:0 auto 18px;position:relative;z-index:1}
+.christmas-carousel-head .eyebrow{display:inline-block;color:#f3d58b;font-size:.72rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;margin-bottom:7px}
+.christmas-carousel-head h2{margin:0;color:#fff;font-family:Georgia,serif;font-size:clamp(1.55rem,3vw,2.15rem)}
+.christmas-carousel-head p{margin:7px 0 0;color:#e2eee6;font-size:.94rem}
+.christmas-carousel-stage{position:relative;display:flex;align-items:center;justify-content:center;gap:14px;z-index:1}
+.christmas-carousel-frame{width:min(100%,430px);height:clamp(340px,58vw,590px);display:flex;align-items:center;justify-content:center}
+.christmas-carousel-image{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;border-radius:14px;box-shadow:0 18px 42px #0007}
+.christmas-carousel-arrow{flex:0 0 42px;width:42px;height:42px;border:1px solid #ffffff65;border-radius:50%;background:#ffffff18;color:#fff;font-size:25px;line-height:1;cursor:pointer;display:grid;place-items:center;transition:background .2s,transform .2s}
+.christmas-carousel-arrow:hover{background:#ffffff35;transform:scale(1.06)}
+.christmas-carousel-dots{display:flex;justify-content:center;gap:9px;margin:17px 0 0;position:relative;z-index:1}
+.christmas-carousel-dot{width:9px;height:9px;padding:0;border:0;border-radius:50%;background:#ffffff70;cursor:pointer;transition:all .2s}
+.christmas-carousel-dot[aria-current=true]{width:25px;border-radius:8px;background:#f3d58b}
+.christmas-carousel-count{text-align:center;color:#dce9df;font-size:.78rem;margin-top:9px;position:relative;z-index:1}
+@media(max-width:600px){.christmas-carousel{margin:20px 0 26px;padding:18px 10px;border-radius:16px}.christmas-carousel-stage{gap:7px}.christmas-carousel-frame{height:min(118vw,530px);width:calc(100% - 94px)}.christmas-carousel-arrow{flex-basis:34px;width:34px;height:34px;font-size:21px}.christmas-carousel-image{border-radius:10px}}
+@media(prefers-reduced-motion:reduce){.christmas-carousel-arrow,.christmas-carousel-dot{transition:none}}
+</style>
+</head>
 <body><header class="site-header"><div class="topbar"><a class="brand" href="/"><img src="/images/logo.png" alt="Rádio e Jornal Teu Espaço"></a><div class="tagline"><strong>A rádio feita para você</strong></div><div class="social"><a href="https://www.facebook.com/teuespaconoticias" aria-label="Facebook">f</a><a href="https://www.instagram.com/teuespaconoticia/" aria-label="Instagram">◎</a><a href="https://www.youtube.com/" aria-label="YouTube">▶</a></div><form class="search" id="search-form"><input id="search-input" placeholder="Buscar notícias..." aria-label="Buscar notícias"><button aria-label="Buscar">⌕</button></form><button class="mobile-toggle" id="menu-toggle" aria-label="Abrir menu">☰</button></div><div class="nav-wrap"><nav class="nav" id="main-nav"><a class="active" href="/">⌂ Início</a><a href="/noticias">Notícias⌄</a><a href="/edicoes-impressas">Edições Digitais</a><a href="/player">◉ Rádio Ao Vivo</a><a href="/programacao">▦ Programação</a><a href="/sobre">Sobre</a><a href="#contato">Contato</a><span class="date" id="today"></span></nav></div></header>
 <main class="wrap"><section class="radio-bar"><span class="live-mark">◉</span><div class="live-title"><small>AO VIVO</small><strong>Rádio Teu Espaço</strong></div><button class="play-link" id="home-radio-toggle" type="button" aria-label="Reproduzir Rádio Teu Espaço" aria-pressed="false"><span class="play-icon" aria-hidden="true">▶</span></button><audio id="home-radio-audio" preload="none" src="https://stm10.voxhd.com.br:8148/stream"></audio><span class="radio-status" id="home-radio-status" role="status" aria-live="polite">Clique para ouvir ao vivo</span><div class="wave">∿∿∿∿∿∿</div><div class="radio-copy">Ouça agora a nossa programação direto de Canoinhas/SC.</div><a class="schedule-link" href="/programacao"><span>♫</span><div>Programação de hoje<br><small>Confira os programas e horários.</small></div>➜</a></section>
+
+<section class="christmas-carousel" id="christmas-carousel" aria-label="Mensagens de Natal">
+  <div class="christmas-carousel-head"><span class="eyebrow">Uma mensagem especial</span><h2>O Teu Espaço deseja a você um Feliz Natal!</h2><p>Confira as mensagens dos nossos parceiros e amigos.</p></div>
+  <div class="christmas-carousel-stage">
+    <button class="christmas-carousel-arrow" id="christmas-prev" type="button" aria-label="Mensagem anterior">‹</button>
+    <div class="christmas-carousel-frame"><img class="christmas-carousel-image" id="christmas-image" src="/images/clients/16.png" alt="Mensagem de Natal 1 de 7" fetchpriority="high"></div>
+    <button class="christmas-carousel-arrow" id="christmas-next" type="button" aria-label="Próxima mensagem">›</button>
+  </div>
+  <div class="christmas-carousel-dots" id="christmas-dots" aria-label="Selecionar mensagem"></div>
+  <div class="christmas-carousel-count" id="christmas-count" aria-live="polite">1 de 7</div>
+</section>
 <section class="section-grid"><article class="hero"><a id="hero-link" href="/noticias"><img id="hero-img" src="/images/clients/bannernews.png" alt="Destaque de notícias"><div class="hero-content"><span class="tag" id="hero-tag">REGIÃO</span><h1 id="hero-title">Acompanhe as notícias da nossa região</h1><p id="hero-desc">Informação com credibilidade e proximidade.</p><div class="meta">▦ <time id="hero-date"></time></div><span class="read-more">Ler matéria →</span></div></a></article><div class="side-news" id="side-news"><p class="empty">Carregando notícias...</p></div></section>
 <nav class="category-strip" aria-label="Categorias"><a class="category" href="/noticias?categoria=Região"><b>⌖</b><span>Região<small>Notícias locais</small></span></a><a class="category" href="/noticias?categoria=Santa Catarina"><b>◈</b><span>Santa Catarina<small>O que acontece no estado</small></span></a><a class="category" href="/noticias?categoria=Brasil"><b>◉</b><span>Brasil<small>Principais notícias do país</small></span></a><a class="category" href="/noticias?categoria=Esportes"><b>⚽</b><span>Esportes<small>Resultados e destaques</small></span></a><a class="category" href="/noticias"><b>♟</b><span>Geral<small>Variedades e cotidiano</small></span></a></nav>
 <section class="content-grid"><div><div class="section-heading"><h2>Últimas notícias</h2><a href="/noticias">Ver todas as notícias →</a></div><div class="news-list" id="news-list"><p class="empty">Carregando notícias...</p></div></div><aside><div class="section-heading"><h2>Edição do Jornal</h2></div><div class="edition"><a class="edition-cover" href="https://online.pubhtml5.com/knrgh/qsix/" target="_blank" rel="noopener"><img src="https://online.pubhtml5.com/knrgh/qsix/files/shot.jpg" alt="Capa da edição 77 do Jornal Teu Espaço"></a><div><h3>Edição 77</h3><p>Dezembro de 2026</p><p>Já disponível!</p><a class="read-more" href="https://online.pubhtml5.com/knrgh/qsix/" target="_blank" rel="noopener">Ler edição online ↗</a><a class="secondary" href="/edicoes-impressas">Ver edições anteriores</a></div></div></aside></section>
@@ -22,4 +54,38 @@
   })();
 </script>
 
+
+<script id="christmas-carousel-script">
+(function(){
+  const root=document.getElementById('christmas-carousel');
+  if(!root)return;
+  const images=Array.from({length:7},(_,i)=>'/images/clients/'+(i+16)+'.png');
+  const image=document.getElementById('christmas-image');
+  const dots=document.getElementById('christmas-dots');
+  const count=document.getElementById('christmas-count');
+  const previous=document.getElementById('christmas-prev');
+  const next=document.getElementById('christmas-next');
+  const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let current=0,timer=null;
+  images.forEach((src,i)=>{const preload=new Image();preload.src=src;const dot=document.createElement('button');dot.type='button';dot.className='christmas-carousel-dot';dot.setAttribute('aria-label','Mostrar mensagem '+(i+1));dot.addEventListener('click',()=>show(i,true));dots.appendChild(dot);});
+  function show(index,reset){
+    current=(index+images.length)%images.length;
+    image.src=images[current];
+    image.alt='Mensagem de Natal '+(current+1)+' de 7';
+    count.textContent=(current+1)+' de 7';
+    Array.from(dots.children).forEach((dot,i)=>dot.setAttribute('aria-current',i===current?'true':'false'));
+    if(reset)restart();
+  }
+  function stop(){if(timer){clearInterval(timer);timer=null;}}
+  function restart(){stop();if(!reduced)timer=setInterval(()=>show(current+1,false),6000);}
+  previous.addEventListener('click',()=>show(current-1,true));
+  next.addEventListener('click',()=>show(current+1,true));
+  root.addEventListener('mouseenter',stop);
+  root.addEventListener('mouseleave',restart);
+  root.addEventListener('focusin',stop);
+  root.addEventListener('focusout',restart);
+  document.addEventListener('visibilitychange',()=>document.hidden?stop():restart());
+  show(0,false);restart();
+})();
+</script>
 </body></html>
