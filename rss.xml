@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Mon, 07 Dec 2026 14:05:30 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 15:00:49 GMT</lastBuildDate>
+    <item>
+      <title>Uma em cada três localidades indígenas tem acesso à internet, diz IBGE</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-07-uma-em-cada-tres-local-f956a85e12.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-07-uma-em-cada-tres-local-f956a85e12.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/PXGLMs-W0xGWBVIjAnAC68Nt9CY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/04/18/dscf3160_1.jpg?itok=gJivEi1t" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/PXGLMs-W0xGWBVIjAnAC68Nt9CY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/04/18/dscf3160_1.jpg?itok=gJivEi1t" medium="image" />
+      <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Direitos Humanos</category>
+    </item>
     <item>
       <title>Mercado eleva previsão da inflação para 5,18% em 2026</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-07-mercado-eleva-previsao-f88882708a.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/ZknnHaJ1JX0ZFgm3I3cbvuQ5tQg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/20230622_182751.jpg?itok=QnjfS3G4" medium="image" />
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>Geral</category>
-    </item>
-    <item>
-      <title>Matias Barbosa (MG) decreta situação de emergência e suspende aulas</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-matias-barbosa-mg-decr-6a17f7f2a9.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-matias-barbosa-mg-decr-6a17f7f2a9.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/4_QRSKYg50xT_eStk6Ty7jPgd0Q=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/matias_barbosa_mg_decreta_situacao_de_emergencia_e_suspende_aulas.jpg?itok=7mjPa6IV" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/4_QRSKYg50xT_eStk6Ty7jPgd0Q=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/matias_barbosa_mg_decreta_situacao_de_emergencia_e_suspende_aulas.jpg?itok=7mjPa6IV" medium="image" />
-      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Meio Ambiente</category>
     </item>
   </channel>
 </rss>
