@@ -77,6 +77,13 @@
     "categoria": "Natal"
   },
   {
+    "nome": "teste.md",
+    "titulo": "TESTE",
+    "data": "07/12/2026",
+    "imagem": "https://rockapps.com.br/wp-content/uploads/2020/09/teste.jpg",
+    "categoria": "TESTE"
+  },
+  {
     "nome": "tempestade-e-granizo-causam-prejuízo-a-43-municípios-no-rs.md",
     "titulo": "Tempestade e granizo causam prejuízo a 43 municípios no RS",
     "data": "20/07/2026",
