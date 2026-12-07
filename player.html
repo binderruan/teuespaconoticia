@@ -4,7 +4,7 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,minimum-scale=1,viewport-fit=cover" />
-        <title>Rádio e Jornal Teu Espaço</title>
+        <title>Rádio Ao Vivo | Teu Espaço</title>
         <link rel="preconnect" href="https://fonts.googleapis.com/" />
         <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin />
         <meta name="theme-color" content="dark light" />
@@ -12,8 +12,8 @@
         <meta property="og:image:type" content="assets/default_logo.png" />
         <meta property="og:image:width" content="600" />
         <meta property="og:image:height" content="360" />
-        <meta property="og:title" content="RadioPlayer" />
-        <meta property="og:description" content="Demo code!" />
+        <meta property="og:title" content="Rádio Ao Vivo | Teu Espaço" />
+        <meta name="description" content="Ouça ao vivo a Rádio Teu Espaço. Música, informação e a programação da nossa região." />
         <link rel="shortcut icon" href="https://teuespaco.com.br/images/ico/apple-touch-icon-72.ico" type="image/x-icon" />
         <link rel="preload" href="player/css/main.min.css" as="style" />
         <link rel="stylesheet" href="player/css/main.min.css" />
@@ -159,36 +159,53 @@
 
         <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;700&amp;display=swap" rel="stylesheet" />
         <link href="https://fonts.cdnfonts.com/css/akira-expanded" rel="stylesheet" />
+    
+        <style>
+          :root{--te-gold:#f7c526}
+          body{background:#080808}
+          .site-player-header{position:relative;z-index:20;background:#050505!important;border-bottom:4px solid var(--te-gold);padding:10px 0}
+          .site-player-header .header-wrapper{width:min(1440px,calc(100% - 40px));margin:auto;align-items:center;gap:24px}
+          .site-player-header .header-logo{display:flex;align-items:center;flex:0 0 190px}
+          .site-player-header .header-logo-img{display:block;width:180px;height:66px;object-fit:contain}
+          .player-brand-slogan{color:var(--te-gold);font:800 20px Arial,sans-serif;border-left:4px solid var(--te-gold);padding:8px 0 8px 18px;line-height:1.2}
+          @media(max-width:850px){.player-brand-slogan{font-size:17px;padding-left:12px}}
+          .site-player-nav{display:flex;align-items:center;gap:6px;margin-left:auto}
+          .site-player-nav a{color:#fff;text-decoration:none;font:700 14px Arial,sans-serif;padding:12px 13px;border-radius:8px}
+          .site-player-nav a:hover{background:var(--te-gold);color:#080808}
+          .site-player-header .toggle-options{gap:8px}
+          .site-player-header .toggle-options .btn{border-radius:8px;padding:10px 12px;background:#171717;color:#fff}
+          .site-player-header .toggle-options .btn:hover{background:var(--te-gold);color:#080808}
+          @media(max-width:850px){.site-player-header .header-wrapper{flex-wrap:wrap;gap:10px}.site-player-header .header-logo{flex:1 1 140px}.site-player-header .header-logo-img{width:150px;height:54px}.site-player-nav{order:3;flex:1 0 100%;justify-content:center;flex-wrap:wrap}.site-player-nav a{padding:9px 10px;font-size:13px}.site-player-header .toggle-options{margin-left:auto}}
+          @media(max-width:480px){.site-player-header .header-wrapper{width:calc(100% - 24px)}.site-player-header .toggle-options .btn{font-size:12px;padding:8px}.site-player-nav{gap:2px}.site-player-nav a{font-size:12px;padding:8px}}
+        </style>
     </head>
     <body class="preload">
         <div class="app">
             <img src="assets/default_logo.png" alt="cover" class="player-cover-image song-cover" height="100%" width="100%" />
 
-            <header class="header">
+            <header class="header site-player-header">
                 <div class="header-wrapper flex justify-between">
-                    <a class="header-logo" href="index.html">
-                        <img class="header-logo-img" src="assets/radioplayer.svg" alt="logo" />
+                    <a class="header-logo" href="/" aria-label="Voltar ao início do Teu Espaço">
+                        <img class="header-logo-img" src="/images/logo.png" alt="Rádio e Jornal Teu Espaço" />
                     </a>
-
+                    <div class="player-brand-slogan">A rádio feita para você</div>
+                    <nav class="site-player-nav" aria-label="Navegação principal">
+                        <a href="/">Início</a>
+                        <a href="/noticias">Notícias</a>
+                        <a href="/edicoes-impressas">Edições Digitais</a>
+                        <a href="/programacao">Programação</a>
+                    </nav>
                     <div class="toggle-options flex items-start">
-                        <button class="btn" data-outside="offcanvas-history">
-                            <svg class="i i-compact-disc" viewBox="0 0 24 24">
-                                <path d="M6 12a6 6 0 0 1 6-6"></path>
-                                <circle cx="12" cy="12" r="10"></circle>
-                                <circle cx="12" cy="12" r="2"></circle>
-                            </svg>
+                        <button class="btn" data-outside="offcanvas-history" aria-label="Abrir notícias">
+                            <svg class="i i-compact-disc" viewBox="0 0 24 24"><path d="M6 12a6 6 0 0 1 6-6"></path><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="2"></circle></svg>
                             Notícias
                         </button>
-                        <button class="btn" data-outside="offcanvas-stations">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-signpost" viewBox="0 0 16 16">
-                                <path d="M7 1.414V4H2a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1h5v6h2v-6h3.532a1 1 0 0 0 .768-.36l1.933-2.32a.5.5 0 0 0 0-.64L13.3 4.36a1 1 0 0 0-.768-.36H9V1.414a1 1 0 0 0-2 0M12.532 5l1.666 2-1.666 2H2V5z"/>
-                              </svg>
-                                 Patrocinadores
-                        </button-->
-                        <button class="btn l:none" data-outside="mobile-menu">
-                            <svg class="i i-bars" viewBox="0 0 24 24">
-                                <path d="M3 6h18M3 12h18M3 18h18"></path>
-                            </svg>
+                        <button class="btn" data-outside="offcanvas-stations" aria-label="Ver apoiadores">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M7 1.414V4H2a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1h5v6h2v-6h3.532a1 1 0 0 0 .768-.36l1.933-2.32a.5.5 0 0 0 0-.64L13.3 4.36a1 1 0 0 0-.768-.36H9V1.414a1 1 0 0 0-2 0M12.532 5l1.666 2-1.666 2H2V5z"/></svg>
+                            Apoiadores
+                        </button>
+                        <button class="btn l:none" data-outside="mobile-menu" aria-label="Abrir menu">
+                            <svg class="i i-bars" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"></path></svg>
                         </button>
                     </div>
                 </div>
