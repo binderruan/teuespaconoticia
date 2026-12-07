@@ -513,88 +513,63 @@
             }
           }
 
-          /* Desktop: layout completo com rolagem e conteúdo inferior visível */
-          @media (min-width:768px) {
-            html, body {
-              width:100% !important;
-              min-height:100% !important;
-              height:auto !important;
-              overflow-x:hidden !important;
-              overflow-y:auto !important;
-            }
+          /* Layout desktop: cabeçalho no fluxo e player abaixo, sem alterar o mobile */
+          @media (min-width:992px) {
             .app {
-              position:relative !important;
-              width:100% !important;
-              min-height:100vh !important;
-              height:auto !important;
-              overflow:visible !important;
-              display:flex !important;
-              flex-direction:column !important;
+              display:flex;
+              flex-direction:column;
+              width:100%;
+              min-height:100vh;
+              height:auto;
+              overflow:hidden;
             }
-            .site-player-header {
-              position:relative !important;
-              inset:auto !important;
-              flex:0 0 auto !important;
-              width:100% !important;
-              height:auto !important;
-              min-height:0 !important;
-              z-index:50 !important;
+            .app > .header.site-player-header {
+              position:relative;
+              inset:auto;
+              flex:0 0 auto;
+              width:100%;
             }
-            .player.song-now {
-              position:relative !important;
-              inset:auto !important;
-              flex:1 0 auto !important;
-              width:100% !important;
-              height:auto !important;
-              min-height:calc(100vh - 200px) !important;
-              box-sizing:border-box !important;
-              margin:0 !important;
-              padding:30px 24px 52px !important;
-              overflow:visible !important;
-              display:flex !important;
-              flex-direction:column !important;
-              align-items:center !important;
-              justify-content:flex-start !important;
+            .app > .player.song-now {
+              position:relative;
+              inset:auto;
+              flex:1 0 auto;
+              width:100%;
+              height:auto;
+              min-height:calc(100vh - 200px);
+              padding:2.5rem 3vw 3rem;
+              overflow:visible;
+              box-sizing:border-box;
             }
             .player.song-now .player-wrapper {
-              position:relative !important;
-              z-index:10 !important;
-              width:min(100%,1080px) !important;
-              max-width:1080px !important;
-              margin:0 auto !important;
-              padding:0 !important;
+              width:100%;
+              max-width:1080px;
+              margin:0 auto;
             }
-            .player-cover {
-              position:relative !important;
-              z-index:10 !important;
-              display:flex !important;
-              flex-direction:column !important;
-              align-items:center !important;
-              justify-content:flex-start !important;
-              width:100% !important;
-              gap:22px !important;
+            .player.song-now .player-cover {
+              display:flex;
+              flex-direction:column;
+              align-items:center;
+              justify-content:flex-start;
+              width:100%;
+              gap:1.5rem;
             }
-            .player-artwork {
-              flex:0 0 auto !important;
-              margin:0 auto !important;
+            .player.song-now .player-artwork {
+              flex:0 0 auto;
+              margin:0 auto;
             }
-            .player-controller {
-              position:relative !important;
-              z-index:11 !important;
-              flex:0 0 auto !important;
-              margin:4px auto 0 !important;
+            .player.song-now .player-controller {
+              flex:0 0 auto;
+              margin:0 auto;
             }
-            .player-sponsors {
-              position:relative !important;
-              z-index:10 !important;
-              display:block !important;
-              width:min(100%,1080px) !important;
-              flex:0 0 auto !important;
-              margin:30px auto 8px !important;
+            .player.song-now .player-sponsors {
+              display:block;
+              position:relative;
+              width:100%;
+              max-width:1080px;
+              margin:2rem auto 0;
             }
-            .visualizer {
-              z-index:0 !important;
-              pointer-events:none !important;
+            .app > .visualizer {
+              pointer-events:none;
             }
           }
         </style>
