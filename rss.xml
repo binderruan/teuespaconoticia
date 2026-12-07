@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Mon, 07 Dec 2026 20:04:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 21:01:19 GMT</lastBuildDate>
     <item>
       <title>Uma em cada três localidades indígenas tem acesso à internet, diz IBGE</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-07-uma-em-cada-tres-local-f956a85e12.html</link>
@@ -14,6 +14,15 @@
       <media:content url="https://imagens.ebc.com.br/PXGLMs-W0xGWBVIjAnAC68Nt9CY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/04/18/dscf3160_1.jpg?itok=gJivEi1t" medium="image" />
       <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
       <category>Direitos Humanos</category>
+    </item>
+    <item>
+      <title>Senado pode votar projeto do preço fixo do livro na quarta-feira</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-07-senado-pode-votar-proj-df724c5abf.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-07-senado-pode-votar-proj-df724c5abf.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/zWRlHZV0c2H3mBI6bvdi4IHLMGk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/dia_do_livro_sp_rvrsa_abr_2810212701.jpg?itok=RXLhxgU1" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/zWRlHZV0c2H3mBI6bvdi4IHLMGk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/dia_do_livro_sp_rvrsa_abr_2810212701.jpg?itok=RXLhxgU1" medium="image" />
+      <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Cultura</category>
     </item>
     <item>
       <title>Mercado eleva previsão da inflação para 5,18% em 2026</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/jdV-K20OpqsYxbqw7qSQHjjzTVE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/22/img_4738.jpg?itok=SzjWq6Na" medium="image" />
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>Justiça</category>
-    </item>
-    <item>
-      <title>Mega-Sena acumula, e próximo prêmio será de R$ 88 milhões</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-mega-sena-acumula-e-pr-9746e5e47a.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-mega-sena-acumula-e-pr-9746e5e47a.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/ZknnHaJ1JX0ZFgm3I3cbvuQ5tQg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/20230622_182751.jpg?itok=QnjfS3G4" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/ZknnHaJ1JX0ZFgm3I3cbvuQ5tQg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/20230622_182751.jpg?itok=QnjfS3G4" medium="image" />
-      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Geral</category>
     </item>
   </channel>
 </rss>
