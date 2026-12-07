@@ -939,4 +939,48 @@
 })();
 
 
+    // ---- Carrossel rotativo de apoiadores no player ----
+    (function initPlayerSponsorsCarousel() {
+        const section = document.getElementById("player-sponsors-carousel");
+        if (!section) return;
+        const viewport = section.querySelector(".player-sponsors-window");
+        const track = section.querySelector(".player-sponsors-track");
+        if (!viewport || !track) return;
+
+        const cards = Array.from(track.children);
+        if (cards.length < 2) return;
+        let index = 0;
+        let timer = null;
+
+        const visibleCards = () => window.innerWidth <= 767 ? 2 : (window.innerWidth <= 1100 ? 4 : 5);
+        const maxIndex = () => Math.max(0, cards.length - visibleCards());
+        const cardStep = () => {
+            const first = cards[0];
+            const gap = parseFloat(getComputedStyle(track).gap) || 0;
+            return first.getBoundingClientRect().width + gap;
+        };
+        const render = () => {
+            if (index > maxIndex()) index = 0;
+            track.style.transform = "translate3d(" + (-index * cardStep()) + "px,0,0)";
+        };
+        const advance = () => {
+            index = index >= maxIndex() ? 0 : index + 1;
+            render();
+        };
+        const start = () => {
+            if (timer) clearInterval(timer);
+            timer = setInterval(advance, 3500);
+        };
+
+        window.addEventListener("resize", render);
+        section.addEventListener("mouseenter", () => { if (timer) clearInterval(timer); });
+        section.addEventListener("mouseleave", start);
+        section.addEventListener("touchstart", () => { if (timer) clearInterval(timer); }, { passive: true });
+        section.addEventListener("touchend", start, { passive: true });
+
+        render();
+        start();
+    })();
+
+
 })();
