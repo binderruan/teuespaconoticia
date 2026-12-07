@@ -224,8 +224,81 @@
               padding-left:11px !important;
               margin:0 !important;
             }
-            .site-player-header .site-player-nav,
-            .site-player-header .toggle-options { display:none !important; }
+            .site-player-header .site-player-nav { display:none !important; }
+            .site-player-header .toggle-options { display:flex !important; align-items:center !important; margin-left:auto !important; }
+            .site-player-header .toggle-options > button:not([data-outside="mobile-menu"]) { display:none !important; }
+            .site-player-header .toggle-options > button[data-outside="mobile-menu"] {
+              display:inline-flex !important;
+              align-items:center !important;
+              justify-content:center !important;
+              width:44px !important;
+              height:44px !important;
+              padding:0 !important;
+              color:#fff !important;
+              background:#202020 !important;
+              border:1px solid #555 !important;
+              border-radius:10px !important;
+            }
+            .site-player-header .toggle-options > button[data-outside="mobile-menu"] svg { width:24px !important; height:24px !important; }
+            .mobile-menu {
+              position:fixed !important;
+              top:66px !important;
+              left:0 !important;
+              right:0 !important;
+              bottom:0 !important;
+              width:100% !important;
+              height:calc(100dvh - 66px) !important;
+              box-sizing:border-box !important;
+              overflow-y:auto !important;
+              padding:22px 20px 30px !important;
+              background:#090909 !important;
+              z-index:900 !important;
+            }
+            .mobile-player-menu-header {
+              display:flex;
+              align-items:center;
+              justify-content:space-between;
+              padding-bottom:16px;
+              margin-bottom:12px;
+              border-bottom:1px solid #393939;
+              color:#f4c51b;
+              font-size:20px;
+              font-weight:800;
+            }
+            .mobile-player-menu-close {
+              width:40px;
+              height:40px;
+              border:1px solid #555;
+              border-radius:50%;
+              background:#202020;
+              color:#fff;
+              font-size:28px;
+              line-height:1;
+            }
+            .mobile-player-navigation {
+              display:flex;
+              flex-direction:column;
+              gap:8px;
+            }
+            .mobile-player-navigation a,
+            .mobile-player-navigation button {
+              display:flex;
+              align-items:center;
+              width:100%;
+              min-height:52px;
+              box-sizing:border-box;
+              padding:12px 14px;
+              border:1px solid #303030;
+              border-radius:10px;
+              background:#171717;
+              color:#fff;
+              text-decoration:none;
+              text-align:left;
+              font:600 16px/1.3 inherit;
+            }
+            .mobile-player-navigation a:active,
+            .mobile-player-navigation button:active { border-color:#f4c51b; color:#f4c51b; }
+            .mobile-menu .footer { margin-top:22px; }
             .player.song-now {
               position:fixed;
               top:66px !important;
@@ -426,6 +499,18 @@
             </div>
             <div class="modal-overlay"></div>
             <div class="mobile-menu" id="mobile-menu">
+                <div class="mobile-player-menu-header">
+                    <strong>Menu</strong>
+                    <button type="button" data-close aria-label="Fechar menu" class="mobile-player-menu-close">×</button>
+                </div>
+                <nav class="mobile-player-navigation" aria-label="Menu principal">
+                    <a href="/">Início</a>
+                    <a href="/noticias">Notícias</a>
+                    <a href="/edicoes-impressas">Edições Digitais</a>
+                    <a href="/programacao">Programação</a>
+                    <button type="button" data-outside="offcanvas-history">Últimas notícias</button>
+                    <button type="button" data-outside="offcanvas-stations">Apoiadores</button>
+                </nav>
                 <footer class="footer">
                     <div class="footer-wrapper column flex">
                         <div class="footer-tv"></div>
