@@ -512,6 +512,50 @@
               overflow-y:auto !important;
             }
           }
+
+          /* Desktop: cabeçalho e player em blocos separados, sem sobreposição */
+          @media (min-width:768px) {
+            .site-player-header {
+              position:relative !important;
+              top:auto !important;
+              left:auto !important;
+              right:auto !important;
+              bottom:auto !important;
+              width:100% !important;
+              height:auto !important;
+              min-height:0 !important;
+              z-index:20 !important;
+            }
+            .player.song-now {
+              position:relative !important;
+              inset:auto !important;
+              top:auto !important;
+              right:auto !important;
+              bottom:auto !important;
+              left:auto !important;
+              width:100% !important;
+              height:auto !important;
+              min-height:calc(100vh - 200px) !important;
+              box-sizing:border-box !important;
+              margin:0 !important;
+              padding:28px 24px 36px !important;
+              overflow:visible !important;
+              display:flex !important;
+              flex-direction:column !important;
+              align-items:center !important;
+              justify-content:flex-start !important;
+            }
+            .player.song-now .player-wrapper {
+              width:min(100%,1080px) !important;
+              max-width:1080px !important;
+              margin:0 auto !important;
+              padding:0 !important;
+            }
+            .player-cover {
+              width:100% !important;
+              align-items:center !important;
+            }
+          }
         </style>
     </head>
     <body class="preload">
