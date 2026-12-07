@@ -480,19 +480,36 @@
             white-space:normal !important;
           }
 
-          /* Reduz artwork para evitar sobreposição no player */
-          .player-artwork {
-            width:min(68vw,340px) !important;
-            max-width:340px !important;
-            flex:0 1 340px !important;
-            margin-left:auto !important;
-            margin-right:auto !important;
+          /* Cabeçalho no fluxo da página: nunca deve cobrir a capa do player */
+          .site-player-header {
+            position:relative !important;
+            top:auto !important;
+            left:auto !important;
+            right:auto !important;
+            width:100% !important;
+            z-index:20 !important;
           }
           @media (max-width:767px) {
-            .player-artwork {
-              width:min(76vw,290px) !important;
-              max-width:290px !important;
-              flex-basis:290px !important;
+            .site-player-header {
+              position:relative !important;
+              top:auto !important;
+              left:auto !important;
+              right:auto !important;
+              height:66px !important;
+              min-height:66px !important;
+            }
+            .player.song-now {
+              position:relative !important;
+              top:auto !important;
+              right:auto !important;
+              bottom:auto !important;
+              left:auto !important;
+              width:100% !important;
+              height:calc(100dvh - 66px) !important;
+              min-height:0 !important;
+              margin:0 !important;
+              box-sizing:border-box !important;
+              overflow-y:auto !important;
             }
           }
         </style>
