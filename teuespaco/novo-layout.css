@@ -20,10 +20,3 @@
 #home-radio-audio{display:none}
 @media(max-width:900px){.radio-bar{gap:14px;flex-wrap:wrap;padding:16px 18px}.radio-bar .wave{flex:1 1 120px}.radio-bar .radio-copy{border-left:0;padding-left:0;max-width:none}.radio-bar .schedule-link{margin-left:auto}}
 @media(max-width:560px){.radio-bar{gap:12px}.radio-bar .live-title{min-width:0;flex:1}.radio-bar .play-link{width:48px;height:48px;flex-basis:48px}.radio-bar .wave{display:none}.radio-bar .radio-status{flex:1 1 100%;max-width:none}.radio-bar .schedule-link{width:100%;margin-left:0;border-left:0;border-top:1px solid var(--gold);padding:12px 0 0}}
-
-/* Controles manuais do carrossel de patrocinadores */
-.sponsor-marquee-controls{display:flex!important;align-items:center;gap:8px;flex:0 0 auto}
-.sponsor-marquee-controls button{display:grid;place-items:center;width:40px;height:40px;padding:0;border:0;border-radius:50%;background:var(--gold,#f7c526);color:#111;font-size:29px;line-height:1;cursor:pointer;transition:transform .18s ease,filter .18s ease}
-.sponsor-marquee-controls button:hover{filter:brightness(.94);transform:scale(1.06)}
-.sponsor-marquee-controls button:focus-visible{outline:3px solid #111;outline-offset:3px}
-@media(max-width:600px){.sponsors-heading{align-items:center}.sponsor-marquee-controls{gap:6px}.sponsor-marquee-controls button{width:34px;height:34px;font-size:25px}}
