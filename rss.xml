@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Tue, 08 Dec 2026 09:01:25 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:01:39 GMT</lastBuildDate>
     <item>
       <title>Pix bate recorde e supera 330 milhões de transações em um dia</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-08-pix-bate-recorde-e-sup-2533d6b49e.html</link>
@@ -14,6 +14,15 @@
       <media:content url="https://imagens.ebc.com.br/wWDau0FcOoT_bnOAYd652LlLLxY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/20/_mg_8274.jpg?itok=XSGCF7OS" medium="image" />
       <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
       <category>Economia</category>
+    </item>
+    <item>
+      <title>Inmet publica aviso meteorológico de temporal para o Sul do país</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-08-inmet-publica-aviso-me-a361149992.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-08-inmet-publica-aviso-me-a361149992.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/WlfwqJ-CyvOj_EqSiOGz7P2oX8U=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/06/27/chuvas_no_rio_grande_do_sul01.jpg?itok=WeMjLabP" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/WlfwqJ-CyvOj_EqSiOGz7P2oX8U=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/06/27/chuvas_no_rio_grande_do_sul01.jpg?itok=WeMjLabP" medium="image" />
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Meio Ambiente</category>
     </item>
     <item>
       <title>Casarões onde viveram Portinari e Barão de Mauá desabam no Rio</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/9H6zpS3mZhkMUAjvGFGP_sFxigg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/04/09/780fa474-5854-41f4-9502-dc65d01e640a.jpeg?itok=c6rpw1AH" medium="image" />
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>Justiça</category>
-    </item>
-    <item>
-      <title>Morre Oswaldo Lopes, ex-presidente da TV Encontro das Águas</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-morre-oswaldo-lopes-ex-7ce923df0d.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-morre-oswaldo-lopes-ex-7ce923df0d.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/SNEDmvJ0wRzoKoE--m6pZ9tFPGw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/oswaldo_lopes_ex-presidente_da_tv_encontro_das_aguas.jpg?itok=AsxN0vNF" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/SNEDmvJ0wRzoKoE--m6pZ9tFPGw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/oswaldo_lopes_ex-presidente_da_tv_encontro_das_aguas.jpg?itok=AsxN0vNF" medium="image" />
-      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Geral</category>
     </item>
   </channel>
 </rss>
