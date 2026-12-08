@@ -412,6 +412,10 @@
           .player-sponsors-kicker { display:inline-block; padding:5px 11px; border-radius:8px; background:#f7c526; color:#111; font-size:12px; font-weight:800; letter-spacing:.3px; }
           .player-sponsors-heading h2 { margin:8px 0 2px; color:#fff; font-size:clamp(18px,2.4vw,25px); font-weight:800; }
           .player-sponsors-heading p { color:rgba(255,255,255,.68); font-size:13px; }
+          .player-sponsors-controls { display:flex; justify-content:flex-end; gap:8px; margin:-4px 0 10px; }
+          .player-sponsors-controls button { display:grid; place-items:center; width:36px; height:36px; padding:0; border:0; border-radius:50%; background:#f7c526; color:#111; font-size:27px; line-height:1; font-weight:700; cursor:pointer; }
+          .player-sponsors-controls button:hover { filter:brightness(.92); transform:scale(1.05); }
+          .player-sponsors-controls button:focus-visible { outline:3px solid #fff; outline-offset:3px; }
           .player-sponsors-window { width:100%; overflow:hidden; }
           .player-sponsors-track { display:flex; gap:14px; width:max-content; transition:transform .65s ease; will-change:transform; }
           .player-sponsor-card { width:170px; height:112px; flex:0 0 170px; display:flex; align-items:center; justify-content:center; padding:10px; border:1px solid rgba(255,255,255,.14); border-radius:15px; background:#fff; }
@@ -657,6 +661,10 @@
                                 <h2>Quem apoia o Teu Espaço</h2>
                                 <p>Empresas e parceiros que fortalecem a informação na nossa região.</p>
                             </div>
+                            <div class="player-sponsors-controls" aria-label="Navegação dos patrocinadores">
+                                <button type="button" class="player-sponsors-prev" aria-label="Patrocinador anterior">‹</button>
+                                <button type="button" class="player-sponsors-next" aria-label="Próximo patrocinador">›</button>
+                            </div>
                             <div class="player-sponsors-window">
                                 <div class="player-sponsors-track">
                                     <div class="player-sponsor-card"><img src="https://teuespaco.com.br/images/clients/1.png" alt="Apoiador 1" loading="lazy"></div>
@@ -762,5 +770,57 @@
                 <div class="player-social flex wrap"></div>
             </div>
         </div>
+
+        <script id="player-sponsors-navigation">
+        (function () {
+          function initPlayerSponsors() {
+            var section = document.getElementById('player-sponsors-carousel');
+            if (!section || section.dataset.navigationReady === 'true') return;
+            var viewport = section.querySelector('.player-sponsors-window');
+            var track = section.querySelector('.player-sponsors-track');
+            var prev = section.querySelector('.player-sponsors-prev');
+            var next = section.querySelector('.player-sponsors-next');
+            if (!viewport || !track || !prev || !next) return;
+            var index = 0;
+            function stepSize() {
+              var card = track.querySelector('.player-sponsor-card');
+              if (!card) return 0;
+              var style = window.getComputedStyle(track);
+              return card.getBoundingClientRect().width + (parseFloat(style.columnGap || style.gap) || 0);
+            }
+            function maxIndex() {
+              var step = stepSize();
+              if (!step) return 0;
+              return Math.max(0, Math.ceil((track.scrollWidth - viewport.clientWidth) / step));
+            }
+            function render() {
+              var max = maxIndex();
+              index = Math.min(index, max);
+              track.style.transform = 'translate3d(' + (-index * stepSize()) + 'px,0,0)';
+              prev.disabled = max === 0;
+              next.disabled = max === 0;
+              prev.setAttribute('aria-disabled', String(max === 0));
+              next.setAttribute('aria-disabled', String(max === 0));
+            }
+            prev.addEventListener('click', function () {
+              var max = maxIndex();
+              index = index <= 0 ? max : index - 1;
+              render();
+            });
+            next.addEventListener('click', function () {
+              var max = maxIndex();
+              index = index >= max ? 0 : index + 1;
+              render();
+            });
+            window.addEventListener('resize', render);
+            section.dataset.navigationReady = 'true';
+            render();
+            if ('ResizeObserver' in window) new ResizeObserver(render).observe(viewport);
+          }
+          if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initPlayerSponsors);
+          else initPlayerSponsors();
+        })();
+        </script>
+
     </body>
 </html>
