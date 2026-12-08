@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Tue, 08 Dec 2026 15:01:39 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 21:00:47 GMT</lastBuildDate>
     <item>
       <title>Pix bate recorde e supera 330 milhões de transações em um dia</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-08-pix-bate-recorde-e-sup-2533d6b49e.html</link>
@@ -23,6 +23,15 @@
       <media:content url="https://imagens.ebc.com.br/WlfwqJ-CyvOj_EqSiOGz7P2oX8U=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/06/27/chuvas_no_rio_grande_do_sul01.jpg?itok=WeMjLabP" medium="image" />
       <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
       <category>Meio Ambiente</category>
+    </item>
+    <item>
+      <title>Estudo indica que creatina não altera níveis de gordura no sangue</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-08-estudo-indica-que-crea-360a9398f7.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-08-estudo-indica-que-crea-360a9398f7.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/kv52wpFKqMtmF05l1yhoWKWwuBs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/academia_jfcrz_abr_2101220207.jpg?itok=v1kByWmJ" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/kv52wpFKqMtmF05l1yhoWKWwuBs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/academia_jfcrz_abr_2101220207.jpg?itok=v1kByWmJ" medium="image" />
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Saúde</category>
     </item>
     <item>
       <title>Casarões onde viveram Portinari e Barão de Mauá desabam no Rio</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/HuvZQYDQuS8MlSpvp-_8faNXSRo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/11/12/_d6a8930.jpg?itok=4oG_1hbt" medium="image" />
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>Economia</category>
-    </item>
-    <item>
-      <title>PF prende investigado em 11ª fase da Operação Compliance Zero</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-pf-prende-investigado-d8a010d595.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-pf-prende-investigado-d8a010d595.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/9H6zpS3mZhkMUAjvGFGP_sFxigg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/04/09/780fa474-5854-41f4-9502-dc65d01e640a.jpeg?itok=c6rpw1AH" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/9H6zpS3mZhkMUAjvGFGP_sFxigg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/04/09/780fa474-5854-41f4-9502-dc65d01e640a.jpeg?itok=c6rpw1AH" medium="image" />
-      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Justiça</category>
     </item>
   </channel>
 </rss>
