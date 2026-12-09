@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Wed, 09 Dec 2026 15:00:50 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 21:01:48 GMT</lastBuildDate>
+    <item>
+      <title>Quadrinista argentino Liniers expõe obras originais em São Paulo</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-09-quadrinista-argentino-c722568748.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-09-quadrinista-argentino-c722568748.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/_URd_XYmnnKuu9i7FDbhJWS8VGw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/09/c09-12-2026-sarah_quines_-_expo_liniers_foto_2_copy.jpg?itok=0k4xzI21" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/_URd_XYmnnKuu9i7FDbhJWS8VGw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/09/c09-12-2026-sarah_quines_-_expo_liniers_foto_2_copy.jpg?itok=0k4xzI21" medium="image" />
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Cultura</category>
+    </item>
     <item>
       <title>Prefeito de Rio Bonito (RJ) é assassinado a tiros</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-09-prefeito-de-rio-bonito-b5151c81fb.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/ZfzehCSPuyRoFGV52Iz_Uy-yWPY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/santarem_encoberta_por_densa_camada_de_fumaca.jpg?itok=Dk32D3XD" medium="image" />
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>Meio Ambiente</category>
-    </item>
-    <item>
-      <title>Rio de Janeiro registra mais de 20 mil casos de covid-19 em 2026</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-rio-de-janeiro-registr-35adab5f47.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-rio-de-janeiro-registr-35adab5f47.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/NzxtCC5-t3sxGpQu7F4O_1Kfk40=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/10/15/orientacao-da-secretaria-de-saude-e-que-todas-as-175-ubss-facam-a-testagem.-foto-tony-winston-4-2048x1343.jpg?itok=cTq3UygP" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/NzxtCC5-t3sxGpQu7F4O_1Kfk40=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/10/15/orientacao-da-secretaria-de-saude-e-que-todas-as-175-ubss-facam-a-testagem.-foto-tony-winston-4-2048x1343.jpg?itok=cTq3UygP" medium="image" />
-      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Saúde</category>
     </item>
   </channel>
 </rss>
