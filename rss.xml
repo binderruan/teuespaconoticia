@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Wed, 09 Dec 2026 03:01:30 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 09:01:34 GMT</lastBuildDate>
     <item>
       <title>Pacote fiscal: Câmara aprova urgência para PL que taxa big techs</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-09-pacote-fiscal-camara-a-0652ffaffd.html</link>
@@ -14,6 +14,15 @@
       <media:content url="https://imagens.ebc.com.br/i1WEoLH4dUMCjmEi9yZCeIHTU5M=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/03/maioridade-5_1.jpg?itok=kc_gXS8u" medium="image" />
       <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
       <category>Política</category>
+    </item>
+    <item>
+      <title>Mega-Sena acumula para R$ 7 milhões; confira os números sorteados</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-09-mega-sena-acumula-para-d21875f89c.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-09-mega-sena-acumula-para-d21875f89c.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/Lcntq6SVVsxw1t2kGIcmHY8auSQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/megasenadsc_5258.jpg?itok=KSpCRhHw" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/Lcntq6SVVsxw1t2kGIcmHY8auSQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/megasenadsc_5258.jpg?itok=KSpCRhHw" medium="image" />
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Geral</category>
     </item>
     <item>
       <title>Pix bate recorde e supera 330 milhões de transações em um dia</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/Nip4vmYAxD6bsgwVgnz45hQjg8w=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/27/recordar-tv-alcione-1986-eu-sou-o-show-02-credito-acervo-tve-rj.jpg?itok=vh5K_5o9" medium="image" />
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>Cultura</category>
-    </item>
-    <item>
-      <title>Rádio Nacional transmite Coritiba x Flamengo pelo Brasileirão</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-radio-nacional-transmi-13a7c975a3.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-radio-nacional-transmi-13a7c975a3.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/Wd28axWTcJue6--hz43Xpm3wBxg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/20/2026-08-20t010931z_1710105408_up1em8k037u34_rtrmadp_3_soccer-libertadores-fla-cru.jpg?itok=LWHtFtxv" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/Wd28axWTcJue6--hz43Xpm3wBxg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/20/2026-08-20t010931z_1710105408_up1em8k037u34_rtrmadp_3_soccer-libertadores-fla-cru.jpg?itok=LWHtFtxv" medium="image" />
-      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Esportes</category>
     </item>
   </channel>
 </rss>
