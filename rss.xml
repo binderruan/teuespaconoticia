@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Wed, 09 Dec 2026 21:01:48 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 03:01:39 GMT</lastBuildDate>
+    <item>
+      <title>Setor produtivo e centrais sindicais criticam manutenção da Taxa Selic</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-10-setor-produtivo-e-cent-901eb6b72a.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-10-setor-produtivo-e-cent-901eb6b72a.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/AbfzFSG3vlCZz5MeKu3cWN1t4Ws=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/real_moedadinheiro_jfcrz_abr_1701220045_1.jpg?itok=zk8i9xAS" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/AbfzFSG3vlCZz5MeKu3cWN1t4Ws=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/real_moedadinheiro_jfcrz_abr_1701220045_1.jpg?itok=zk8i9xAS" medium="image" />
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Economia</category>
+    </item>
     <item>
       <title>Quadrinista argentino Liniers expõe obras originais em São Paulo</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-09-quadrinista-argentino-c722568748.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/RLR33abMhgag8iMxWfeLaar4Cuc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/japao_x_brasil_-_1_-_jogo-14.jpg?itok=0wIoEKSJ" medium="image" />
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>Esportes</category>
-    </item>
-    <item>
-      <title>Santarém tem 172 casos de intoxicação por fumaça e decreta emergência</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-santarem-tem-172-casos-9849251996.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-santarem-tem-172-casos-9849251996.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/ZfzehCSPuyRoFGV52Iz_Uy-yWPY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/santarem_encoberta_por_densa_camada_de_fumaca.jpg?itok=Dk32D3XD" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/ZfzehCSPuyRoFGV52Iz_Uy-yWPY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/santarem_encoberta_por_densa_camada_de_fumaca.jpg?itok=Dk32D3XD" medium="image" />
-      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Meio Ambiente</category>
     </item>
   </channel>
 </rss>
