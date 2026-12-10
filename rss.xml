@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Thu, 10 Dec 2026 09:01:33 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 15:01:39 GMT</lastBuildDate>
     <item>
       <title>Setor produtivo e centrais sindicais criticam manutenção da Taxa Selic</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-10-setor-produtivo-e-cent-901eb6b72a.html</link>
@@ -14,6 +14,15 @@
       <media:content url="https://imagens.ebc.com.br/AbfzFSG3vlCZz5MeKu3cWN1t4Ws=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/real_moedadinheiro_jfcrz_abr_1701220045_1.jpg?itok=zk8i9xAS" medium="image" />
       <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
       <category>Economia</category>
+    </item>
+    <item>
+      <title>Polícia faz operação contra esquema de lavagem de dinheiro do tráfico</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-10-policia-faz-operacao-c-9f7bf7445e.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-10-policia-faz-operacao-c-9f7bf7445e.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/fYlp7lhVs8cjaG3ZXIYyd85nFmw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/whatsapp-image-2026-10-08-at-16-40-10_copy.jpg?itok=o9TNreys" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/fYlp7lhVs8cjaG3ZXIYyd85nFmw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/whatsapp-image-2026-10-08-at-16-40-10_copy.jpg?itok=o9TNreys" medium="image" />
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Justiça</category>
     </item>
     <item>
       <title>Câmara aprova projeto de pacote fiscal do governo</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/SU40Ff5KUFZlBnZqpB4GhIQ7NoY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/tempestade_coloca_juiz_de_fora_mg_em_alerta_maximo.jpg?itok=tbwTDqWX" medium="image" />
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>Geral</category>
-    </item>
-    <item>
-      <title>Série original Meu Pedaço do Brasil faz turismo cívico em Brasília</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-serie-original-meu-ped-6e6079429a.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-serie-original-meu-ped-6e6079429a.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/oqjzC-Qcarq6tSYFWVWdF_K6Hfg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/27/meu-pedaco-do-brasil-apresentador-bruno-barros-em-brasilia-credito-joao-borsani-tv-brasil.jpg?itok=VWj1mJ86" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/oqjzC-Qcarq6tSYFWVWdF_K6Hfg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/27/meu-pedaco-do-brasil-apresentador-bruno-barros-em-brasilia-credito-joao-borsani-tv-brasil.jpg?itok=VWj1mJ86" medium="image" />
-      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Cultura</category>
     </item>
   </channel>
 </rss>
