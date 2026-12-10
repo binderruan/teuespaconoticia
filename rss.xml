@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Thu, 10 Dec 2026 03:01:39 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:01:33 GMT</lastBuildDate>
     <item>
       <title>Setor produtivo e centrais sindicais criticam manutenção da Taxa Selic</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-10-setor-produtivo-e-cent-901eb6b72a.html</link>
@@ -14,6 +14,15 @@
       <media:content url="https://imagens.ebc.com.br/AbfzFSG3vlCZz5MeKu3cWN1t4Ws=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/real_moedadinheiro_jfcrz_abr_1701220045_1.jpg?itok=zk8i9xAS" medium="image" />
       <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
       <category>Economia</category>
+    </item>
+    <item>
+      <title>Câmara aprova projeto de pacote fiscal do governo</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-10-camara-aprova-projeto-6eb2e855a3.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-10-camara-aprova-projeto-6eb2e855a3.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/i1WEoLH4dUMCjmEi9yZCeIHTU5M=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/03/maioridade-5_1.jpg?itok=kc_gXS8u" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/i1WEoLH4dUMCjmEi9yZCeIHTU5M=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/03/maioridade-5_1.jpg?itok=kc_gXS8u" medium="image" />
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Política</category>
     </item>
     <item>
       <title>Quadrinista argentino Liniers expõe obras originais em São Paulo</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/oqjzC-Qcarq6tSYFWVWdF_K6Hfg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/27/meu-pedaco-do-brasil-apresentador-bruno-barros-em-brasilia-credito-joao-borsani-tv-brasil.jpg?itok=VWj1mJ86" medium="image" />
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>Cultura</category>
-    </item>
-    <item>
-      <title>Seleção feminina valoriza empate com Japão no 50º jogo de Arthur Elias</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-selecao-feminina-valor-26ea37fccf.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-selecao-feminina-valor-26ea37fccf.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/RLR33abMhgag8iMxWfeLaar4Cuc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/japao_x_brasil_-_1_-_jogo-14.jpg?itok=0wIoEKSJ" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/RLR33abMhgag8iMxWfeLaar4Cuc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/japao_x_brasil_-_1_-_jogo-14.jpg?itok=0wIoEKSJ" medium="image" />
-      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Esportes</category>
     </item>
   </channel>
 </rss>
