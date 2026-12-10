@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Thu, 10 Dec 2026 15:01:39 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:01:33 GMT</lastBuildDate>
     <item>
       <title>Setor produtivo e centrais sindicais criticam manutenção da Taxa Selic</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-10-setor-produtivo-e-cent-901eb6b72a.html</link>
@@ -23,6 +23,15 @@
       <media:content url="https://imagens.ebc.com.br/fYlp7lhVs8cjaG3ZXIYyd85nFmw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/whatsapp-image-2026-10-08-at-16-40-10_copy.jpg?itok=o9TNreys" medium="image" />
       <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
       <category>Justiça</category>
+    </item>
+    <item>
+      <title>MEC Livros libera retrospectiva para usuário rever leituras do ano</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-10-mec-livros-libera-retr-9adc875156.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-10-mec-livros-libera-retr-9adc875156.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/CSS5B_s_ZTPIvzV8kbjT-ktQjIY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/04/09/img_5018.jpg?itok=LE1Loj0z" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/CSS5B_s_ZTPIvzV8kbjT-ktQjIY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/04/09/img_5018.jpg?itok=LE1Loj0z" medium="image" />
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Educação</category>
     </item>
     <item>
       <title>Câmara aprova projeto de pacote fiscal do governo</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/vWbp4fhcrOf0kyloaD9I3T4ancQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/tragedia_aerea_da_chapecoense_faz_dez_anos_pra_sempre_lembrados.jpg?itok=3CogevHj" medium="image" />
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>Esportes</category>
-    </item>
-    <item>
-      <title>Tempestade coloca Juiz de Fora (MG) em alerta máximo</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-tempestade-coloca-juiz-d7261ca35e.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-29-tempestade-coloca-juiz-d7261ca35e.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/SU40Ff5KUFZlBnZqpB4GhIQ7NoY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/tempestade_coloca_juiz_de_fora_mg_em_alerta_maximo.jpg?itok=tbwTDqWX" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/SU40Ff5KUFZlBnZqpB4GhIQ7NoY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/tempestade_coloca_juiz_de_fora_mg_em_alerta_maximo.jpg?itok=tbwTDqWX" medium="image" />
-      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Geral</category>
     </item>
   </channel>
 </rss>
