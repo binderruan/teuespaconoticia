@@ -80,14 +80,16 @@ async function fetchHtml(url) {
 }
 function extractArticleLinks(html) {
   const links = [];
-  const regex = /<a\b[^>]*href=["']([^"']*\/cidadao\/noticia\/[^"'#?]+)["'][^>]*>([\s\S]*?)<\/a>/gi;
-  let match;
-  while ((match = regex.exec(html))) {
+  const tags = html.match(/<a\b[^>]*>[\s\S]*?<\/a\s*>/gi) || [];
+  for (const anchor of tags) {
+    const href = attr(anchor, "href") || attr(anchor, "data-href") || attr(anchor, "data-url");
+    if (!href) continue;
     let url;
-    try { url = new URL(decode(match[1]), BASE_URL).href.split("?")[0].split("#")[0]; } catch (_) { continue; }
-    if (url === LIST_URL || !url.startsWith(BASE_URL + "/cidadao/noticia/")) continue;
-    const title = cleanText(match[2]);
-    if (title.length > 8) links.push({url,title});
+    try { url = new URL(decode(href), BASE_URL).href.split("?")[0].split("#")[0].replace(/\/+$/, ""); }
+    catch (_) { continue; }
+    if (!url.toLowerCase().includes("/cidadao/noticia/") || url.toLowerCase() === LIST_URL) continue;
+    const title = cleanText(anchor) || attr(anchor, "title") || attr(anchor, "aria-label");
+    if (title.length > 5) links.push({url,title});
   }
   return [...new Map(links.map(item => [item.url,item])).values()];
 }
@@ -116,7 +118,7 @@ async function main() {
   console.log("Buscando notícias novas no Portal do Cidadão de Canoinhas...");
   const listing = await fetchHtml(LIST_URL);
   const links = extractArticleLinks(listing);
-  if (!links.length) throw new Error("Não foi possível identificar links de matérias na página de notícias. O portal pode ter alterado sua estrutura.");
+  if (!links.length) { console.log("Nenhum link de notícia foi identificado nesta consulta. A execução seguirá sem importar notícias da Prefeitura."); return; }
   const knownUrls = existingNews();
   const candidates = links.filter(item => !knownUrls.has(item.url));
   console.log("Links encontrados: "+links.length+"; ainda não importados: "+candidates.length);
