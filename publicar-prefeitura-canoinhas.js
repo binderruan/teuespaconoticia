@@ -150,6 +150,12 @@ async function main() {
       const body = htmlToMarkdown(bodyHtml);
       if (!title || !image || !/^https?:\/\//i.test(image)) { console.log("Ignorando matéria sem título ou foto principal: "+item.url); continue; }
       if (body.length < 180) {
+        const classNames = [...html.matchAll(/\bclass\s*=\s*["']([^"']+)["']/gi)]
+          .map(match => match[1]).filter(value => /notic|conteud|materia|article|body|texto/i.test(value)).slice(0,30);
+        const marker = html.search(/elemento-pagina-noticia|conteudo-noticia|container-pagina-base|pagina-outer/i);
+        console.log("DIAGNÓSTICO HTML: URL="+item.url+"; bytes="+Buffer.byteLength(html,"utf8")+"; title="+(html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)||[,""])[1]+"; marker="+marker+"; classes="+JSON.stringify(classNames));
+        if (marker >= 0) console.log("TRECHO HTML: "+html.slice(Math.max(0,marker-500),marker+2500).replace(/\s+/g," "));
+        else console.log("INÍCIO HTML: "+html.slice(0,1800).replace(/\s+/g," "));
         console.log("Ignorando matéria porque o conteúdo integral não foi localizado (extraídos "+body.length+" caracteres): "+title);
         continue;
       }
