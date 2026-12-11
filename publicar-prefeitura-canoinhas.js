@@ -14,8 +14,8 @@ function decode(value = "") {
     .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)));
 }
 function attr(html, name) {
-  const match = html.match(new RegExp("\\b" + name + "\\s*=\\s*([\"'])(.*?)\\1", "i"));
-  return match ? decode(match[2].trim()) : "";
+  const match = html.match(new RegExp("\\b" + name + "\\s*=\\s*(?:([\"'])(.*?)\\1|([^\\s>]+))", "i"));
+  return match ? decode((match[2] !== undefined ? match[2] : match[3]).trim()) : "";
 }
 function cleanText(value = "") {
   return decode(value.replace(/<script\b[\s\S]*?<\/script>/gi, " ")
@@ -109,7 +109,7 @@ function publicationDate(html, listingDate = "") {
   const candidates = [listingDate,meta(html,"article:published_time"),meta(html,"date"),(html.match(/(?:Publicado|Publicada|Data)\s*:?\s*(\d{2}\/\d{2}\/\d{4})(?:\s+(\d{2}:\d{2})(?::\d{2})?)?/i)||[]).slice(1).filter(Boolean).join(" ")];
   for (const value of candidates) {
     const match = String(value||"").match(/(\d{2})\/(\d{2})\/(\d{4})/);
-    if (match) return {display:match[0],timestamp:new Date(Number(match[3]),Number(match[2])-1,Number(match[1])).getTime()};
+    if (match) return {display:match[0],file:match[3]+"-"+match[2]+"-"+match[1],timestamp:new Date(Number(match[3]),Number(match[2])-1,Number(match[1])).getTime()};
     const timestamp = Date.parse(value);
     if (Number.isFinite(timestamp)) return {display:new Intl.DateTimeFormat("pt-BR",{timeZone:"America/Sao_Paulo"}).format(new Date(timestamp)),timestamp};
   }
@@ -141,13 +141,17 @@ async function main() {
         || cleanText((html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)||[,""])[1]);
       const image = meta(html,"og:image") || meta(html,"twitter:image") || item.image;
       const description = meta(html,"description") || meta(html,"og:description") || item.summary;
-      const bodyHtml = findBlockByClass(html,"elemento-pagina-noticia") || findBlockByClass(html,"conteudo-noticia")
-        || findBlockByClass(html,"pagina-outer") || findBlockByClass(html,"container-pagina-base")
+      const bodyHtml = findBlockByClass(html,"elemento-pagina-noticia")
+        || findBlockByClass(html,"conteudo-noticia")
+        || findBlockByClass(html,"pagina-outer")
+        || findBlockByClass(html,"container-pagina-base")
+        || findBlockByClass(html,"article-content")
         || (html.match(/<article\b[^>]*>([\s\S]*?)<\/article>/i)||[,""])[1] || "";
       const body = htmlToMarkdown(bodyHtml);
       if (!title || !image || !/^https?:\/\//i.test(image)) { console.log("Ignorando matéria sem título ou foto principal: "+item.url); continue; }
-      if (body.length < 80 && (!description || description === "." || description === "_")) {
-        console.log("Ignorando matéria sem conteúdo textual identificável: "+title); continue;
+      if (body.length < 180) {
+        console.log("Ignorando matéria porque o conteúdo integral não foi localizado (extraídos "+body.length+" caracteres): "+title);
+        continue;
       }
       const published = publicationDate(html,item.date);
       const ageDays = (Date.now()-published.timestamp)/86400000;
@@ -158,7 +162,7 @@ async function main() {
       const articleBody = body.length >= 80 ? body : description;
       const content = ["---","title: "+JSON.stringify(title.trim()),"date: "+published.display,
         'category: "Canoinhas"',"thumbnail: "+image.trim(),'source: "Prefeitura de Canoinhas"',
-        "source_url: "+JSON.stringify(item.url),"","",articleBody,"",
+        "source_url: "+JSON.stringify(item.url),"---","",body,"",
         "Fonte: [Prefeitura de Canoinhas]("+item.url+").",""].join("\n");
       fs.writeFileSync(filepath,content,"utf8");
       console.log("Notícia nova importada: "+filename);
