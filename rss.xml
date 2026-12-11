@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Fri, 11 Dec 2026 14:56:10 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 15:01:37 GMT</lastBuildDate>
+    <item>
+      <title>Fachin marca retomada de julgamento de ações sobre escala 5x2</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-11-fachin-marca-retomada-6f213d88fd.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-11-fachin-marca-retomada-6f213d88fd.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/CAkMlRo1nXtCNzcZ8o43w9Z5W5Y=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/02/02/abertura-stf-mc_abr_30012026-9.jpg?itok=pwBEFW-j" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/CAkMlRo1nXtCNzcZ8o43w9Z5W5Y=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/02/02/abertura-stf-mc_abr_30012026-9.jpg?itok=pwBEFW-j" medium="image" />
+      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Justiça</category>
+    </item>
     <item>
       <title>Câmara começa a analisar PEC do ajuste fiscal</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-11-camara-comeca-a-analis-d0c6e5782f.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/ZfzehCSPuyRoFGV52Iz_Uy-yWPY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/santarem_encoberta_por_densa_camada_de_fumaca.jpg?itok=Dk32D3XD" medium="image" />
       <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
       <category>Meio Ambiente</category>
-    </item>
-    <item>
-      <title>Três Barras inaugura Casa do Papai Noel e anuncia desfiles natalinos</title>
-      <link>https://teuespaco.com.br/materia-tres-barras-inaugura-casa-do-papai-noel-e-anunci-79eca2469f.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-tres-barras-inaugura-casa-do-papai-noel-e-anunci-79eca2469f.html</guid>
-      <enclosure url="https://canoinhasonline.com.br/wp-content/uploads/2026/11/PAPAI-NOEL-TRES-BARRAS.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://canoinhasonline.com.br/wp-content/uploads/2026/11/PAPAI-NOEL-TRES-BARRAS.jpg" medium="image" />
-      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Natal</category>
     </item>
   </channel>
 </rss>
