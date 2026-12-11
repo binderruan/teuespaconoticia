@@ -140,9 +140,9 @@ async function main() {
       const title = item.title || meta(html,"og:title") || meta(html,"twitter:title")
         || cleanText((html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)||[,""])[1]);
       // O Atende guarda os dados da notícia na própria tag <pagina>, em Base64.
-      const pageTag = (html.match(/<pagina\\b[^>]*>/i) || [,""])[0];
+      const pageTag = (html.match(/<pagina\b[^>]*>/i) || [,""])[0];
       let pageData = {};
-      const encodedPageData = attr(pageTag,"dados-pagina").replace(/\\s+/g,"");
+      const encodedPageData = attr(pageTag,"dados-pagina").replace(/\s+/g,"");
       if (encodedPageData) {
         try { pageData = JSON.parse(Buffer.from(encodedPageData,"base64").toString("utf8")); }
         catch (error) { console.log("Não foi possível decodificar dados-pagina: "+error.message); }
@@ -164,7 +164,7 @@ async function main() {
       if (body.length < 180) {
         // Nas páginas novas, o conteúdo integral fica no atributo content da tag <pagina>.
         // O Base64 interno usa caracteres Latin-1, conforme o charset declarado pelo portal.
-        const encodedPageContent = attr(pageTag,"content").replace(/\\s+/g,"");
+        const encodedPageContent = attr(pageTag,"content").replace(/\s+/g,"");
         if (encodedPageContent) {
           try {
             const decodedPageContent = Buffer.from(encodedPageContent,"base64").toString("latin1");
