@@ -83,9 +83,9 @@ async function fetchHtml(url) {
   catch (_) { return new TextDecoder("utf-8").decode(bytes); }
 }
 function extractNewsRecords(html) {
-  const consultaTag = (html.match(/<consulta\\b[^>]*>/i) || [,""])[0];
+  const consultaTag = (html.match(/<consulta\b[^>]*>/i) || [,""])[0];
   if (!consultaTag) throw new Error("O portal não apresentou o componente de consulta de notícias.");
-  const encoded = attr(consultaTag, "dados").replace(/\\s+/g, "");
+  const encoded = attr(consultaTag, "dados").replace(/\s+/g, "");
   if (!encoded) throw new Error("O portal apresentou a consulta, mas não trouxe o campo de dados.");
   let payload;
   try { payload = JSON.parse(Buffer.from(encoded, "base64").toString("utf8")); }
@@ -95,7 +95,7 @@ function extractNewsRecords(html) {
     const rawUrl = record.url_portal || record.url;
     if (!rawUrl || !record.titulo) return null;
     let url;
-    try { url = new URL(rawUrl, BASE_URL).href.split("?")[0].split("#")[0].replace(/\\/+$/, ""); }
+    try { url = new URL(rawUrl, BASE_URL).href.split("?")[0].split("#")[0].replace(/\/+$/, ""); }
     catch (_) { return null; }
     return {
       url, title: cleanText(record.titulo),
@@ -138,14 +138,14 @@ async function main() {
     try {
       const html = await fetchHtml(item.url);
       const title = item.title || meta(html,"og:title") || meta(html,"twitter:title")
-        || cleanText((html.match(/<h1\\b[^>]*>([\\s\\S]*?)<\\/h1>/i)||[,""])[1]);
+        || cleanText((html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)||[,""])[1]);
       const image = meta(html,"og:image") || meta(html,"twitter:image") || item.image;
       const description = meta(html,"description") || meta(html,"og:description") || item.summary;
       const bodyHtml = findBlockByClass(html,"elemento-pagina-noticia") || findBlockByClass(html,"conteudo-noticia")
         || findBlockByClass(html,"pagina-outer") || findBlockByClass(html,"container-pagina-base")
-        || (html.match(/<article\\b[^>]*>([\\s\\S]*?)<\\/article>/i)||[,""])[1] || "";
+        || (html.match(/<article\b[^>]*>([\s\S]*?)<\/article>/i)||[,""])[1] || "";
       const body = htmlToMarkdown(bodyHtml);
-      if (!title || !image || !/^https?:\\/\\//i.test(image)) { console.log("Ignorando matéria sem título ou foto principal: "+item.url); continue; }
+      if (!title || !image || !/^https?:\/\//i.test(image)) { console.log("Ignorando matéria sem título ou foto principal: "+item.url); continue; }
       if (body.length < 80 && (!description || description === "." || description === "_")) {
         console.log("Ignorando matéria sem conteúdo textual identificável: "+title); continue;
       }
@@ -159,7 +159,7 @@ async function main() {
       const content = ["---","title: "+JSON.stringify(title.trim()),"date: "+published.display,
         'category: "Canoinhas"',"thumbnail: "+image.trim(),'source: "Prefeitura de Canoinhas"',
         "source_url: "+JSON.stringify(item.url),"","",articleBody,"",
-        "Fonte: [Prefeitura de Canoinhas]("+item.url+").",""].join("\\n");
+        "Fonte: [Prefeitura de Canoinhas]("+item.url+").",""].join("\n");
       fs.writeFileSync(filepath,content,"utf8");
       console.log("Notícia nova importada: "+filename);
       return;
