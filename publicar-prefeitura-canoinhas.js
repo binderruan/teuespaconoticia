@@ -141,12 +141,25 @@ async function main() {
         || cleanText((html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)||[,""])[1]);
       const image = meta(html,"og:image") || meta(html,"twitter:image") || item.image;
       const description = meta(html,"description") || meta(html,"og:description") || item.summary;
-      const bodyHtml = findBlockByClass(html,"elemento-pagina-noticia")
-        || findBlockByClass(html,"conteudo-noticia")
-        || findBlockByClass(html,"pagina-outer")
-        || findBlockByClass(html,"container-pagina-base")
-        || findBlockByClass(html,"article-content")
-        || (html.match(/<article\b[^>]*>([\s\S]*?)<\/article>/i)||[,""])[1] || "";
+      // O portal Atende carrega o corpo da notícia em um HTML externo,
+      // apontado pelo atributo origem do elemento div.static.
+      const staticTag = (html.match(/<div\b[^>]*class=["'][^"']*\bstatic\b[^"']*["'][^>]*>/i)||[,""])[0];
+      const staticOrigin = staticTag ? attr(staticTag,"origem") : "";
+      let contentHtml = html;
+      if (staticOrigin) {
+        const staticUrl = new URL(staticOrigin,item.url).href;
+        console.log("Carregando conteúdo externo da matéria: "+staticUrl);
+        contentHtml = await fetchHtml(staticUrl);
+      } else {
+        console.log("O HTML da matéria não informou div.static com atributo origem.");
+      }
+      let bodyHtml = findBlockByClass(contentHtml,"elemento-pagina-noticia")
+        || findBlockByClass(contentHtml,"conteudo-noticia")
+        || findBlockByClass(contentHtml,"container-pagina-base")
+        || findBlockByClass(contentHtml,"article-content")
+        || findBlockByClass(contentHtml,"pagina-outer")
+        || (contentHtml.match(/<article\b[^>]*>([\s\S]*?)<\/article>/i)||[,""])[1] || "";
+      if (!bodyHtml && staticOrigin) bodyHtml = contentHtml;
       const body = htmlToMarkdown(bodyHtml);
       if (!title || !image || !/^https?:\/\//i.test(image)) { console.log("Ignorando matéria sem título ou foto principal: "+item.url); continue; }
       if (body.length < 180) {
