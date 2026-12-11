@@ -141,28 +141,46 @@ async function main() {
         || cleanText((html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)||[,""])[1]);
       const image = meta(html,"og:image") || meta(html,"twitter:image") || item.image;
       const description = meta(html,"description") || meta(html,"og:description") || item.summary;
-      // O portal Atende carrega o corpo da notícia em um HTML externo,
-      // apontado pelo atributo origem do elemento div.static.
-      const staticTag = (html.match(/<div\b[^>]*class=["'][^"']*\bstatic\b[^"']*["'][^>]*>/i)||[,""])[0];
-      const staticOrigin = staticTag ? attr(staticTag,"origem") : "";
-      console.log("DIAGNÓSTICO ORIGEM: div.static encontrado="+Boolean(staticTag)+"; origem="+(staticOrigin || "(vazia)")+"; HTML recebido="+Buffer.byteLength(html,"utf8")+" bytes");
+      // O Atende monta o artigo no DOM a partir de fragmentos apontados por div.static[origem].
+      // Pode haver vários fragmentos (cabeçalho, rodapé etc.); testamos todos até achar a matéria.
+      const getArticleBody = source => {
+        const article = findBlockByClass(source,"container-pagina-base") || "";
+        const contentArea = findBlockByClass(article || source,"area-conteudo-pagina") || "";
+        const exactBody = findBlockByClass(contentArea || article || source,"elemento-pagina-noticia")
+          || findBlockByClass(source,"elemento-pagina-noticia");
+        return exactBody || contentArea || "";
+      };
       let contentHtml = html;
-      if (staticOrigin) {
-        const staticUrl = new URL(staticOrigin,item.url).href;
-        console.log("Carregando conteúdo externo da matéria: "+staticUrl);
-        contentHtml = await fetchHtml(staticUrl);
-      } else {
-        console.log("O HTML da matéria não informou div.static com atributo origem.");
+      let bodyHtml = getArticleBody(contentHtml);
+      let body = htmlToMarkdown(bodyHtml);
+      console.log("CONTEÚDO DIRETO: "+body.length+" caracteres; seletor .area-conteudo-pagina .elemento-pagina-noticia");
+      if (body.length < 180) {
+        const staticTags = [...html.matchAll(/<div\b[^>]*class=["'][^"']*\bstatic\b[^"']*["'][^>]*>/gi)]
+          .map(match => match[0]);
+        const origins = [...new Set(staticTags.map(tag => attr(tag,"origem")).filter(Boolean))];
+        console.log("Fragmentos estáticos encontrados: "+origins.length);
+        for (const origin of origins.slice(0,15)) {
+          try {
+            const fragmentUrl = new URL(origin,item.url).href;
+            const fragment = await fetchHtml(fragmentUrl);
+            const fragmentBodyHtml = getArticleBody(fragment);
+            const fragmentBody = htmlToMarkdown(fragmentBodyHtml || fragment);
+            console.log("Fragmento consultado: "+fragmentUrl+"; conteúdo="+fragmentBody.length+" caracteres");
+            if (fragmentBody.length > body.length) {
+              body = fragmentBody;
+              bodyHtml = fragmentBodyHtml || fragment;
+              contentHtml = fragment;
+            }
+            if (body.length >= 180) break;
+          } catch(error) {
+            console.log("Falha ao consultar fragmento "+origin+": "+error.message);
+          }
+        }
       }
-      let bodyHtml = findBlockByClass(contentHtml,"elemento-pagina-noticia")
-        || findBlockByClass(contentHtml,"conteudo-noticia")
-        || findBlockByClass(contentHtml,"container-pagina-base")
-        || findBlockByClass(contentHtml,"article-content")
-        || findBlockByClass(contentHtml,"pagina-outer")
-        || (contentHtml.match(/<article\b[^>]*>([\s\S]*?)<\/article>/i)||[,""])[1] || "";
-      if (!bodyHtml && staticOrigin) bodyHtml = contentHtml;
-      const body = htmlToMarkdown(bodyHtml);
-      if (!title || !image || !/^https?:\/\//i.test(image)) { console.log("Ignorando matéria sem título ou foto principal: "+item.url); continue; }
+      const imageInArticle = (bodyHtml.match(/<img\b[^>]*>/i)||[,""])[0];
+      const imageFromArticle = imageInArticle ? attr(imageInArticle,"src") || attr(imageInArticle,"data-ngsrc") : "";
+      const finalImage = image || (imageFromArticle ? new URL(imageFromArticle,item.url).href : "");
+      if (!title || !finalImage || !/^https?:\/\//i.test(finalImage)) { console.log("Ignorando matéria sem título ou foto principal: "+item.url); continue; }
       if (body.length < 180) {
         const classNames = [...html.matchAll(/\bclass\s*=\s*["']([^"']+)["']/gi)]
           .map(match => match[1]).filter(value => /notic|conteud|materia|article|body|texto/i.test(value)).slice(0,30);
@@ -179,9 +197,9 @@ async function main() {
       const filename = "prefeitura-canoinhas-"+published.file+"-"+slugify(title)+".md";
       const filepath = path.join(NEWS_DIR,filename);
       if (fs.existsSync(filepath)) continue;
-      const articleBody = body.length >= 80 ? body : description;
+      const articleBody = body;
       const content = ["---","title: "+JSON.stringify(title.trim()),"date: "+published.display,
-        'category: "Canoinhas"',"thumbnail: "+image.trim(),'source: "Prefeitura de Canoinhas"',
+        'category: "Canoinhas"',"thumbnail: "+finalImage.trim(),'source: "Prefeitura de Canoinhas"',
         "source_url: "+JSON.stringify(item.url),"---","",body,"",
         "Fonte: [Prefeitura de Canoinhas]("+item.url+").",""].join("\n");
       fs.writeFileSync(filepath,content,"utf8");
