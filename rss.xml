@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Fri, 11 Dec 2026 15:13:55 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 15:24:26 GMT</lastBuildDate>
     <item>
       <title>INPC: inflação que corrige salários acumula 4,89% em 12 meses</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-11-inpc-inflacao-que-corr-b8a3843aee.html</link>
@@ -266,6 +266,15 @@
       <media:content url="https://imagens.ebc.com.br/9ABzwf5Dy1EKSj5qw5FYj9Yp5ok=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/_raf0999_1.jpg?itok=_22uV-fX" medium="image" />
       <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
       <category>Economia</category>
+    </item>
+    <item>
+      <title>Governo autoriza prorrogação de contratos temporários de brigadistas</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-01-governo-autoriza-prorr-5b332f1cc3.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-01-governo-autoriza-prorr-5b332f1cc3.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/DqznaLp41rmOyyQhFYUFK5uBNdQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/06/30/kalungas-no-pantanal_mcamgo_abr_30062024-21.jpg?itok=KKibk1Zv" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/DqznaLp41rmOyyQhFYUFK5uBNdQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/06/30/kalungas-no-pantanal_mcamgo_abr_30062024-21.jpg?itok=KKibk1Zv" medium="image" />
+      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Meio Ambiente</category>
     </item>
   </channel>
 </rss>
