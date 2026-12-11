@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Fri, 11 Dec 2026 03:01:31 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 09:00:45 GMT</lastBuildDate>
+    <item>
+      <title>Câmara começa a analisar PEC do ajuste fiscal</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-11-camara-comeca-a-analis-d0c6e5782f.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-11-camara-comeca-a-analis-d0c6e5782f.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/xg63ffWZFN6A7kZ0IX8m6antcJI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/img20261210205144559med.jpg?itok=xDUbSOGg" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/xg63ffWZFN6A7kZ0IX8m6antcJI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/img20261210205144559med.jpg?itok=xDUbSOGg" medium="image" />
+      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Política</category>
+    </item>
     <item>
       <title>Agência climática dos EUA confirma El Niño intenso até março de 2027</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-11-agencia-climatica-dos-de3ee2be9a.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/hBXOap3A5lnvx7bVrKEUk6_ZOsA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/12/1000013090.jpg?itok=OfJuwfUP" medium="image" />
       <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
       <category>Esportes</category>
-    </item>
-    <item>
-      <title>Poços de Caldas decreta situação de emergência após temporal de sábado</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-30-pocos-de-caldas-decret-066a5ee70d.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-30-pocos-de-caldas-decret-066a5ee70d.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/RzFzm015wF_NzyG7jpi73p5QYDI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/30/whatsapp-image-2026-11-29-at-14.35.24-850x478.jpeg?itok=CxkaaYtl" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/RzFzm015wF_NzyG7jpi73p5QYDI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/30/whatsapp-image-2026-11-29-at-14.35.24-850x478.jpeg?itok=CxkaaYtl" medium="image" />
-      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Meio Ambiente</category>
     </item>
   </channel>
 </rss>
