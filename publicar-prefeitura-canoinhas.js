@@ -139,7 +139,15 @@ async function main() {
       const html = await fetchHtml(item.url);
       const title = item.title || meta(html,"og:title") || meta(html,"twitter:title")
         || cleanText((html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)||[,""])[1]);
-      const image = meta(html,"og:image") || meta(html,"twitter:image") || item.image;
+      // O Atende guarda os dados da notícia na própria tag <pagina>, em Base64.
+      const pageTag = (html.match(/<pagina\\b[^>]*>/i) || [,""])[0];
+      let pageData = {};
+      const encodedPageData = attr(pageTag,"dados-pagina").replace(/\\s+/g,"");
+      if (encodedPageData) {
+        try { pageData = JSON.parse(Buffer.from(encodedPageData,"base64").toString("utf8")); }
+        catch (error) { console.log("Não foi possível decodificar dados-pagina: "+error.message); }
+      }
+      const image = pageData.media_capa || meta(html,"og:image") || meta(html,"twitter:image") || item.image;
       const description = meta(html,"description") || meta(html,"og:description") || item.summary;
       // O Atende monta o artigo no DOM a partir de fragmentos apontados por div.static[origem].
       // Pode haver vários fragmentos (cabeçalho, rodapé etc.); testamos todos até achar a matéria.
@@ -153,6 +161,26 @@ async function main() {
       let contentHtml = html;
       let bodyHtml = getArticleBody(contentHtml);
       let body = htmlToMarkdown(bodyHtml);
+      if (body.length < 180) {
+        // Nas páginas novas, o conteúdo integral fica no atributo content da tag <pagina>.
+        // O Base64 interno usa caracteres Latin-1, conforme o charset declarado pelo portal.
+        const encodedPageContent = attr(pageTag,"content").replace(/\\s+/g,"");
+        if (encodedPageContent) {
+          try {
+            const decodedPageContent = Buffer.from(encodedPageContent,"base64").toString("latin1");
+            const decodedBodyHtml = getArticleBody(decodedPageContent) || decodedPageContent;
+            const decodedBody = htmlToMarkdown(decodedBodyHtml);
+            console.log("CONTEÚDO DECODIFICADO DA TAG <pagina>: "+decodedBody.length+" caracteres");
+            if (decodedBody.length > body.length) {
+              body = decodedBody;
+              bodyHtml = decodedBodyHtml;
+              contentHtml = decodedPageContent;
+            }
+          } catch (error) {
+            console.log("Falha ao decodificar conteúdo da tag <pagina>: "+error.message);
+          }
+        }
+      }
       console.log("CONTEÚDO DIRETO: "+body.length+" caracteres; seletor .area-conteudo-pagina .elemento-pagina-noticia");
       if (body.length < 180) {
         const staticTags = [...html.matchAll(/<div\b[^>]*class=["'][^"']*\bstatic\b[^"']*["'][^>]*>/gi)]
