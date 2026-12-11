@@ -145,6 +145,7 @@ async function main() {
       // apontado pelo atributo origem do elemento div.static.
       const staticTag = (html.match(/<div\b[^>]*class=["'][^"']*\bstatic\b[^"']*["'][^>]*>/i)||[,""])[0];
       const staticOrigin = staticTag ? attr(staticTag,"origem") : "";
+      console.log("DIAGNÓSTICO ORIGEM: div.static encontrado="+Boolean(staticTag)+"; origem="+(staticOrigin || "(vazia)")+"; HTML recebido="+Buffer.byteLength(html,"utf8")+" bytes");
       let contentHtml = html;
       if (staticOrigin) {
         const staticUrl = new URL(staticOrigin,item.url).href;
