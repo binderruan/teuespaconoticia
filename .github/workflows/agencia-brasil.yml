@@ -34,7 +34,8 @@ jobs:
             echo "Nenhuma alteração para salvar."
           else
             git commit -m "Publica notícias e atualiza páginas de compartilhamento"
-            git push
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
 
       - name: Publicar imediatamente as notícias novas no Facebook
@@ -52,5 +53,6 @@ jobs:
             echo "Nenhuma alteração no controle do Facebook."
           else
             git commit -m "Atualiza controle de publicações do Facebook"
-            git push
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
