@@ -127,7 +127,7 @@ async function main() {
   if (!fs.existsSync(NEWS_DIR)) throw new Error("Pasta noticias não encontrada.");
 
   const files = fs.readdirSync(NEWS_DIR)
-    .filter(name => /^agencia-brasil-.*\.md$/i.test(name))
+    .filter(name => /^(agencia-brasil|prefeitura-canoinhas)-.*\.md$/i.test(name))
     .sort();
 
   let state = loadState();
