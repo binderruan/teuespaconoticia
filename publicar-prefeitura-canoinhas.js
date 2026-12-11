@@ -111,7 +111,7 @@ function publicationDate(html, listingDate = "") {
     const match = String(value||"").match(/(\d{2})\/(\d{2})\/(\d{4})/);
     if (match) return {display:match[0],file:match[3]+"-"+match[2]+"-"+match[1],timestamp:new Date(Number(match[3]),Number(match[2])-1,Number(match[1])).getTime()};
     const timestamp = Date.parse(value);
-    if (Number.isFinite(timestamp)) return {display:new Intl.DateTimeFormat("pt-BR",{timeZone:"America/Sao_Paulo"}).format(new Date(timestamp)),timestamp};
+    if (Number.isFinite(timestamp)) return {...dateParts(new Date(timestamp)),timestamp};
   }
   return {...dateParts(),timestamp:Date.now()};
 }
