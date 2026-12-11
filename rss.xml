@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Fri, 11 Dec 2026 09:00:45 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 14:56:10 GMT</lastBuildDate>
     <item>
       <title>Câmara começa a analisar PEC do ajuste fiscal</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-11-camara-comeca-a-analis-d0c6e5782f.html</link>
@@ -14,6 +14,15 @@
       <media:content url="https://imagens.ebc.com.br/xg63ffWZFN6A7kZ0IX8m6antcJI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/img20261210205144559med.jpg?itok=xDUbSOGg" medium="image" />
       <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
       <category>Política</category>
+    </item>
+    <item>
+      <title>Atividade econômica cresce 0,1% em outubro, informa BC</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-11-atividade-economica-cr-70848b04ef.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-11-atividade-economica-cr-70848b04ef.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/J1s9VLw3udVm8bUyu_s0hnBSBug=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/_raf1037_1.jpg?itok=0kwDCPe7" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/J1s9VLw3udVm8bUyu_s0hnBSBug=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/_raf1037_1.jpg?itok=0kwDCPe7" medium="image" />
+      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Economia</category>
     </item>
     <item>
       <title>Agência climática dos EUA confirma El Niño intenso até março de 2027</title>
@@ -266,15 +275,6 @@
       <media:content url="https://canoinhasonline.com.br/wp-content/uploads/2026/11/PAPAI-NOEL-TRES-BARRAS.jpg" medium="image" />
       <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
       <category>Natal</category>
-    </item>
-    <item>
-      <title>Venda de ingressos da Copa do Mundo Feminina começa nesta terça-feira</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-11-30-venda-de-ingressos-da-00d8c4c663.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-11-30-venda-de-ingressos-da-00d8c4c663.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/hBXOap3A5lnvx7bVrKEUk6_ZOsA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/12/1000013090.jpg?itok=OfJuwfUP" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/hBXOap3A5lnvx7bVrKEUk6_ZOsA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/12/1000013090.jpg?itok=OfJuwfUP" medium="image" />
-      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
-      <category>Esportes</category>
     </item>
   </channel>
 </rss>
