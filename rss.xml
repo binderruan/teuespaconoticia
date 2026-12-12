@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sat, 12 Dec 2026 09:01:14 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 15:01:24 GMT</lastBuildDate>
+    <item>
+      <title>TV Brasil: Cena Musical apresenta show exclusivo de jazz neste sábado</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-12-tv-brasil-cena-musical-8657d88e39.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-12-tv-brasil-cena-musical-8657d88e39.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/1Dqfe5rBu5iyy95cyWN8oEDqz0M=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/cena-musical-joabe-reis-01-credito-andre-telles-espaco-cultural-bndes.jpg?itok=TSAwptbU" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/1Dqfe5rBu5iyy95cyWN8oEDqz0M=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/cena-musical-joabe-reis-01-credito-andre-telles-espaco-cultural-bndes.jpg?itok=TSAwptbU" medium="image" />
+      <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Cultura</category>
+    </item>
     <item>
       <title>Livros vencedores do Prêmio Sesc de Literatura 2026 são lançados no RJ</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-12-livros-vencedores-do-p-fe2fec78fa.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png" medium="image" />
       <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
       <category>Cultura</category>
-    </item>
-    <item>
-      <title>Uma em cada três localidades indígenas tem acesso à internet, diz IBGE</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-07-uma-em-cada-tres-local-f956a85e12.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-07-uma-em-cada-tres-local-f956a85e12.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/PXGLMs-W0xGWBVIjAnAC68Nt9CY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/04/18/dscf3160_1.jpg?itok=gJivEi1t" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/PXGLMs-W0xGWBVIjAnAC68Nt9CY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/04/18/dscf3160_1.jpg?itok=gJivEi1t" medium="image" />
-      <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Direitos Humanos</category>
     </item>
   </channel>
 </rss>
