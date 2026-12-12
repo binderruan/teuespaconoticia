@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Fri, 11 Dec 2026 21:01:32 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 03:00:39 GMT</lastBuildDate>
+    <item>
+      <title>Brasileiro vence Prêmio Oceanos 2026 na categoria poesia</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-12-brasileiro-vence-premi-223d90a36e.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-12-brasileiro-vence-premi-223d90a36e.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/bKEur5IwUhdcQDfbYzrSdY3KSx0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/11/saveclip.app_572353622_18028071191742527_251367432145471867_n.jpg?itok=_HFzvWR_" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/bKEur5IwUhdcQDfbYzrSdY3KSx0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/11/saveclip.app_572353622_18028071191742527_251367432145471867_n.jpg?itok=_HFzvWR_" medium="image" />
+      <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Cultura</category>
+    </item>
     <item>
       <title>Papai Noel chega de helicóptero a Marcílio Dias neste domingo</title>
       <link>https://teuespaco.com.br/materia-prefeitura-canoinhas-2026-12-11-papai-noel-chega-592ebcaaff.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://image.portaldacidade.com/unsafe/610x407/https://bucket.portaldacidade.com/canoinhas.portaldacidade.com/img/news/2026-12/policia-civil-de-santa-cecilia-procura-dois-suspeitos-e-pede-ajuda-da-populacao-6b11e66232634.jpeg" medium="image" />
       <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
       <category>PROCURADOS</category>
-    </item>
-    <item>
-      <title>Maior vencedora, Rebeca Andrade é penta no Prêmio Brasil Olímpico</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-03-maior-vencedora-rebeca-058ef00ba3.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-03-maior-vencedora-rebeca-058ef00ba3.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/frhububNEXBAyBOMjPIoaMpW9VU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/02/premio_brasil_olimpico.jpg?itok=6yuflBJw" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/frhububNEXBAyBOMjPIoaMpW9VU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/02/premio_brasil_olimpico.jpg?itok=6yuflBJw" medium="image" />
-      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Esportes</category>
     </item>
   </channel>
 </rss>
