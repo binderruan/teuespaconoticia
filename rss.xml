@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sun, 13 Dec 2026 03:00:44 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 09:00:50 GMT</lastBuildDate>
+    <item>
+      <title>Palácio do Alvorada inaugura árvore e programação especial de Natal</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-13-palacio-do-alvorada-in-fd93b01220.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-13-palacio-do-alvorada-in-fd93b01220.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/ZqYYlxLCi098cQ-FjHrHHZvF5s4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/12/_mg_6289_0.jpg?itok=3d1bXnd-" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/ZqYYlxLCi098cQ-FjHrHHZvF5s4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/12/_mg_6289_0.jpg?itok=3d1bXnd-" medium="image" />
+      <pubDate>Sun, 13 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Cultura</category>
+    </item>
     <item>
       <title>Naná Silva vence duelo contra lenda Venus Williams em jogo de exibição</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-13-nana-silva-vence-duelo-ba629d912b.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/i1WEoLH4dUMCjmEi9yZCeIHTU5M=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/03/maioridade-5_1.jpg?itok=kc_gXS8u" medium="image" />
       <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
       <category>Política</category>
-    </item>
-    <item>
-      <title>Mega-Sena acumula para R$ 7 milhões; confira os números sorteados</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-09-mega-sena-acumula-para-d21875f89c.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-09-mega-sena-acumula-para-d21875f89c.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/Lcntq6SVVsxw1t2kGIcmHY8auSQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/megasenadsc_5258.jpg?itok=KSpCRhHw" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/Lcntq6SVVsxw1t2kGIcmHY8auSQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/megasenadsc_5258.jpg?itok=KSpCRhHw" medium="image" />
-      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Geral</category>
     </item>
   </channel>
 </rss>
