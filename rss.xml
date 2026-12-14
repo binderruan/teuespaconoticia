@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Mon, 14 Dec 2026 01:54:57 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 03:01:24 GMT</lastBuildDate>
+    <item>
+      <title>Operação Verão no Rio: críticas de trabalhadores, elogios de turistas</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-14-operacao-verao-no-rio-4d1ef87638.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-14-operacao-verao-no-rio-4d1ef87638.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/0qyVIIZKaUIiVSdTnVzm2ph4XyA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/13/0g0a3210.jpg?itok=QVk5-_oK" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/0qyVIIZKaUIiVSdTnVzm2ph4XyA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/13/0g0a3210.jpg?itok=QVk5-_oK" medium="image" />
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Geral</category>
+    </item>
     <item>
       <title>Título da Copinha coroa ano histórico da Ferroviária na base feminina</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-13-titulo-da-copinha-coro-29feade8a8.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/AbfzFSG3vlCZz5MeKu3cWN1t4Ws=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/real_moedadinheiro_jfcrz_abr_1701220045_1.jpg?itok=zk8i9xAS" medium="image" />
       <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
       <category>Economia</category>
-    </item>
-    <item>
-      <title>Polícia faz operação contra esquema de lavagem de dinheiro do tráfico</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-10-policia-faz-operacao-c-9f7bf7445e.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-10-policia-faz-operacao-c-9f7bf7445e.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/fYlp7lhVs8cjaG3ZXIYyd85nFmw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/whatsapp-image-2026-10-08-at-16-40-10_copy.jpg?itok=o9TNreys" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/fYlp7lhVs8cjaG3ZXIYyd85nFmw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/whatsapp-image-2026-10-08-at-16-40-10_copy.jpg?itok=o9TNreys" medium="image" />
-      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Justiça</category>
     </item>
   </channel>
 </rss>
