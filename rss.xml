@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Tue, 15 Dec 2026 13:10:06 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:01:27 GMT</lastBuildDate>
     <item>
       <title>Natal em Família de Canoinhas terá bailão com Pérola Negra neste sábado</title>
       <link>https://teuespaco.com.br/materia-prefeitura-canoinhas-2026-12-15-natal-em-familia-2418ffda9c.html</link>
@@ -14,6 +14,15 @@
       <media:content url="https://canoinhas.atende.net/static/portal/img/2026/12/15/img_EEA17378E3DCF6A21E3BD2D0A1166003F9FBBF61_400x400.jpeg" medium="image" />
       <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
       <category>Canoinhas</category>
+    </item>
+    <item>
+      <title>Resultado individual de exame para docentes será publicado nesta terça</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-15-resultado-individual-d-0c5910ca59.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-15-resultado-individual-d-0c5910ca59.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/py9biSTIeEJls2X_8lTgHkpZZIE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/10/26/toms9572.jpg?itok=ZY548qXA" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/py9biSTIeEJls2X_8lTgHkpZZIE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/10/26/toms9572.jpg?itok=ZY548qXA" medium="image" />
+      <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Educação</category>
     </item>
     <item>
       <title>Raoni ensinou que alegria também é forma de resistência, diz professor</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/gny3HWLXXuhPkdDV_kglK3AuWOQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/12/1000013092.jpg?itok=T3NQisgl" medium="image" />
       <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
       <category>Esportes</category>
-    </item>
-    <item>
-      <title>Fachin marca retomada de julgamento de ações sobre escala 5x2</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-11-fachin-marca-retomada-6f213d88fd.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-11-fachin-marca-retomada-6f213d88fd.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/CAkMlRo1nXtCNzcZ8o43w9Z5W5Y=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/02/02/abertura-stf-mc_abr_30012026-9.jpg?itok=pwBEFW-j" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/CAkMlRo1nXtCNzcZ8o43w9Z5W5Y=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/02/02/abertura-stf-mc_abr_30012026-9.jpg?itok=pwBEFW-j" medium="image" />
-      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Justiça</category>
     </item>
   </channel>
 </rss>
