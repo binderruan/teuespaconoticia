@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Tue, 15 Dec 2026 15:01:27 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:01:21 GMT</lastBuildDate>
     <item>
       <title>Natal em Família de Canoinhas terá bailão com Pérola Negra neste sábado</title>
       <link>https://teuespaco.com.br/materia-prefeitura-canoinhas-2026-12-15-natal-em-familia-2418ffda9c.html</link>
@@ -32,6 +32,15 @@
       <media:content url="https://imagens.ebc.com.br/AMqBUexsbi1LF8QMP05syFJI43M=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/14/indigenas-e-zack-goldman4-ministro-meio-ambiente-inglaterra-com-marcos-colon-768x433.jpg?itok=T9tT58mb" medium="image" />
       <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
       <category>Direitos Humanos</category>
+    </item>
+    <item>
+      <title>Mudança aprovada no Congresso pode cortar 300 mil vagas do Senai</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-15-mudanca-aprovada-no-co-e743b6bc59.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-15-mudanca-aprovada-no-co-e743b6bc59.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/0pz48-z7AA-9N2AsN8QkIgahEnY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/10/11/cni.jpg?itok=nja-4_uF" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/0pz48-z7AA-9N2AsN8QkIgahEnY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/10/11/cni.jpg?itok=nja-4_uF" medium="image" />
+      <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Economia</category>
     </item>
     <item>
       <title>Assassinatos de crianças superam média global na América Latina</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/z-ExAwSe1uHWij46arJFmYSI7ko=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/06/02/dpu-768x432.jpg?itok=jHhTjrOe" medium="image" />
       <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
       <category>Geral</category>
-    </item>
-    <item>
-      <title>Fifa sorteia nesta sexta grupos da Copa do Mundo Feminina de futebol</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-11-fifa-sorteia-nesta-sex-e561d0c7d6.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-11-fifa-sorteia-nesta-sex-e561d0c7d6.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/gny3HWLXXuhPkdDV_kglK3AuWOQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/12/1000013092.jpg?itok=T3NQisgl" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/gny3HWLXXuhPkdDV_kglK3AuWOQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/12/1000013092.jpg?itok=T3NQisgl" medium="image" />
-      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Esportes</category>
     </item>
   </channel>
 </rss>
