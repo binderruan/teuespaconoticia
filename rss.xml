@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Wed, 16 Dec 2026 17:36:52 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 21:01:24 GMT</lastBuildDate>
     <item>
       <title>Papai Noel dá exemplo de solidariedade em Canoinhas doando sangue</title>
       <link>https://teuespaco.com.br/materia-prefeitura-canoinhas-2026-12-16-papai-noel-da-ex-f2fa405b85.html</link>
@@ -59,6 +59,15 @@
       <media:content url="https://imagens.ebc.com.br/hSP_Blk1V3kdH-15XkQ05o56of8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/15/lulag20.jpg?itok=9UqRnCMs" medium="image" />
       <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
       <category>Internacional</category>
+    </item>
+    <item>
+      <title>Acervo da Biblioteca Nacional será usado para criar IA brasileira</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-16-acervo-da-biblioteca-n-4d1d169b16.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-16-acervo-da-biblioteca-n-4d1d169b16.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/tarA72f1qMx3-SRCbNMVxkOV-1M=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_82t3959_1.jpg?itok=hjWSPrGI" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/tarA72f1qMx3-SRCbNMVxkOV-1M=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_82t3959_1.jpg?itok=hjWSPrGI" medium="image" />
+      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Economia</category>
     </item>
     <item>
       <title>Natal em Família de Canoinhas terá bailão com Pérola Negra neste sábado</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/Gor3qR1fF6JLar_wF8PyAHwQ0ww=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/compra_online2411203173.jpg?itok=r3FUuIhM" medium="image" />
       <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
       <category>Economia</category>
-    </item>
-    <item>
-      <title>Brasileiro vence Prêmio Oceanos 2026 na categoria poesia</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-12-brasileiro-vence-premi-223d90a36e.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-12-brasileiro-vence-premi-223d90a36e.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/bKEur5IwUhdcQDfbYzrSdY3KSx0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/11/saveclip.app_572353622_18028071191742527_251367432145471867_n.jpg?itok=_HFzvWR_" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/bKEur5IwUhdcQDfbYzrSdY3KSx0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/11/saveclip.app_572353622_18028071191742527_251367432145471867_n.jpg?itok=_HFzvWR_" medium="image" />
-      <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Cultura</category>
     </item>
   </channel>
 </rss>
