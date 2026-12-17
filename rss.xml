@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Thu, 17 Dec 2026 20:59:43 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:01:38 GMT</lastBuildDate>
     <item>
       <title>Prazo para aderir ao Refis 2026 termina nesta sexta-feira em Canoinhas</title>
       <link>https://teuespaco.com.br/materia-prefeitura-canoinhas-2026-12-17-prazo-para-aderi-0089523a3f.html</link>
@@ -86,6 +86,15 @@
       <media:content url="https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png" medium="image" />
       <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
       <category>Meio Ambiente</category>
+    </item>
+    <item>
+      <title>BRB continuará público após acordo para enfrentar crise, diz Celina</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-17-brb-continuara-publico-489ed77e6b.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-17-brb-continuara-publico-489ed77e6b.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/2y0erDYAo3fnxWfu_hgpAWZN_Zs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/11/dji_20261211141131_0378_d-19.jpg?itok=HY27g5yU" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/2y0erDYAo3fnxWfu_hgpAWZN_Zs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/11/dji_20261211141131_0378_d-19.jpg?itok=HY27g5yU" medium="image" />
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Economia</category>
     </item>
     <item>
       <title>Papai Noel dá exemplo de solidariedade em Canoinhas doando sangue</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/3VXrOhYg0p-Bt2kaFhwd1s2UePI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/banco_central_economia_0413202009.jpg?itok=FonBpLQc" medium="image" />
       <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
       <category>Economia</category>
-    </item>
-    <item>
-      <title>Defesa Civil de SP começa a avaliar imóveis afetados por incêndio</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-14-defesa-civil-de-sp-com-b50b63636d.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-14-defesa-civil-de-sp-com-b50b63636d.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/fZdkyiNzI-N30cZRtoAsazv-jCY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/14/_int3295.jpg.jpg?itok=2AtBkUBR" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/fZdkyiNzI-N30cZRtoAsazv-jCY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/14/_int3295.jpg.jpg?itok=2AtBkUBR" medium="image" />
-      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Geral</category>
     </item>
   </channel>
 </rss>
