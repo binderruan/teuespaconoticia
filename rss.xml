@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Thu, 17 Dec 2026 03:34:09 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 09:00:40 GMT</lastBuildDate>
+    <item>
+      <title>Professor André Aires, espancado no Rio, recebe alta hospitalar</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-17-professor-andre-aires-f191a4b837.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-17-professor-andre-aires-f191a4b837.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/m_sDBccfOB43jE0GHmEqMA-0Jko=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/19/1000013963.jpg?itok=vIAB1tA8" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/m_sDBccfOB43jE0GHmEqMA-0Jko=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/19/1000013963.jpg?itok=vIAB1tA8" medium="image" />
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Direitos Humanos</category>
+    </item>
     <item>
       <title>Médicos do SUS poderão usar receitas com desenhos a partir de janeiro</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-17-medicos-do-sus-poderao-e3faaccf22.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/OlLGDpXcKOSvu24x0n8UcjDobfU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/12/55704364526_feeddba1cd_o.jpg?itok=3Yl-Bnsw" medium="image" />
       <pubDate>Sun, 13 Dec 2026 12:00:00 GMT</pubDate>
       <category>Internacional</category>
-    </item>
-    <item>
-      <title>Brasil terá CEP Digital para identificar endereços com mais precisão</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-13-brasil-tera-cep-digita-4fac68fcef.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-13-brasil-tera-cep-digita-4fac68fcef.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/nzX9hPRdL3GMDv5Op_HnnOqhIBo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/07/22/_mg_4758.jpg?itok=x-zzdliP" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/nzX9hPRdL3GMDv5Op_HnnOqhIBo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/07/22/_mg_4758.jpg?itok=x-zzdliP" medium="image" />
-      <pubDate>Sun, 13 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Geral</category>
     </item>
   </channel>
 </rss>
