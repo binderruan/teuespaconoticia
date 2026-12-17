@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Thu, 17 Dec 2026 03:01:30 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 03:34:09 GMT</lastBuildDate>
+    <item>
+      <title>Médicos do SUS poderão usar receitas com desenhos a partir de janeiro</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-17-medicos-do-sus-poderao-e3faaccf22.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-17-medicos-do-sus-poderao-e3faaccf22.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/F95GDvyYmeX-AcmVWtzl8ImaSqc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_dsc8182_2.jpg?itok=HQrvFG9I" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/F95GDvyYmeX-AcmVWtzl8ImaSqc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_dsc8182_2.jpg?itok=HQrvFG9I" medium="image" />
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Saúde</category>
+    </item>
     <item>
       <title>Chuva e ventos fortes provocam transtornos em municípios do Rio</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-17-chuva-e-ventos-fortes-9973945453.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/nzX9hPRdL3GMDv5Op_HnnOqhIBo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/07/22/_mg_4758.jpg?itok=x-zzdliP" medium="image" />
       <pubDate>Sun, 13 Dec 2026 12:00:00 GMT</pubDate>
       <category>Geral</category>
-    </item>
-    <item>
-      <title>TV Brasil: Cena Musical apresenta show exclusivo de jazz neste sábado</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-12-tv-brasil-cena-musical-8657d88e39.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-12-tv-brasil-cena-musical-8657d88e39.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/1Dqfe5rBu5iyy95cyWN8oEDqz0M=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/cena-musical-joabe-reis-01-credito-andre-telles-espaco-cultural-bndes.jpg?itok=TSAwptbU" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/1Dqfe5rBu5iyy95cyWN8oEDqz0M=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/cena-musical-joabe-reis-01-credito-andre-telles-espaco-cultural-bndes.jpg?itok=TSAwptbU" medium="image" />
-      <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Cultura</category>
     </item>
   </channel>
 </rss>
