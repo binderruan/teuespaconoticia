@@ -26,13 +26,10 @@ collections:
 
       - label: "Galeria de Fotos"
         name: "gallery"
-        widget: "file"
+        widget: "list"
         required: false
-        hint: "Selecione várias fotos de uma só vez. Formatos: JPG, JPEG, JFIF, PNG e WebP."
-        media_library:
-          allow_multiple: true
-          config:
-            multiple: true
+        hint: "Envie várias fotos pelo botão 'Enviar várias fotos' no topo do painel e adicione os caminhos aqui."
+        field: { label: "Caminho da foto", name: "foto", widget: "string" }
 
       - { label: "Conteúdo da notícia", name: "body", widget: "markdown" }
 
