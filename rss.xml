@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Fri, 18 Dec 2026 09:00:47 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:39:35 GMT</lastBuildDate>
     <item>
       <title>Mortes de bebês por vírus sincicial cai 38% entre 2025 e 2026</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-18-mortes-de-bebes-por-vi-de4d439b5c.html</link>
@@ -23,6 +23,15 @@
       <media:content url="https://imagens.ebc.com.br/bVgKn-4ir7uH1f1pjpcSacSW-Ss=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/sem_titulo-13_5.jpg?itok=S28lmemq" medium="image" />
       <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
       <category>Justiça</category>
+    </item>
+    <item>
+      <title>Crea-RJ fiscaliza preparativos do réveillon na Praia de Copacabana</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-18-crea-rj-fiscaliza-prep-11eba3a08b.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-18-crea-rj-fiscaliza-prep-11eba3a08b.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/48s1cquNZNZYC27y3WbuB5UCLcw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/01/01/lins0007.jpg?itok=D5fNcKrg" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/48s1cquNZNZYC27y3WbuB5UCLcw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/01/01/lins0007.jpg?itok=D5fNcKrg" medium="image" />
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Geral</category>
     </item>
     <item>
       <title>Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/0pz48-z7AA-9N2AsN8QkIgahEnY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/10/11/cni.jpg?itok=nja-4_uF" medium="image" />
       <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
       <category>Economia</category>
-    </item>
-    <item>
-      <title>Assassinatos de crianças superam média global na América Latina</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-15-assassinatos-de-crianc-a72aa37a46.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-15-assassinatos-de-crianc-a72aa37a46.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/w6HEQd6hV10f1dqQ8sSNWJiogME=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/10/30/_rbr0571.jpg?itok=EtqvyCCr" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/w6HEQd6hV10f1dqQ8sSNWJiogME=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/10/30/_rbr0571.jpg?itok=EtqvyCCr" medium="image" />
-      <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Direitos Humanos</category>
     </item>
   </channel>
 </rss>
