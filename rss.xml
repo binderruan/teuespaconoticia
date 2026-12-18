@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Fri, 18 Dec 2026 20:57:31 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:00:50 GMT</lastBuildDate>
     <item>
       <title>TORNEIO SOLIDÁRIO DAS CRIANÇAS: UMA GRANDE FESTA DE SOLIDARIEDADE E ALEGRIA EM CANOINHAS!</title>
       <link>https://teuespaco.com.br/materia-torneio-solidario-das-criancas-uma-grande-festa-a87f21a7cb.html</link>
@@ -77,6 +77,15 @@
       <media:content url="https://imagens.ebc.com.br/0yJ3pyYK8Tp2IrlZXaEs4Kndk8o=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/55715586571_6ff0fa0c8a_6k.jpg?itok=fH7s1Tdv" medium="image" />
       <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
       <category>Política</category>
+    </item>
+    <item>
+      <title>Dívida Pública Federal pode alcançar até R$ 11,5 trilhões em 2027</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-18-divida-publica-federal-f3981a4e0d.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-18-divida-publica-federal-f3981a4e0d.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/kxSjxUyU-01X_1jVsu-y6ME5JTI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/_raf0993_1.jpg?itok=gmgF85eh" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/kxSjxUyU-01X_1jVsu-y6ME5JTI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/_raf0993_1.jpg?itok=gmgF85eh" medium="image" />
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Economia</category>
     </item>
     <item>
       <title>Crea-RJ fiscaliza preparativos do réveillon na Praia de Copacabana</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/ZknnHaJ1JX0ZFgm3I3cbvuQ5tQg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/20230622_182751.jpg?itok=QnjfS3G4" medium="image" />
       <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
       <category>Geral</category>
-    </item>
-    <item>
-      <title>Após G20, Lula diz que nenhum país deve buscar supremacia sobre outros</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-16-apos-g20-lula-diz-que-b66a3ce6ae.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-16-apos-g20-lula-diz-que-b66a3ce6ae.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/hSP_Blk1V3kdH-15XkQ05o56of8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/15/lulag20.jpg?itok=9UqRnCMs" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/hSP_Blk1V3kdH-15XkQ05o56of8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/15/lulag20.jpg?itok=9UqRnCMs" medium="image" />
-      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Internacional</category>
     </item>
   </channel>
 </rss>
