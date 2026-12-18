@@ -1,23 +1,104 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-BR">
 <head>
   <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Painel de Notícias</title>
   <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+  <style>
+    #multi-photo-tool{font:14px Arial,sans-serif;background:#fff;border:1px solid #e4e4e4;border-left:5px solid #e6b91e;padding:14px 18px;margin:12px auto;max-width:1100px;border-radius:8px;box-shadow:0 2px 8px #0000000d}
+    #multi-photo-tool h2{font-size:17px;margin:0 0 8px;color:#222}
+    #multi-photo-tool p{margin:6px 0 12px;color:#555}
+    #multi-photo-tool button{background:#171717;color:#fff;border:0;border-radius:5px;padding:9px 14px;cursor:pointer;margin:8px 8px 0 0}
+    #multi-photo-tool button:disabled{opacity:.5;cursor:wait}
+    #multi-photo-tool input{max-width:100%}
+    #multi-photo-status{margin-top:9px;font-weight:600}
+    #multi-photo-paths{display:none;width:100%;min-height:85px;margin-top:10px;box-sizing:border-box}
+  </style>
 </head>
 <body>
+  <div id="multi-photo-tool">
+    <h2>Enviar várias fotos para a galeria</h2>
+    <p>Selecione até 20 imagens JPG, JPEG, JFIF, PNG ou WebP (máximo de 8 MB por foto). Depois, copie os caminhos gerados e adicione-os ao campo “Galeria de Fotos” da notícia.</p>
+    <input id="multi-photo-files" type="file" multiple accept=".jpg,.jpeg,.jfif,.png,.webp,image/jpeg,image/png,image/webp" />
+    <div><button id="multi-photo-upload" type="button">Enviar fotos selecionadas</button><button id="multi-photo-copy" type="button" disabled>Copiar caminhos</button></div>
+    <div id="multi-photo-status" role="status" aria-live="polite"></div>
+    <textarea id="multi-photo-paths" readonly aria-label="Caminhos das fotos enviadas"></textarea>
+  </div>
+
   <script>
     if (window.netlifyIdentity) {
       window.netlifyIdentity.on("init", user => {
         if (!user) {
-          window.netlifyIdentity.on("login", () => {
-            document.location.href = "/admin/";
-          });
+          window.netlifyIdentity.on("login", () => { document.location.href = "/admin/"; });
         }
       });
     }
   </script>
+  <script src="https://unpkg.com/netlify-cms@2.10.192/dist/netlify-cms.js"></script>
+  <script>
+    (() => {
+      const input = document.getElementById("multi-photo-files");
+      const upload = document.getElementById("multi-photo-upload");
+      const copy = document.getElementById("multi-photo-copy");
+      const status = document.getElementById("multi-photo-status");
+      const paths = document.getElementById("multi-photo-paths");
 
-<script src="https://unpkg.com/netlify-cms@2.10.192/dist/netlify-cms.js"></script>
+      function toBase64(file) {
+        return new Promise((resolve, reject) => {
+          const reader = new FileReader();
+          reader.onload = () => resolve(String(reader.result).split(",")[1] || "");
+          reader.onerror = () => reject(new Error("Não foi possível ler " + file.name));
+          reader.readAsDataURL(file);
+        });
+      }
+
+      upload.addEventListener("click", async () => {
+        const files = Array.from(input.files || []);
+        if (!files.length) { status.textContent = "Selecione as fotos primeiro."; return; }
+        if (files.length > 20) { status.textContent = "O limite é de 20 fotos por envio."; return; }
+        const invalid = files.find(file => !/\.(jpe?g|jfif|png|webp)$/i.test(file.name) || file.size > 8 * 1024 * 1024 || !file.size);
+        if (invalid) { status.textContent = "Verifique " + invalid.name + ": formato não aceito ou arquivo acima de 8 MB."; return; }
+        const user = window.netlifyIdentity && window.netlifyIdentity.currentUser();
+        if (!user) { status.textContent = "Entre no painel para enviar as fotos."; return; }
+
+        upload.disabled = true;
+        copy.disabled = true;
+        status.textContent = "Preparando " + files.length + " foto(s)...";
+        try {
+          const token = await user.jwt();
+          const encoded = [];
+          for (const file of files) encoded.push({ name: file.name, contentBase64: await toBase64(file) });
+          status.textContent = "Enviando as fotos...";
+          const result = await fetch("/.netlify/functions/upload-galeria", {
+            method: "POST",
+            headers: { "Content-Type": "application/json", "Authorization": "Bearer " + token },
+            body: JSON.stringify({ files: encoded })
+          });
+          const data = await result.json();
+          if (!result.ok) throw new Error(data.error || "Falha no envio.");
+          paths.value = data.uploaded.map(item => item.path).join("\n");
+          paths.style.display = "block";
+          copy.disabled = false;
+          status.textContent = data.uploaded.length + " foto(s) enviada(s) com sucesso. Copie os caminhos e adicione um por item na galeria.";
+          input.value = "";
+        } catch (error) {
+          status.textContent = error.message || "Não foi possível enviar as fotos.";
+        } finally {
+          upload.disabled = false;
+        }
+      });
+
+      copy.addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(paths.value);
+          status.textContent = "Caminhos copiados.";
+        } catch (_) {
+          paths.focus(); paths.select();
+          status.textContent = "Selecione e copie os caminhos manualmente.";
+        }
+      });
+    })();
+  </script>
 </body>
 </html>
