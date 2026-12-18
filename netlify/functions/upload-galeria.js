@@ -1,7 +1,8 @@
 const REPO = "binderruan/teuespaconoticia";
 const BRANCH = "main";
 const MAX_FILES = 20;
-const MAX_FILE_BYTES = 8 * 1024 * 1024;
+const MAX_FILE_BYTES = 4 * 1024 * 1024;
+const MAX_TOTAL_BYTES = 4 * 1024 * 1024;
 const ALLOWED = new Set([".jpg", ".jpeg", ".jfif", ".png", ".webp"]);
 
 function response(statusCode, body) {
@@ -36,12 +37,15 @@ exports.handler = async (event) => {
       return response(400, { error: "Selecione de 1 a 20 imagens por envio." });
     }
 
+    let totalBytes = 0;
     const files = input.files.map((file, i) => {
       if (!file || typeof file.name !== "string" || typeof file.contentBase64 !== "string") throw new Error("Arquivo inválido na posição " + (i + 1) + ".");
       const { ext, base } = safeName(file.name);
       if (!ALLOWED.has(ext)) throw new Error("Formato não permitido: " + file.name + ". Use JPG, JPEG, JFIF, PNG ou WebP.");
       const buffer = Buffer.from(file.contentBase64, "base64");
-      if (!buffer.length || buffer.length > MAX_FILE_BYTES) throw new Error(file.name + " excede o limite de 8 MB ou está vazio.");
+      if (!buffer.length || buffer.length > MAX_FILE_BYTES) throw new Error(file.name + " excede o limite de 4 MB ou está vazio.");
+      totalBytes += buffer.length;
+      if (totalBytes > MAX_TOTAL_BYTES) throw new Error("O tamanho total das fotos não pode ultrapassar 4 MB por envio.");
       return { original: file.name, path: "images/uploads/" + Date.now() + "-" + i + "-" + base + ext, buffer };
     });
 
