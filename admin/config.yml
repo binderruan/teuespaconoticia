@@ -22,7 +22,7 @@ collections:
       - { label: "Título", name: "title", widget: "string" }
       - { label: "Data", name: "date", widget: "datetime", default: "{{now}}", format: "DD/MM/YYYY", time_format: false }
       - { label: "Categoria", name: "category", widget: "string" }
-      - { label: "Imagem de capa", name: "thumbnail", widget: "image", required: false }
+      - { label: "Imagem de capa", name: "thumbnail", widget: "file", required: false, hint: "Envie imagens JPG, JPEG, JFIF, PNG ou WebP." }
 
       - label: "Galeria de Fotos"
         name: "gallery"
@@ -31,7 +31,7 @@ collections:
         field:
           label: "Foto"
           name: "image"
-          widget: "image"
+          widget: "file"
 
       - { label: "Conteúdo da notícia", name: "body", widget: "markdown" }
 
@@ -58,7 +58,7 @@ collections:
 
     fields:
       - { label: "Título", name: "title", widget: "string" }
-      - { label: "Imagem", name: "image", widget: "image" }
+      - { label: "Imagem", name: "image", widget: "file", hint: "Envie imagens JPG, JPEG, JFIF, PNG ou WebP." }
       - { label: "Dias", name: "dias", widget: "string" }
       - { label: "Horário", name: "horario", widget: "string" }
 
