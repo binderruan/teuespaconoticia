@@ -26,12 +26,13 @@ collections:
 
       - label: "Galeria de Fotos"
         name: "gallery"
-        widget: "list"
+        widget: "file"
         required: false
-        field:
-          label: "Foto"
-          name: "image"
-          widget: "file"
+        hint: "Selecione várias fotos de uma só vez. Formatos: JPG, JPEG, JFIF, PNG e WebP."
+        media_library:
+          allow_multiple: true
+          config:
+            multiple: true
 
       - { label: "Conteúdo da notícia", name: "body", widget: "markdown" }
 
