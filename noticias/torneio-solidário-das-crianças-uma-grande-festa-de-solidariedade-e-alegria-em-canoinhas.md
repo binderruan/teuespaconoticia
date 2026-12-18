@@ -3,6 +3,7 @@ title: "TORNEIO SOLIDÁRIO DAS CRIANÇAS: UMA GRANDE FESTA DE SOLIDARIEDADE E
   ALEGRIA EM CANOINHAS!"
 date: 18/12/2026
 category: Natal
+thumbnail: /images/uploads/1797619131683-0-8.jfif
 gallery:
   - /images/uploads/1797619131684-1-7.jfif
   - /images/uploads/1797619131684-2-6.jfif
