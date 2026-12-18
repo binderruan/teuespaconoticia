@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Fri, 18 Dec 2026 03:00:52 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:45:42 GMT</lastBuildDate>
     <item>
       <title>Fux manda restabelecer validade de diplomação de Deltan Dallagnol</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-18-fux-manda-restabelecer-1ce8b5e9ff.html</link>
@@ -14,6 +14,15 @@
       <media:content url="https://imagens.ebc.com.br/bVgKn-4ir7uH1f1pjpcSacSW-Ss=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/sem_titulo-13_5.jpg?itok=S28lmemq" medium="image" />
       <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
       <category>Justiça</category>
+    </item>
+    <item>
+      <title>Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-18-congresso-aprova-orcam-a4cc6a8682.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-18-congresso-aprova-orcam-a4cc6a8682.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/0HwSJDWP9yfuky1zHDjXlq9LgBQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/17/img20261217165636513.jpg?itok=fXaQqfU7" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/0HwSJDWP9yfuky1zHDjXlq9LgBQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/17/img20261217165636513.jpg?itok=fXaQqfU7" medium="image" />
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Política</category>
     </item>
     <item>
       <title>Prazo para aderir ao Refis 2026 termina nesta sexta-feira em Canoinhas</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/8UqHdSWF719As-oGWRmo0O7N_Ak=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/04/17/captura_de_tela_-04-17_143828.jpg?itok=ufe7SWTf" medium="image" />
       <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
       <category>Direitos Humanos</category>
-    </item>
-    <item>
-      <title>Praça Lauro Müller vira parque de diversão com circuito gratuito de infláveis</title>
-      <link>https://teuespaco.com.br/materia-prefeitura-canoinhas-2026-12-14-praca-lauro-mull-d3577264c9.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-prefeitura-canoinhas-2026-12-14-praca-lauro-mull-d3577264c9.html</guid>
-      <enclosure url="https://canoinhas.atende.net/static/portal/img/2026/12/14/img_CF78D15FF4E123B4EE8F15EF31A8DC6E93CA4FDA_400x400.jpeg" type="image/jpeg" length="0" />
-      <media:content url="https://canoinhas.atende.net/static/portal/img/2026/12/14/img_CF78D15FF4E123B4EE8F15EF31A8DC6E93CA4FDA_400x400.jpeg" medium="image" />
-      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Canoinhas</category>
     </item>
   </channel>
 </rss>
