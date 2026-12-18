@@ -19,7 +19,7 @@
 <body>
   <div id="multi-photo-tool">
     <h2>Enviar várias fotos para a galeria</h2>
-    <p>Selecione até 20 imagens JPG, JPEG, JFIF, PNG ou WebP (máximo de 8 MB por foto). Depois, copie os caminhos gerados e adicione-os ao campo “Galeria de Fotos” da notícia.</p>
+    <p>Selecione até 20 imagens JPG, JPEG, JFIF, PNG ou WebP (máximo de 4 MB no total por envio). Depois, copie os caminhos gerados e adicione-os ao campo “Galeria de Fotos” da notícia.</p>
     <input id="multi-photo-files" type="file" multiple accept=".jpg,.jpeg,.jfif,.png,.webp,image/jpeg,image/png,image/webp" />
     <div><button id="multi-photo-upload" type="button">Enviar fotos selecionadas</button><button id="multi-photo-copy" type="button" disabled>Copiar caminhos</button></div>
     <div id="multi-photo-status" role="status" aria-live="polite"></div>
@@ -57,8 +57,8 @@
         const files = Array.from(input.files || []);
         if (!files.length) { status.textContent = "Selecione as fotos primeiro."; return; }
         if (files.length > 20) { status.textContent = "O limite é de 20 fotos por envio."; return; }
-        const invalid = files.find(file => !/\.(jpe?g|jfif|png|webp)$/i.test(file.name) || file.size > 8 * 1024 * 1024 || !file.size);
-        if (invalid) { status.textContent = "Verifique " + invalid.name + ": formato não aceito ou arquivo acima de 8 MB."; return; }
+        const invalid = files.find(file => !/\.(jpe?g|jfif|png|webp)$/i.test(file.name) || file.size > 4 * 1024 * 1024 || !file.size);
+        if (invalid) { status.textContent = "Verifique " + invalid.name + ": formato não aceito ou arquivo acima de 4 MB."; return; }
         const user = window.netlifyIdentity && window.netlifyIdentity.currentUser();
         if (!user) { status.textContent = "Entre no painel para enviar as fotos."; return; }
 
