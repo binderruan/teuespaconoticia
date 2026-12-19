@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sat, 19 Dec 2026 15:41:15 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 19:20:12 GMT</lastBuildDate>
     <item>
       <title>Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-19-turistas-estrangeiros-ba0bc3aaf0.html</link>
@@ -14,6 +14,15 @@
       <media:content url="https://imagens.ebc.com.br/RLpA1KNh2mrue4sIlf4-XXbV9a8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/10/21/aeroporto_guarulhos_06.jpg?itok=plBVaka3" medium="image" />
       <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
       <category>Economia</category>
+    </item>
+    <item>
+      <title>STF condena ex-assessor de Moraes a 11 anos de prisão</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-19-stf-condena-ex-assesso-109604ede4.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-19-stf-condena-ex-assesso-109604ede4.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/WZyA0MQT3lwX3L3Vz5dLRzEJFvQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/09/11/julgamento-trama-golpista-mc_abr_11092025-17.jpg?itok=DCtwcsVw" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/WZyA0MQT3lwX3L3Vz5dLRzEJFvQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/09/11/julgamento-trama-golpista-mc_abr_11092025-17.jpg?itok=DCtwcsVw" medium="image" />
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Justiça</category>
     </item>
     <item>
       <title>Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/Yu6rPRSVIe-D3LGp5D2cz19MpEs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/17/img20261217165629790.jpg?itok=Ix1RRQR_" medium="image" />
       <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
       <category>Política</category>
-    </item>
-    <item>
-      <title>Chuva e ventos fortes provocam transtornos em municípios do Rio</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-17-chuva-e-ventos-fortes-9973945453.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-17-chuva-e-ventos-fortes-9973945453.html</guid>
-      <enclosure url="https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png" type="image/png" length="0" />
-      <media:content url="https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png" medium="image" />
-      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Meio Ambiente</category>
     </item>
   </channel>
 </rss>
