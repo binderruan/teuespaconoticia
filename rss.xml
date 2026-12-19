@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sat, 19 Dec 2026 10:47:41 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 15:01:52 GMT</lastBuildDate>
     <item>
       <title>Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-19-ministerio-da-saude-en-3034bca12c.html</link>
@@ -41,6 +41,15 @@
       <media:content url="https://imagens.ebc.com.br/yzKsFxArdvQSZeW70KljGzlCzCc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/favelab.jpeg?itok=Mh_mNwKw" medium="image" />
       <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
       <category>Economia</category>
+    </item>
+    <item>
+      <title>Caminhos da Reportagem mostra educação bilíngue na fronteira</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-19-caminhos-da-reportagem-4a69b542ba.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-19-caminhos-da-reportagem-4a69b542ba.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/aCH4yQZvkNGA5hadHMjWGwIax1A=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/tv-brasil-caminhos-da-reportagem-criancas-em-sala-de-aula-bilingue-credito-divulgacao-tv-brasil.jpg?itok=x6uCNiXW" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/aCH4yQZvkNGA5hadHMjWGwIax1A=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/tv-brasil-caminhos-da-reportagem-criancas-em-sala-de-aula-bilingue-credito-divulgacao-tv-brasil.jpg?itok=x6uCNiXW" medium="image" />
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Educação</category>
     </item>
     <item>
       <title>TORNEIO SOLIDÁRIO DAS CRIANÇAS: UMA GRANDE FESTA DE SOLIDARIEDADE E ALEGRIA EM CANOINHAS!</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/2y0erDYAo3fnxWfu_hgpAWZN_Zs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/11/dji_20261211141131_0378_d-19.jpg?itok=HY27g5yU" medium="image" />
       <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
       <category>Economia</category>
-    </item>
-    <item>
-      <title>Papai Noel dá exemplo de solidariedade em Canoinhas doando sangue</title>
-      <link>https://teuespaco.com.br/materia-prefeitura-canoinhas-2026-12-16-papai-noel-da-ex-f2fa405b85.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-prefeitura-canoinhas-2026-12-16-papai-noel-da-ex-f2fa405b85.html</guid>
-      <enclosure url="https://canoinhas.atende.net/static/portal/img/2026/12/16/img_97EE2F487E450B36C802BFD20B7D59CE5F735734_400x400.jpeg" type="image/jpeg" length="0" />
-      <media:content url="https://canoinhas.atende.net/static/portal/img/2026/12/16/img_97EE2F487E450B36C802BFD20B7D59CE5F735734_400x400.jpeg" medium="image" />
-      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Canoinhas</category>
     </item>
   </channel>
 </rss>
