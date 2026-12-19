@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sat, 19 Dec 2026 15:01:52 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 15:41:15 GMT</lastBuildDate>
+    <item>
+      <title>Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-19-turistas-estrangeiros-ba0bc3aaf0.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-19-turistas-estrangeiros-ba0bc3aaf0.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/RLpA1KNh2mrue4sIlf4-XXbV9a8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/10/21/aeroporto_guarulhos_06.jpg?itok=plBVaka3" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/RLpA1KNh2mrue4sIlf4-XXbV9a8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/10/21/aeroporto_guarulhos_06.jpg?itok=plBVaka3" medium="image" />
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Economia</category>
+    </item>
     <item>
       <title>Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-19-ministerio-da-saude-en-3034bca12c.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png" medium="image" />
       <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
       <category>Meio Ambiente</category>
-    </item>
-    <item>
-      <title>BRB continuará público após acordo para enfrentar crise, diz Celina</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-17-brb-continuara-publico-489ed77e6b.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-17-brb-continuara-publico-489ed77e6b.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/2y0erDYAo3fnxWfu_hgpAWZN_Zs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/11/dji_20261211141131_0378_d-19.jpg?itok=HY27g5yU" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/2y0erDYAo3fnxWfu_hgpAWZN_Zs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/11/dji_20261211141131_0378_d-19.jpg?itok=HY27g5yU" medium="image" />
-      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Economia</category>
     </item>
   </channel>
 </rss>
