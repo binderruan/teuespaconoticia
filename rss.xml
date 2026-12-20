@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sun, 20 Dec 2026 21:00:43 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 21:05:23 GMT</lastBuildDate>
     <item>
       <title>Pérola Negra encerra programação do Natal em Família em Canoinhas</title>
       <link>https://teuespaco.com.br/materia-prefeitura-canoinhas-2026-12-20-perola-negra-enc-12d9355536.html</link>
@@ -41,6 +41,15 @@
       <media:content url="https://imagens.ebc.com.br/GOAeAx2yOSGP4rD2i3ZtWfkX8XA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_dsc9413_1.jpg?itok=qJRdsTd5" medium="image" />
       <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
       <category>Cultura</category>
+    </item>
+    <item>
+      <title>Lula reprova submissão a líderes estrangeiros e propõe bloco regional</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-20-lula-reprova-submissao-6d0d1ebdfe.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-20-lula-reprova-submissao-6d0d1ebdfe.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/mRvrBRCQO1YVnsOV5aDIfGmUAm8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/20/live_lula.jpg?itok=PDf2bnYh" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/mRvrBRCQO1YVnsOV5aDIfGmUAm8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/20/live_lula.jpg?itok=PDf2bnYh" medium="image" />
+      <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Política</category>
     </item>
     <item>
       <title>Lucas Pinheiro Braathen é campeão no slalom gigante em Alta Badia</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/kxSjxUyU-01X_1jVsu-y6ME5JTI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/_raf0993_1.jpg?itok=gmgF85eh" medium="image" />
       <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
       <category>Economia</category>
-    </item>
-    <item>
-      <title>Crea-RJ fiscaliza preparativos do réveillon na Praia de Copacabana</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-18-crea-rj-fiscaliza-prep-11eba3a08b.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-18-crea-rj-fiscaliza-prep-11eba3a08b.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/48s1cquNZNZYC27y3WbuB5UCLcw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/01/01/lins0007.jpg?itok=D5fNcKrg" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/48s1cquNZNZYC27y3WbuB5UCLcw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/01/01/lins0007.jpg?itok=D5fNcKrg" medium="image" />
-      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Geral</category>
     </item>
   </channel>
 </rss>
