@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sun, 20 Dec 2026 01:18:51 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 03:01:42 GMT</lastBuildDate>
+    <item>
+      <title>Fachin cria colegiado com poder de suspender pagamento de precatórios</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-20-fachin-cria-colegiado-9e8d029bc1.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-20-fachin-cria-colegiado-9e8d029bc1.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/IGMvG2APbIN67PbUzRHVljUWkl8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/img_7609_1.jpg?itok=XaswPuJg" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/IGMvG2APbIN67PbUzRHVljUWkl8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/img_7609_1.jpg?itok=XaswPuJg" medium="image" />
+      <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Economia</category>
+    </item>
     <item>
       <title>Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-19-turistas-estrangeiros-ba0bc3aaf0.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/F95GDvyYmeX-AcmVWtzl8ImaSqc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_dsc8182_2.jpg?itok=HQrvFG9I" medium="image" />
       <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
       <category>Saúde</category>
-    </item>
-    <item>
-      <title>Inframerica mantém Aeroporto de Brasília em leilão sem concorrentes</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-17-inframerica-mantem-aer-b701434ab1.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-17-inframerica-mantem-aer-b701434ab1.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/0zIiz-zCWlo31mvtKng0k2l1Tkk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/06/17/img_6630.jpg.jpg?itok=t-4ybEcT" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/0zIiz-zCWlo31mvtKng0k2l1Tkk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/06/17/img_6630.jpg.jpg?itok=t-4ybEcT" medium="image" />
-      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Economia</category>
     </item>
   </channel>
 </rss>
