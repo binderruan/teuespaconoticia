@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Mon, 21 Dec 2026 06:01:56 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 09:00:45 GMT</lastBuildDate>
+    <item>
+      <title>Maioria dos consumidores deixa compras de Natal para a última semana</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-21-maioria-dos-consumidor-83133dda87.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-21-maioria-dos-consumidor-83133dda87.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/m6pegF0URI83fij1x2AmbDXZEko=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/03/0g0a8129.jpg?itok=HmrFm0mh" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/m6pegF0URI83fij1x2AmbDXZEko=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/03/0g0a8129.jpg?itok=HmrFm0mh" medium="image" />
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Economia</category>
+    </item>
     <item>
       <title>Governo federal edita Medida Provisória para proteger depósitos no BRB</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-21-governo-federal-edita-502e0b0d24.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/_ySG1aHdaiHYYOOqRdSCtKACC3Y=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/11042023-pzzb9223.jpg?itok=WHuCJnUV" medium="image" />
       <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
       <category>Justiça</category>
-    </item>
-    <item>
-      <title>Mais Médicos abre 800 vagas em 588 cidades; bolsa é R$ 14,1 mil</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-18-mais-medicos-abre-800-bead690106.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-18-mais-medicos-abre-800-bead690106.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/fBVRqkht4p75tGZWP6WZc1lDvwA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/04/24/_d6a1629.jpg?itok=ab3FgB4T" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/fBVRqkht4p75tGZWP6WZc1lDvwA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/04/24/_d6a1629.jpg?itok=ab3FgB4T" medium="image" />
-      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Saúde</category>
     </item>
   </channel>
 </rss>
