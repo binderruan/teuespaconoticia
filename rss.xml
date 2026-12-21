@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Mon, 21 Dec 2026 09:00:45 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 15:01:28 GMT</lastBuildDate>
     <item>
       <title>Maioria dos consumidores deixa compras de Natal para a última semana</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-21-maioria-dos-consumidor-83133dda87.html</link>
@@ -23,6 +23,15 @@
       <media:content url="https://imagens.ebc.com.br/DGKf9BF9SdeDHa6ACO2P5ic3i6s=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/27/52306775613_6871610292_o.jpg?itok=L4AkaOmJ" medium="image" />
       <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
       <category>Política</category>
+    </item>
+    <item>
+      <title>Começa hoje julgamento sobre decisões monocráticas no STF</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-21-comeca-hoje-julgamento-fc7e648ebf.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-21-comeca-hoje-julgamento-fc7e648ebf.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/b9_xkxo4I_xEfoAnk4g8PoAHQHI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/fachada_supremo_stf.jpg?itok=4V2WUiHX" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/b9_xkxo4I_xEfoAnk4g8PoAHQHI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/fachada_supremo_stf.jpg?itok=4V2WUiHX" medium="image" />
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Justiça</category>
     </item>
     <item>
       <title>Com Seu Jorge e Pabllo, veja lista final de shows na posse de Lula</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/XW9hcqCRFoszirYgblfyrMCR4SQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/09/14/_d6a5464.jpg?itok=WJigZzFy" medium="image" />
       <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
       <category>Saúde</category>
-    </item>
-    <item>
-      <title>Moraes reduz mais 30 penas de condenados por atos golpistas de 8/1</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-18-moraes-reduz-mais-30-p-cc4e7b2797.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-18-moraes-reduz-mais-30-p-cc4e7b2797.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/_ySG1aHdaiHYYOOqRdSCtKACC3Y=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/11042023-pzzb9223.jpg?itok=WHuCJnUV" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/_ySG1aHdaiHYYOOqRdSCtKACC3Y=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/11042023-pzzb9223.jpg?itok=WHuCJnUV" medium="image" />
-      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Justiça</category>
     </item>
   </channel>
 </rss>
