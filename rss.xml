@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Tue, 22 Dec 2026 17:50:50 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:00:50 GMT</lastBuildDate>
     <item>
       <title>Seis em cada dez roubos na capital paulista têm celulares como alvo</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-22-seis-em-cada-dez-roubo-8b74003343.html</link>
@@ -50,6 +50,15 @@
       <media:content url="https://imagens.ebc.com.br/2b17V0btgHIkB9Ac5tPq1CJB828=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/21/guilherme_schimidt_bronze_world_masters_judo_2026.jpg.jpg?itok=tGSdmMle" medium="image" />
       <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
       <category>Esportes</category>
+    </item>
+    <item>
+      <title>Anvisa proíbe venda de incensos, cosméticos e produto médico</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-22-anvisa-proibe-venda-de-8e6ada2f4d.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-22-anvisa-proibe-venda-de-8e6ada2f4d.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/uO9eJaMe5PBo7fSYtnqHT73SWoM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/01/09/0d7a5833.jpg?itok=ry8qeRZ_" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/uO9eJaMe5PBo7fSYtnqHT73SWoM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/01/09/0d7a5833.jpg?itok=ry8qeRZ_" medium="image" />
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Saúde</category>
     </item>
     <item>
       <title>André Mendonça suspende julgamento de decisões monocráticas</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/WZyA0MQT3lwX3L3Vz5dLRzEJFvQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/09/11/julgamento-trama-golpista-mc_abr_11092025-17.jpg?itok=DCtwcsVw" medium="image" />
       <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
       <category>Justiça</category>
-    </item>
-    <item>
-      <title>Setor produtivo elogia adiamento da reforma tributária pelo governo</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-19-setor-produtivo-elogia-e8d05f17c5.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-19-setor-produtivo-elogia-e8d05f17c5.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/hOVaqSEKf0kfzYI9qhLH8_qUF5k=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/20/_mg_8269.jpg?itok=NPtc1wBv" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/hOVaqSEKf0kfzYI9qhLH8_qUF5k=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/20/_mg_8269.jpg?itok=NPtc1wBv" medium="image" />
-      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Economia</category>
     </item>
   </channel>
 </rss>
