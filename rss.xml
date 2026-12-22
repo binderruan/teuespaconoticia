@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Tue, 22 Dec 2026 21:00:50 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 22:44:33 GMT</lastBuildDate>
     <item>
       <title>Seis em cada dez roubos na capital paulista têm celulares como alvo</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-22-seis-em-cada-dez-roubo-8b74003343.html</link>
@@ -32,6 +32,15 @@
       <media:content url="https://imagens.ebc.com.br/00cCoM90uMve0RPXN9fGmpgRXBk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/10/reuniao_de_lideres-4.jpg?itok=DBvfTSMF" medium="image" />
       <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
       <category>Política</category>
+    </item>
+    <item>
+      <title>Governo não encontra novas manchas de óleo no mar do Nordeste</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-22-governo-nao-encontra-n-7afc96fe4f.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-22-governo-nao-encontra-n-7afc96fe4f.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/cm6dWa0RYtDdM9C8A_TGh68asbk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/24/dji_0191.jpg?itok=EmJtD2Fe" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/cm6dWa0RYtDdM9C8A_TGh68asbk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/24/dji_0191.jpg?itok=EmJtD2Fe" medium="image" />
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Meio Ambiente</category>
     </item>
     <item>
       <title>Dino pede destaque, e STF levará reforma tributária ao plenário físico</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/RLpA1KNh2mrue4sIlf4-XXbV9a8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/10/21/aeroporto_guarulhos_06.jpg?itok=plBVaka3" medium="image" />
       <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
       <category>Economia</category>
-    </item>
-    <item>
-      <title>STF condena ex-assessor de Moraes a 11 anos de prisão</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-19-stf-condena-ex-assesso-109604ede4.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-19-stf-condena-ex-assesso-109604ede4.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/WZyA0MQT3lwX3L3Vz5dLRzEJFvQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/09/11/julgamento-trama-golpista-mc_abr_11092025-17.jpg?itok=DCtwcsVw" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/WZyA0MQT3lwX3L3Vz5dLRzEJFvQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/09/11/julgamento-trama-golpista-mc_abr_11092025-17.jpg?itok=DCtwcsVw" medium="image" />
-      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Justiça</category>
     </item>
   </channel>
 </rss>
