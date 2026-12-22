@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Tue, 22 Dec 2026 15:00:53 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 17:50:50 GMT</lastBuildDate>
+    <item>
+      <title>Seis em cada dez roubos na capital paulista têm celulares como alvo</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-22-seis-em-cada-dez-roubo-8b74003343.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-22-seis-em-cada-dez-roubo-8b74003343.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/8gFCeGTxCycRH0yI4zHA3TNklYo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/05/pzzb4111.jpg?itok=Hx9G-ixJ" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/8gFCeGTxCycRH0yI4zHA3TNklYo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/05/pzzb4111.jpg?itok=Hx9G-ixJ" medium="image" />
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Geral</category>
+    </item>
     <item>
       <title>Receita abre consulta a lote da malha fina do Imposto de renda</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-22-receita-abre-consulta-e908708c1f.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/hOVaqSEKf0kfzYI9qhLH8_qUF5k=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/20/_mg_8269.jpg?itok=NPtc1wBv" medium="image" />
       <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
       <category>Economia</category>
-    </item>
-    <item>
-      <title>Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-19-ministerio-da-saude-en-3034bca12c.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-19-ministerio-da-saude-en-3034bca12c.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/hOYee9FrLEduEi4vlf78JsfI-84=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/entrega_de_vacinas_mpox.jpeg?itok=MadIlqG-" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/hOYee9FrLEduEi4vlf78JsfI-84=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/entrega_de_vacinas_mpox.jpeg?itok=MadIlqG-" medium="image" />
-      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Saúde</category>
     </item>
   </channel>
 </rss>
