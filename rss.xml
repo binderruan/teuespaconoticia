@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Tue, 22 Dec 2026 03:32:02 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 09:00:48 GMT</lastBuildDate>
     <item>
       <title>Motta diz que inquérito no caso Master comprovará correção de conduta</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-22-motta-diz-que-inquerit-427e87ac7d.html</link>
@@ -14,6 +14,15 @@
       <media:content url="https://imagens.ebc.com.br/00cCoM90uMve0RPXN9fGmpgRXBk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/10/reuniao_de_lideres-4.jpg?itok=DBvfTSMF" medium="image" />
       <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
       <category>Política</category>
+    </item>
+    <item>
+      <title>Dino pede destaque, e STF levará reforma tributária ao plenário físico</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-22-dino-pede-destaque-e-s-a2b15a78fc.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-22-dino-pede-destaque-e-s-a2b15a78fc.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/7R9Zfi64JVTFaVpNl2pPWsjYmRw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/03/17/0g0a0907.jpg?itok=sJ0v_O2h" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/7R9Zfi64JVTFaVpNl2pPWsjYmRw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/03/17/0g0a0907.jpg?itok=sJ0v_O2h" medium="image" />
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Justiça</category>
     </item>
     <item>
       <title>Brasil encerra World Masters de Judô com um ouro e dois bronzes</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/Z2mNsQ5lWQL4xHhftpdFlqEw8ws=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/15/pzzb0527.jpg?itok=LIjqokwH" medium="image" />
       <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
       <category>Educação</category>
-    </item>
-    <item>
-      <title>Governo lança projeto para ampliar cidadania digital em favelas</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-19-governo-lanca-projeto-f3923ae03d.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-19-governo-lanca-projeto-f3923ae03d.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/yzKsFxArdvQSZeW70KljGzlCzCc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/favelab.jpeg?itok=Mh_mNwKw" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/yzKsFxArdvQSZeW70KljGzlCzCc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/favelab.jpeg?itok=Mh_mNwKw" medium="image" />
-      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Economia</category>
     </item>
   </channel>
 </rss>
