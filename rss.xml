@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Wed, 23 Dec 2026 09:00:43 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 09:42:36 GMT</lastBuildDate>
+    <item>
+      <title>Prefeitura do Rio prevê calor de 40ºC por ao menos três dias seguidos</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-23-prefeitura-do-rio-prev-76910f06d9.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-23-prefeitura-do-rio-prev-76910f06d9.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/YVwRXciD1SH9zgECPXtujGT9itU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/02/20/calorff_a.jpg?itok=sihiSvFs" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/YVwRXciD1SH9zgECPXtujGT9itU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/02/20/calorff_a.jpg?itok=sihiSvFs" medium="image" />
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Meio Ambiente</category>
+    </item>
     <item>
       <title>Brasil aceita embaixador dos EUA e países fecham acordo</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-23-brasil-aceita-embaixad-07c73d033d.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/IGMvG2APbIN67PbUzRHVljUWkl8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/img_7609_1.jpg?itok=XaswPuJg" medium="image" />
       <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
       <category>Economia</category>
-    </item>
-    <item>
-      <title>Em despedida, ministro Mauro Vieira diz que Brasil saiu do isolamento</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-20-em-despedida-ministro-fca623a40d.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-20-em-despedida-ministro-fca623a40d.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/16fBz-iZVc8PNzL4CXoi6ObmUvw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/16/0d7a8302.jpg.jpeg?itok=KnnX5R0A" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/16fBz-iZVc8PNzL4CXoi6ObmUvw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/16/0d7a8302.jpg.jpeg?itok=KnnX5R0A" medium="image" />
-      <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Política</category>
     </item>
   </channel>
 </rss>
