@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Wed, 23 Dec 2026 21:00:56 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:49:24 GMT</lastBuildDate>
     <item>
       <title>Prefeitura do Rio prevê calor de 40ºC por ao menos três dias seguidos</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-23-prefeitura-do-rio-prev-76910f06d9.html</link>
@@ -23,6 +23,15 @@
       <media:content url="https://imagens.ebc.com.br/X-3sB8rDIgo3-FrLqdST09u8B3Q=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/fachada_do_palacio_do_planalto_antcrz_abr_2709221136.jpg?itok=NVaW4Guh" medium="image" />
       <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
       <category>Política</category>
+    </item>
+    <item>
+      <title>Grupo suspeito de planejar ataques no DF mantinha &apos;banco de talentos</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-23-grupo-suspeito-de-plan-3d9602c179.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-23-grupo-suspeito-de-plan-3d9602c179.html</guid>
+      <enclosure url="https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png" type="image/png" length="0" />
+      <media:content url="https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png" medium="image" />
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Justiça</category>
     </item>
     <item>
       <title>Camilo Santana assume Casa Civil; Lula anuncia mais nove ministros</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/GOAeAx2yOSGP4rD2i3ZtWfkX8XA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_dsc9413_1.jpg?itok=qJRdsTd5" medium="image" />
       <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
       <category>Cultura</category>
-    </item>
-    <item>
-      <title>Lula reprova submissão a líderes estrangeiros e propõe bloco regional</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-20-lula-reprova-submissao-6d0d1ebdfe.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-20-lula-reprova-submissao-6d0d1ebdfe.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/mRvrBRCQO1YVnsOV5aDIfGmUAm8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/20/live_lula.jpg?itok=PDf2bnYh" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/mRvrBRCQO1YVnsOV5aDIfGmUAm8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/20/live_lula.jpg?itok=PDf2bnYh" medium="image" />
-      <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Política</category>
     </item>
   </channel>
 </rss>
