@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Wed, 23 Dec 2026 02:58:06 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 03:00:47 GMT</lastBuildDate>
+    <item>
+      <title>Anac amplia presença de fiscais em 19 aeroportos do país</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-23-anac-amplia-presenca-d-975608590d.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-23-anac-amplia-presenca-d-975608590d.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/mgUs6U1bsRy5mvmwSTDBvG7Qk8k=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/06/17/img_6623.jpg.jpg?itok=iD9bi2Fm" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/mgUs6U1bsRy5mvmwSTDBvG7Qk8k=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/06/17/img_6623.jpg.jpg?itok=iD9bi2Fm" medium="image" />
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Economia</category>
+    </item>
     <item>
       <title>Zanin antecipa voto, e STF tem 2 a 1 para limitar decisões individuais</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-22-zanin-antecipa-voto-e-6fff53be3f.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/6_Zdyp1jmnA5aqIJ3Tqja56ZL0U=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/malaria_mosquito_anopheles260420212826.jpeg?itok=ntUnFHmo" medium="image" />
       <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
       <category>Saúde</category>
-    </item>
-    <item>
-      <title>Arthur Sales, do Mamelodi Sundowns, é internado após pancada na cabeça</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-20-arthur-sales-do-mamelo-9418864c8b.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-20-arthur-sales-do-mamelo-9418864c8b.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/GYSCj9PBZ01Ces5saq08qukd4s0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/20/2026-12-12t194910z_1753560049_up1emcc1j1xpg_rtrmadp_3_soccer-intercontinental-pal-mls.jpg?itok=Ez-RBLF-" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/GYSCj9PBZ01Ces5saq08qukd4s0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/20/2026-12-12t194910z_1753560049_up1emcc1j1xpg_rtrmadp_3_soccer-intercontinental-pal-mls.jpg?itok=Ez-RBLF-" medium="image" />
-      <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Esportes</category>
     </item>
   </channel>
 </rss>
