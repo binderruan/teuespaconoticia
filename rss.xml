@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Wed, 23 Dec 2026 09:42:36 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:01:23 GMT</lastBuildDate>
     <item>
       <title>Prefeitura do Rio prevê calor de 40ºC por ao menos três dias seguidos</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-23-prefeitura-do-rio-prev-76910f06d9.html</link>
@@ -23,6 +23,15 @@
       <media:content url="https://imagens.ebc.com.br/QaIwF0LC9wzQCAJsbSIz1F9oVv4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/07/30/52135407906_56bdd43e2d_o.jpg?itok=B3rOceP5" medium="image" />
       <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
       <category>Internacional</category>
+    </item>
+    <item>
+      <title>Bombeiros confirmam morte em imóvel que desabou na Grande SP</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-23-bombeiros-confirmam-mo-d09de1965e.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-23-bombeiros-confirmam-mo-d09de1965e.html</guid>
+      <enclosure url="https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png" type="image/png" length="0" />
+      <media:content url="https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png" medium="image" />
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Geral</category>
     </item>
     <item>
       <title>Anac amplia presença de fiscais em 19 aeroportos do país</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/sB3s59PdAVzMaitgl8yYDOvRGVQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/19/gabriel_medina_e_tetracampeao_mundial.jpg?itok=xAaNfGg7" medium="image" />
       <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
       <category>Esportes</category>
-    </item>
-    <item>
-      <title>Fachin cria colegiado com poder de suspender pagamento de precatórios</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-20-fachin-cria-colegiado-9e8d029bc1.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-20-fachin-cria-colegiado-9e8d029bc1.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/IGMvG2APbIN67PbUzRHVljUWkl8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/img_7609_1.jpg?itok=XaswPuJg" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/IGMvG2APbIN67PbUzRHVljUWkl8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/img_7609_1.jpg?itok=XaswPuJg" medium="image" />
-      <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Economia</category>
     </item>
   </channel>
 </rss>
