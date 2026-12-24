@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Thu, 24 Dec 2026 09:00:46 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 15:00:46 GMT</lastBuildDate>
     <item>
       <title>Fachin: ameaças a membros do STF afrontam independência do Judiciário</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-24-fachin-ameacas-a-membr-377b6128e4.html</link>
@@ -14,6 +14,15 @@
       <media:content url="https://imagens.ebc.com.br/00la0Znc8jkER1Fr-DFEPKE__fU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/09/pacto-feminicidio-mc_abr_09122026-8.jpg?itok=GQqM95JE" medium="image" />
       <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
       <category>Justiça</category>
+    </item>
+    <item>
+      <title>Decreto que fixa salário mínimo em R$ 1.743 é publicado</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-24-decreto-que-fixa-salar-b74ee0b3f2.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-24-decreto-que-fixa-salar-b74ee0b3f2.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/Ri95VhHlfWyevyWkc1pFClTOTfs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/_raf1006_1.jpg?itok=FU9aU424" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/Ri95VhHlfWyevyWkc1pFClTOTfs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/_raf1006_1.jpg?itok=FU9aU424" medium="image" />
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Economia</category>
     </item>
     <item>
       <title>Com bandeira tarifária verde, energia não terá custo extra em janeiro</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/b9_xkxo4I_xEfoAnk4g8PoAHQHI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/fachada_supremo_stf.jpg?itok=4V2WUiHX" medium="image" />
       <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
       <category>Justiça</category>
-    </item>
-    <item>
-      <title>Com Seu Jorge e Pabllo, veja lista final de shows na posse de Lula</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-21-com-seu-jorge-e-pabllo-148b2aed26.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-21-com-seu-jorge-e-pabllo-148b2aed26.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/hvOoq9rPfcyyY1YBrBD2MX0Fn3s=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/14/03022025-6dmkii-_mg_2067_raphagarcia.jpg?itok=TfICgmNF" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/hvOoq9rPfcyyY1YBrBD2MX0Fn3s=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/14/03022025-6dmkii-_mg_2067_raphagarcia.jpg?itok=TfICgmNF" medium="image" />
-      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Política</category>
     </item>
   </channel>
 </rss>
