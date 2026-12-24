@@ -80,3 +80,6 @@ init();
   audio.addEventListener("pause",()=>update(false));
   audio.addEventListener("error",()=>{update(false);status.textContent="Rádio indisponível no momento. Tente novamente.";});
 })();
+
+// Exibe a mensagem de Natal em todas as páginas que usam o layout compartilhado.
+(function(){var s=document.createElement("script");s.src="/teuespaco/popup-natal.js";document.head.appendChild(s);})();
