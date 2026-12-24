@@ -1,0 +1,1652 @@
+{
+  "generatedAt": "2026-12-24T18:11:31.590Z",
+  "converted": 272,
+  "skipped": 2,
+  "bytesBefore": 369285293,
+  "bytesAfter": 50941218,
+  "savedBytes": 318344075,
+  "files": [
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/101225.jpg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/101225.webp",
+      "before": 219553,
+      "after": 182232
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/2909251.jpg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/2909251.webp",
+      "before": 26322,
+      "after": 10690
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/CAPA FACEBOOK/1.jpg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/CAPA FACEBOOK/1.webp",
+      "before": 229423,
+      "after": 139534
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/CAPA FACEBOOK/2.jpg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/CAPA FACEBOOK/2.webp",
+      "before": 196470,
+      "after": 115242
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/1.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/1.webp",
+      "before": 1317857,
+      "after": 119882
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/15.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/15.webp",
+      "before": 2813105,
+      "after": 342806
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/17.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/17.webp",
+      "before": 1484873,
+      "after": 96602
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/20.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/20.webp",
+      "before": 1116309,
+      "after": 85846
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/756514.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/756514.webp",
+      "before": 1589849,
+      "after": 119744
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/TABELA  (1) (2).png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/TABELA  (1) (2).webp",
+      "before": 172872,
+      "after": 44292
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/anuncie.jpg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/anuncie.webp",
+      "before": 235152,
+      "after": 74544
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/anuncie.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/anuncie.webp",
+      "before": 2054578,
+      "after": 124406
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/assets/jailson_logo.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/assets/jailson_logo.webp",
+      "before": 195294,
+      "after": 34354
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/1.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/1.webp",
+      "before": 2014579,
+      "after": 140816
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/10.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/10.webp",
+      "before": 1543812,
+      "after": 110980
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/11.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/11.webp",
+      "before": 2143261,
+      "after": 228484
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/12.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/12.webp",
+      "before": 1457679,
+      "after": 89310
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/13.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/13.webp",
+      "before": 1848087,
+      "after": 126618
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/14.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/14.webp",
+      "before": 2921167,
+      "after": 267808
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/15.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/15.webp",
+      "before": 2813105,
+      "after": 342806
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/16.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/16.webp",
+      "before": 2297441,
+      "after": 126988
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/17.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/17.webp",
+      "before": 2214575,
+      "after": 171700
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/18.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/18.webp",
+      "before": 2609849,
+      "after": 210548
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/19.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/19.webp",
+      "before": 2400183,
+      "after": 163728
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/2.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/2.webp",
+      "before": 1056502,
+      "after": 57236
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/20.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/20.webp",
+      "before": 2857883,
+      "after": 254896
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/21.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/21.webp",
+      "before": 2485421,
+      "after": 201570
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/22.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/22.webp",
+      "before": 2603670,
+      "after": 195898
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/3.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/3.webp",
+      "before": 837587,
+      "after": 69684
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/4.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/4.webp",
+      "before": 1739369,
+      "after": 113292
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/5.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/5.webp",
+      "before": 1618237,
+      "after": 118742
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/6.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/6.webp",
+      "before": 2308572,
+      "after": 249344
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/7.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/7.webp",
+      "before": 677785,
+      "after": 58526
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/8.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/8.webp",
+      "before": 1413569,
+      "after": 106036
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/9.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/9.webp",
+      "before": 1729533,
+      "after": 185410
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/anuncie.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/anuncie.webp",
+      "before": 2315662,
+      "after": 192116
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/banner.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/banner.webp",
+      "before": 1299233,
+      "after": 113382
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/banner1.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/banner1.webp",
+      "before": 358152,
+      "after": 56280
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/banner2.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/banner2.webp",
+      "before": 518869,
+      "after": 37634
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/banner3.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/banner3.webp",
+      "before": 358152,
+      "after": 56280
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/banner4.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/banner4.webp",
+      "before": 617733,
+      "after": 59356
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/bannernews.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/bannernews.webp",
+      "before": 1699422,
+      "after": 138120
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/facebook teu espaço.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/facebook teu espaço.webp",
+      "before": 434979,
+      "after": 70818
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/radio 4.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients/radio 4.webp",
+      "before": 3136811,
+      "after": 277208
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/1.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/1.webp",
+      "before": 3396372,
+      "after": 235154
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/10.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/10.webp",
+      "before": 1917062,
+      "after": 105048
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/11.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/11.webp",
+      "before": 1314745,
+      "after": 105102
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/12.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/12.webp",
+      "before": 590678,
+      "after": 57130
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/13.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/13.webp",
+      "before": 382263,
+      "after": 62090
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/14.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/14.webp",
+      "before": 170759,
+      "after": 60112
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/15.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/15.webp",
+      "before": 1029285,
+      "after": 77730
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/16.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/16.webp",
+      "before": 1051675,
+      "after": 54412
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/17.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/17.webp",
+      "before": 893619,
+      "after": 70006
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/18.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/18.webp",
+      "before": 178689,
+      "after": 30992
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/19.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/19.webp",
+      "before": 1847899,
+      "after": 176412
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/2.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/2.webp",
+      "before": 496949,
+      "after": 65980
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/20.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/20.webp",
+      "before": 1341191,
+      "after": 96552
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/21.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/21.webp",
+      "before": 675075,
+      "after": 69662
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/3.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/3.webp",
+      "before": 2279274,
+      "after": 162786
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/4.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/4.webp",
+      "before": 215942,
+      "after": 43022
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/5.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/5.webp",
+      "before": 305968,
+      "after": 59902
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/6.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/6.webp",
+      "before": 276942,
+      "after": 39020
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/7.jpg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/7.webp",
+      "before": 228765,
+      "after": 61028
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/8.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/8.webp",
+      "before": 556467,
+      "after": 65186
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/9.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/clients - Copia/9.webp",
+      "before": 809823,
+      "after": 68512
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/dia das maes/1.jpg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/dia das maes/1.webp",
+      "before": 3419328,
+      "after": 963628
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/dia das maes/2.jpg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/dia das maes/2.webp",
+      "before": 476935,
+      "after": 63548
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/dia das maes/3.jpg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/dia das maes/3.webp",
+      "before": 449135,
+      "after": 68268
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/dia das maes/4.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/dia das maes/4.webp",
+      "before": 244390,
+      "after": 106826
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/dia das maes/5.jpg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/dia das maes/5.webp",
+      "before": 323700,
+      "after": 53586
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/facebook.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/facebook.webp",
+      "before": 219437,
+      "after": 10898
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/ico/logo com fundo cinza.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/ico/logo com fundo cinza.webp",
+      "before": 75814,
+      "after": 12558
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/instagram.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/instagram.webp",
+      "before": 76801,
+      "after": 11350
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/ki-publicidades-anunciantes-5.jpg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/ki-publicidades-anunciantes-5.webp",
+      "before": 54548,
+      "after": 17290
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/logo.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/logo.webp",
+      "before": 164570,
+      "after": 24832
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/mulher2025/1.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/mulher2025/1.webp",
+      "before": 729783,
+      "after": 77450
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/mulher2025/2.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/mulher2025/2.webp",
+      "before": 1340797,
+      "after": 89864
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/mulher2025/3.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/mulher2025/3.webp",
+      "before": 1031176,
+      "after": 91526
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/mulher2025/4.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/mulher2025/4.webp",
+      "before": 930818,
+      "after": 86890
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/natal/1.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/natal/1.webp",
+      "before": 864207,
+      "after": 114098
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/natal/2.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/natal/2.webp",
+      "before": 1714087,
+      "after": 87392
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/natal/3.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/natal/3.webp",
+      "before": 1928426,
+      "after": 154840
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/natal/4.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/natal/4.webp",
+      "before": 576615,
+      "after": 63298
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/natal/5.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/natal/5.webp",
+      "before": 1754096,
+      "after": 92080
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/natal/6.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/natal/6.webp",
+      "before": 1453223,
+      "after": 165394
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/pascoa/1.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/pascoa/1.webp",
+      "before": 1411052,
+      "after": 112346
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/pascoa/2.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/pascoa/2.webp",
+      "before": 3233408,
+      "after": 341406
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/pascoa/3.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/pascoa/3.webp",
+      "before": 5490522,
+      "after": 1348516
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/pascoa/4.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/pascoa/4.webp",
+      "before": 1188850,
+      "after": 117680
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/pascoa/5.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/pascoa/5.webp",
+      "before": 956683,
+      "after": 105760
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/pascoa/6.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/pascoa/6.webp",
+      "before": 2267420,
+      "after": 189670
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/pascoa/7.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/pascoa/7.webp",
+      "before": 2015462,
+      "after": 206852
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/radio/arenasertaneja.jpeg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/radio/arenasertaneja.webp",
+      "before": 130656,
+      "after": 95996
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/radio/bandasecompanhia.jpeg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/radio/bandasecompanhia.webp",
+      "before": 165798,
+      "after": 124230
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/radio/bausertanejo.jpeg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/radio/bausertanejo.webp",
+      "before": 188810,
+      "after": 144152
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/radio/emocoes.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/radio/emocoes.webp",
+      "before": 818672,
+      "after": 58866
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/radio/gaucho.jpeg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/radio/gaucho.webp",
+      "before": 116599,
+      "after": 86532
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/radio/geracao.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/radio/geracao.webp",
+      "before": 99012,
+      "after": 14906
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/radio/manhasertaneja.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/radio/manhasertaneja.webp",
+      "before": 308563,
+      "after": 115392
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/radio/santamissa.jpeg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/radio/santamissa.webp",
+      "before": 116013,
+      "after": 107898
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/radio/sertanejobomdemais.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/radio/sertanejobomdemais.webp",
+      "before": 199834,
+      "after": 66692
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/radio/somodao.jpeg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/radio/somodao.webp",
+      "before": 108348,
+      "after": 75920
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/radio/tardesertaneja.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/radio/tardesertaneja.webp",
+      "before": 124705,
+      "after": 84536
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/radio/teuespaconoticia.jpeg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/radio/teuespaconoticia.webp",
+      "before": 133218,
+      "after": 94694
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/radio 1.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/radio 1.webp",
+      "before": 1116309,
+      "after": 85846
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/radio 2.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/radio 2.webp",
+      "before": 1116309,
+      "after": 85846
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/radio 3.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/radio 3.webp",
+      "before": 1116309,
+      "after": 85846
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/radio 4.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/radio 4.webp",
+      "before": 3136811,
+      "after": 277208
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/radio 5.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/radio 5.webp",
+      "before": 1116309,
+      "after": 85846
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/radio.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/radio.webp",
+      "before": 308563,
+      "after": 115392
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/073807e2-bdb5-4a7e-a932-3bfacde9.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/073807e2-bdb5-4a7e-a932-3bfacde9.webp",
+      "before": 3234268,
+      "after": 340126
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/0b5146ba-acd9-45d0-a854-ca3efe27.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/0b5146ba-acd9-45d0-a854-ca3efe27.webp",
+      "before": 4321173,
+      "after": 583074
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/0bfbccfa-9070-4971-95a7-005c6abc.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/0bfbccfa-9070-4971-95a7-005c6abc.webp",
+      "before": 4863135,
+      "after": 786054
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/1.jfif",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/1.webp",
+      "before": 146954,
+      "after": 105958
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/1.jpeg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/1.webp",
+      "before": 524508,
+      "after": 196480
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/10.jfif",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/10.webp",
+      "before": 249041,
+      "after": 311778
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/106cda38-4254-4bfb-8726-2724a95a29a7.jfif",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/106cda38-4254-4bfb-8726-2724a95a29a7.webp",
+      "before": 184481,
+      "after": 155686
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/11.jfif",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/11.webp",
+      "before": 168080,
+      "after": 195748
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/12.jfif",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/12.webp",
+      "before": 418431,
+      "after": 571598
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/14327cf5-7936-46a1-90f1-9532745d.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/14327cf5-7936-46a1-90f1-9532745d.webp",
+      "before": 3999532,
+      "after": 495324
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/1797619131683-0-8.jfif",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/1797619131683-0-8.webp",
+      "before": 266206,
+      "after": 274624
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/1797619131684-1-7.jfif",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/1797619131684-1-7.webp",
+      "before": 520440,
+      "after": 448910
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/1797619131684-2-6.jfif",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/1797619131684-2-6.webp",
+      "before": 471424,
+      "after": 415410
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/1797619131684-3-5.jfif",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/1797619131684-3-5.webp",
+      "before": 416869,
+      "after": 336562
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/1797619131684-4-4.jfif",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/1797619131684-4-4.webp",
+      "before": 474171,
+      "after": 403008
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/1797619131684-5-3.jfif",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/1797619131684-5-3.webp",
+      "before": 467146,
+      "after": 394822
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/1797619131684-6-2.jfif",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/1797619131684-6-2.webp",
+      "before": 280362,
+      "after": 225744
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/1797619131685-7-1.jfif",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/1797619131685-7-1.webp",
+      "before": 265854,
+      "after": 209722
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/1798117046670-0-download.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/1798117046670-0-download.webp",
+      "before": 3270597,
+      "after": 314516
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/2.jfif",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/2.webp",
+      "before": 141621,
+      "after": 101150
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/2.jpeg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/2.webp",
+      "before": 293553,
+      "after": 85520
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/27d58e57-10b8-42ac-9357-c897fa5e.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/27d58e57-10b8-42ac-9357-c897fa5e.webp",
+      "before": 3485606,
+      "after": 299596
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/2f556928-ac1d-471b-846e-4c5680fc53e7.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/2f556928-ac1d-471b-846e-4c5680fc53e7.webp",
+      "before": 2030783,
+      "after": 255446
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/3.jfif",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/3.webp",
+      "before": 154102,
+      "after": 111092
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/3.jpeg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/3.webp",
+      "before": 414020,
+      "after": 152104
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/358aebcc-4059-4a3c-8ab0-b901b9b4.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/358aebcc-4059-4a3c-8ab0-b901b9b4.webp",
+      "before": 3399732,
+      "after": 311550
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/4.jfif",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/4.webp",
+      "before": 145398,
+      "after": 105480
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/4.jpeg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/4.webp",
+      "before": 186006,
+      "after": 76312
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/5.jfif",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/5.webp",
+      "before": 800267,
+      "after": 491438
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/5.jpeg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/5.webp",
+      "before": 228563,
+      "after": 98890
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/555c4cf3-2e8d-4f45-b990-a1436dbed340.jfif",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/555c4cf3-2e8d-4f45-b990-a1436dbed340.webp",
+      "before": 208132,
+      "after": 73750
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/5943a2ba-2507-40b0-9ff6-fdb298c9.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/5943a2ba-2507-40b0-9ff6-fdb298c9.webp",
+      "before": 3962071,
+      "after": 517282
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/594ba247-3184-42c7-83de-d47c8b36f512.jfif",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/594ba247-3184-42c7-83de-d47c8b36f512.webp",
+      "before": 414667,
+      "after": 192858
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/6.jfif",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/6.webp",
+      "before": 177895,
+      "after": 119330
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/6.jpeg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/6.webp",
+      "before": 266503,
+      "after": 110446
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/60288254-c6e7-4f86-9489-0153bf21df41.jfif",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/60288254-c6e7-4f86-9489-0153bf21df41.webp",
+      "before": 466016,
+      "after": 229446
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/644af395-de34-4a1d-9524-52db826217c9.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/644af395-de34-4a1d-9524-52db826217c9.webp",
+      "before": 2052468,
+      "after": 243814
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/648fa7cb-9417-4ab8-9852-b207cbe3a417.jfif",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/648fa7cb-9417-4ab8-9852-b207cbe3a417.webp",
+      "before": 252740,
+      "after": 196372
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/6ce0a8c8-552f-4322-a55e-f24b5e2e463d.jfif",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/6ce0a8c8-552f-4322-a55e-f24b5e2e463d.webp",
+      "before": 438430,
+      "after": 202548
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/6fe7e32a-3f82-43ef-a7ad-949c8c3fe145.jfif",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/6fe7e32a-3f82-43ef-a7ad-949c8c3fe145.webp",
+      "before": 176428,
+      "after": 135710
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/7.jfif",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/7.webp",
+      "before": 178914,
+      "after": 121380
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/7.jpeg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/7.webp",
+      "before": 318249,
+      "after": 146278
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/7475669.jpg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/7475669.webp",
+      "before": 547623,
+      "after": 133350
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/7bede616-6825-4f23-a362-6b6cb0b54a41.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/7bede616-6825-4f23-a362-6b6cb0b54a41.webp",
+      "before": 2033700,
+      "after": 242082
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/7c3f0158-4809-4865-aec1-2e1f4ee7.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/7c3f0158-4809-4865-aec1-2e1f4ee7.webp",
+      "before": 3104377,
+      "after": 352168
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/8.jfif",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/8.webp",
+      "before": 211967,
+      "after": 157204
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/8.jpeg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/8.webp",
+      "before": 417968,
+      "after": 153444
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/8a90455c-ec49-4efe-832b-d8f33a61.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/8a90455c-ec49-4efe-832b-d8f33a61.webp",
+      "before": 4249456,
+      "after": 571668
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/9.jpeg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/9.webp",
+      "before": 472605,
+      "after": 137630
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/91d5478d-927d-40b4-8260-fb520368e8fa.jfif",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/91d5478d-927d-40b4-8260-fb520368e8fa.webp",
+      "before": 454700,
+      "after": 218340
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/ac4a13fc-9b20-4c8f-94ba-1dd68dccfcb9.jfif",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/ac4a13fc-9b20-4c8f-94ba-1dd68dccfcb9.webp",
+      "before": 170032,
+      "after": 131298
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/aef66329-3f6f-4fe9-85f5-c1316e382c1e.jfif",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/aef66329-3f6f-4fe9-85f5-c1316e382c1e.webp",
+      "before": 391296,
+      "after": 175966
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/b6614591-1c12-477f-8691-b1cc2992-1-.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/b6614591-1c12-477f-8691-b1cc2992-1-.webp",
+      "before": 2886246,
+      "after": 430188
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/b6614591-1c12-477f-8691-b1cc2992.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/b6614591-1c12-477f-8691-b1cc2992.webp",
+      "before": 2886246,
+      "after": 430188
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/c22a2533-462b-4645-bc5b-40c91ed610dc.jfif",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/c22a2533-462b-4645-bc5b-40c91ed610dc.webp",
+      "before": 429089,
+      "after": 197468
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/c3e39f9d-4072-4209-806a-0a5245e5581b.jfif",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/c3e39f9d-4072-4209-806a-0a5245e5581b.webp",
+      "before": 420135,
+      "after": 194324
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/cc26f676-2954-44d6-90d0-42af69c20088.jfif",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/cc26f676-2954-44d6-90d0-42af69c20088.webp",
+      "before": 249912,
+      "after": 98522
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/d4c0cb00-27ae-4251-9a75-c15e9151d4a8.jfif",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/d4c0cb00-27ae-4251-9a75-c15e9151d4a8.webp",
+      "before": 157572,
+      "after": 108656
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/dd276fe6-1af3-40f0-ac03-3a67611f.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/dd276fe6-1af3-40f0-ac03-3a67611f.webp",
+      "before": 2333421,
+      "after": 195762
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/e8131ac1-2a6a-40ef-9046-17c70eb6e813.jfif",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/e8131ac1-2a6a-40ef-9046-17c70eb6e813.webp",
+      "before": 523133,
+      "after": 238490
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/f86e6164-62f7-4a54-b997-deafe560.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/f86e6164-62f7-4a54-b997-deafe560.webp",
+      "before": 2081741,
+      "after": 118078
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/img-20260401-wa0100.jpg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/img-20260401-wa0100.webp",
+      "before": 187431,
+      "after": 133506
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/img_5901.jpg.jpeg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/img_5901.jpg.webp",
+      "before": 13564512,
+      "after": 1599786
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/img_5904.jpg.jpeg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/img_5904.jpg.webp",
+      "before": 13263820,
+      "after": 1422282
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/img_5905.jpg.jpeg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/img_5905.jpg.webp",
+      "before": 12587706,
+      "after": 1022764
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/img_5906.jpg.jpeg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/img_5906.jpg.webp",
+      "before": 13682564,
+      "after": 1576348
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/img_5907.jpg.jpeg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/img_5907.jpg.webp",
+      "before": 13194036,
+      "after": 1432036
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/img_5908.jpg.jpeg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/img_5908.jpg.webp",
+      "before": 14130632,
+      "after": 1846856
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/img_5909.jpg.jpeg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/img_5909.jpg.webp",
+      "before": 28982178,
+      "after": 2934196
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/noticia.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/noticia.webp",
+      "before": 1187191,
+      "after": 60128
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/screenshot_2026-02-03-10-53-54-351_com.instagram.android.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/screenshot_2026-02-03-10-53-54-351_com.instagram.android.webp",
+      "before": 1410591,
+      "after": 87136
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/screenshot_2026-04-01-22-42-22-440_com.google.android.apps.docs.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/screenshot_2026-04-01-22-42-22-440_com.google.android.apps.docs.webp",
+      "before": 2348803,
+      "after": 299242
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/whatsapp-image-2026-06-27-at-16.32.44.jpeg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/whatsapp-image-2026-06-27-at-16.32.44.webp",
+      "before": 324831,
+      "after": 335164
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/whatsapp-image-2026-06-27-at-16.32.441.jpeg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/whatsapp-image-2026-06-27-at-16.32.441.webp",
+      "before": 168388,
+      "after": 132948
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/whatsapp-image-2026-06-27-at-16.32.45.jpeg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/whatsapp-image-2026-06-27-at-16.32.45.webp",
+      "before": 281182,
+      "after": 272046
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/whatsapp-image-2026-06-27-at-16.32.4511.jpeg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/whatsapp-image-2026-06-27-at-16.32.4511.webp",
+      "before": 178841,
+      "after": 128404
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/whatsapp-image-2026-06-27-at-16.38.13.jpeg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/uploads/whatsapp-image-2026-06-27-at-16.38.13.webp",
+      "before": 146039,
+      "after": 95560
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/viagem/1.jpg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/viagem/1.webp",
+      "before": 240074,
+      "after": 184786
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/viagem/10.jpg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/viagem/10.webp",
+      "before": 157377,
+      "after": 156952
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/viagem/11.jpg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/viagem/11.webp",
+      "before": 216632,
+      "after": 247840
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/viagem/12.jpg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/viagem/12.webp",
+      "before": 167767,
+      "after": 172352
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/viagem/13.jpg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/viagem/13.webp",
+      "before": 169198,
+      "after": 181978
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/viagem/14.jpg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/viagem/14.webp",
+      "before": 134337,
+      "after": 126650
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/viagem/15.jpg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/viagem/15.webp",
+      "before": 124495,
+      "after": 117250
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/viagem/16.jpg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/viagem/16.webp",
+      "before": 140328,
+      "after": 142380
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/viagem/17.jpg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/viagem/17.webp",
+      "before": 101895,
+      "after": 85148
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/viagem/18.jpg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/viagem/18.webp",
+      "before": 100074,
+      "after": 81938
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/viagem/19.jpg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/viagem/19.webp",
+      "before": 102859,
+      "after": 60082
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/viagem/2.jpg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/viagem/2.webp",
+      "before": 102603,
+      "after": 88988
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/viagem/3.jpg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/viagem/3.webp",
+      "before": 120965,
+      "after": 117912
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/viagem/4.jpg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/viagem/4.webp",
+      "before": 121159,
+      "after": 104692
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/viagem/5.jpg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/viagem/5.webp",
+      "before": 134259,
+      "after": 127504
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/viagem/6.jpg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/viagem/6.webp",
+      "before": 92231,
+      "after": 65596
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/viagem/7.jpg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/viagem/7.webp",
+      "before": 132820,
+      "after": 129442
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/viagem/8.jpg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/viagem/8.webp",
+      "before": 171597,
+      "after": 182864
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/viagem/9.jpg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/viagem/9.webp",
+      "before": 132321,
+      "after": 132668
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/whatsapp.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/whatsapp.webp",
+      "before": 60909,
+      "after": 16644
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/logo/logo arte natal.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/logo/logo arte natal.webp",
+      "before": 488824,
+      "after": 68846
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/logo/logo-removebg-preview.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/logo/logo-removebg-preview.webp",
+      "before": 195294,
+      "after": 34354
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/160204435_4052273491484482_4328431313744047666_n (1).png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/160204435_4052273491484482_4328431313744047666_n (1).webp",
+      "before": 959340,
+      "after": 78774
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/3723645.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/3723645.webp",
+      "before": 8294782,
+      "after": 562514
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/TABELA  (1) (2).png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/TABELA  (1) (2).webp",
+      "before": 172872,
+      "after": 44292
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/anuncie - Copia.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/anuncie - Copia.webp",
+      "before": 1475898,
+      "after": 144886
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/anuncie.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/anuncie.webp",
+      "before": 3988580,
+      "after": 228394
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/1.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/1.webp",
+      "before": 1816737,
+      "after": 281494
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/10.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/10.webp",
+      "before": 343409,
+      "after": 37208
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/11.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/11.webp",
+      "before": 1068935,
+      "after": 108746
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/12.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/12.webp",
+      "before": 458038,
+      "after": 52276
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/13.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/13.webp",
+      "before": 98518,
+      "after": 59342
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/14.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/14.webp",
+      "before": 493970,
+      "after": 67354
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/15.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/15.webp",
+      "before": 414356,
+      "after": 71412
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/16.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/16.webp",
+      "before": 732263,
+      "after": 48694
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/17.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/17.webp",
+      "before": 849630,
+      "after": 67224
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/18.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/18.webp",
+      "before": 114176,
+      "after": 28238
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/19.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/19.webp",
+      "before": 1622904,
+      "after": 159348
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/2.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/2.webp",
+      "before": 897349,
+      "after": 71446
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/20.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/20.webp",
+      "before": 1280215,
+      "after": 84676
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/21.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/21.webp",
+      "before": 610384,
+      "after": 72666
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/22.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/22.webp",
+      "before": 1090491,
+      "after": 83718
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/3.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/3.webp",
+      "before": 215377,
+      "after": 72064
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/4.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/4.webp",
+      "before": 73389,
+      "after": 35804
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/5.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/5.webp",
+      "before": 98215,
+      "after": 55190
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/6.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/6.webp",
+      "before": 81288,
+      "after": 35982
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/7.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/7.webp",
+      "before": 105416,
+      "after": 68924
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/8.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/8.webp",
+      "before": 320889,
+      "after": 59914
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/9.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/9.webp",
+      "before": 676292,
+      "after": 60960
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/banner.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/banner.webp",
+      "before": 415524,
+      "after": 69436
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/facebook teu espaço.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients/facebook teu espaço.webp",
+      "before": 589774,
+      "after": 86692
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/1.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/1.webp",
+      "before": 725084,
+      "after": 112564
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/10.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/10.webp",
+      "before": 416197,
+      "after": 39108
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/11.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/11.webp",
+      "before": 1314745,
+      "after": 105102
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/12.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/12.webp",
+      "before": 590678,
+      "after": 57130
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/13.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/13.webp",
+      "before": 382263,
+      "after": 62090
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/14.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/14.webp",
+      "before": 899127,
+      "after": 70046
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/15.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/15.webp",
+      "before": 577012,
+      "after": 76530
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/16.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/16.webp",
+      "before": 1051675,
+      "after": 54412
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/17.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/17.webp",
+      "before": 893619,
+      "after": 70006
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/18.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/18.webp",
+      "before": 178689,
+      "after": 30992
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/19.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/19.webp",
+      "before": 1847899,
+      "after": 176412
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/2.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/2.webp",
+      "before": 599879,
+      "after": 57350
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/20.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/20.webp",
+      "before": 1341191,
+      "after": 96552
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/21.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/21.webp",
+      "before": 722395,
+      "after": 68710
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/22.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/22.webp",
+      "before": 1589312,
+      "after": 101248
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/3.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/3.webp",
+      "before": 634236,
+      "after": 75840
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/4.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/4.webp",
+      "before": 215942,
+      "after": 43022
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/5.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/5.webp",
+      "before": 305968,
+      "after": 59902
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/6.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/6.webp",
+      "before": 276942,
+      "after": 39020
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/7.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/7.webp",
+      "before": 444696,
+      "after": 70716
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/8.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/8.webp",
+      "before": 556467,
+      "after": 65186
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/9.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/clients - Copia/9.webp",
+      "before": 809823,
+      "after": 68512
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/facebook.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/facebook.webp",
+      "before": 219437,
+      "after": 10898
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/ico/logo com fundo cinza.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/ico/logo com fundo cinza.webp",
+      "before": 75814,
+      "after": 12558
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/instagram.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/instagram.webp",
+      "before": 76801,
+      "after": 11350
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/ki-publicidades-anunciantes-5.jpg",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/ki-publicidades-anunciantes-5.webp",
+      "before": 54548,
+      "after": 17290
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/logo.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/logo.webp",
+      "before": 195294,
+      "after": 34354
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/radio 1.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/radio 1.webp",
+      "before": 308563,
+      "after": 115392
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/radio 2.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/radio 2.webp",
+      "before": 199834,
+      "after": 66692
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/radio 3.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/radio 3.webp",
+      "before": 245580,
+      "after": 79492
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/radio 4.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/radio 4.webp",
+      "before": 269210,
+      "after": 84168
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/radio.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/radio.webp",
+      "before": 3283891,
+      "after": 129454
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/whatsapp.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/images/whatsapp.webp",
+      "before": 60909,
+      "after": 16644
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/qrplus.com.br-637604133476539164.png",
+      "output": "/home/runner/work/teuespaconoticia/teuespaconoticia/site/qrplus.com.br-637604133476539164.webp",
+      "before": 5645,
+      "after": 508
+    }
+  ],
+  "skippedFiles": [
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/75651470.png",
+      "reason": "arquivo muito pequeno/inválido"
+    },
+    {
+      "file": "/home/runner/work/teuespaconoticia/teuespaconoticia/images/radio 3saiu.png",
+      "reason": "arquivo muito pequeno/inválido"
+    }
+  ]
+}
