@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Thu, 24 Dec 2026 02:14:53 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 03:00:47 GMT</lastBuildDate>
+    <item>
+      <title>Câmara do DF aprova em 1º turno estatal para socorrer BRB</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-24-camara-do-df-aprova-em-1fab36142d.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-24-camara-do-df-aprova-em-1fab36142d.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/g60cSnCebfnM_IkGRwNKFLnoQN0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/11/bdf-20250617-174010-a9abf5.jpg?itok=FqUhwZWX" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/g60cSnCebfnM_IkGRwNKFLnoQN0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/11/bdf-20250617-174010-a9abf5.jpg?itok=FqUhwZWX" medium="image" />
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Política</category>
+    </item>
     <item>
       <title>Prefeitura do Rio prevê calor de 40ºC por ao menos três dias seguidos</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-23-prefeitura-do-rio-prev-76910f06d9.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://canoinhas.atende.net/static/portal/img/2026/12/20/img_DA11FCDC25F3EF812D0AC5AEB6D2E7020992D7D9_400x400.jpeg" medium="image" />
       <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
       <category>Canoinhas</category>
-    </item>
-    <item>
-      <title>Sonoridades de Brasília embalam programa Meu Pedaço do Brasil</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-20-sonoridades-de-brasili-823943de5a.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-20-sonoridades-de-brasili-823943de5a.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/HOyL13lXwIN54tJ8RgzqfXA9Vq0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/tv-brasil-meu-pedaco-do-brasil-bruno-barros-e-ian-coury-divulgacao-tv-brasil.jpg?itok=wFxEI3Vr" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/HOyL13lXwIN54tJ8RgzqfXA9Vq0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/tv-brasil-meu-pedaco-do-brasil-bruno-barros-e-ian-coury-divulgacao-tv-brasil.jpg?itok=wFxEI3Vr" medium="image" />
-      <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Cultura</category>
     </item>
   </channel>
 </rss>
