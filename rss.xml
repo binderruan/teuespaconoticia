@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:57:47 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:00:46 GMT</lastBuildDate>
+    <item>
+      <title>Fachin: ameaças a membros do STF afrontam independência do Judiciário</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-24-fachin-ameacas-a-membr-377b6128e4.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-24-fachin-ameacas-a-membr-377b6128e4.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/00la0Znc8jkER1Fr-DFEPKE__fU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/09/pacto-feminicidio-mc_abr_09122026-8.jpg?itok=GQqM95JE" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/00la0Znc8jkER1Fr-DFEPKE__fU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/09/pacto-feminicidio-mc_abr_09122026-8.jpg?itok=GQqM95JE" medium="image" />
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Justiça</category>
+    </item>
     <item>
       <title>Com bandeira tarifária verde, energia não terá custo extra em janeiro</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-24-com-bandeira-tarifaria-e54255c7cc.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/hvOoq9rPfcyyY1YBrBD2MX0Fn3s=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/14/03022025-6dmkii-_mg_2067_raphagarcia.jpg?itok=TfICgmNF" medium="image" />
       <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
       <category>Política</category>
-    </item>
-    <item>
-      <title>Pérola Negra encerra programação do Natal em Família em Canoinhas</title>
-      <link>https://teuespaco.com.br/materia-prefeitura-canoinhas-2026-12-20-perola-negra-enc-12d9355536.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-prefeitura-canoinhas-2026-12-20-perola-negra-enc-12d9355536.html</guid>
-      <enclosure url="https://canoinhas.atende.net/static/portal/img/2026/12/20/img_6203358D819A84B72FBDCDD734C8FCE20DDF8BCF_400x400.jpeg" type="image/jpeg" length="0" />
-      <media:content url="https://canoinhas.atende.net/static/portal/img/2026/12/20/img_6203358D819A84B72FBDCDD734C8FCE20DDF8BCF_400x400.jpeg" medium="image" />
-      <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Canoinhas</category>
     </item>
   </channel>
 </rss>
