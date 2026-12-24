@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Thu, 24 Dec 2026 15:00:46 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 16:13:33 GMT</lastBuildDate>
+    <item>
+      <title>Governo brasileiro repudia declarações dos EUA contra Cuba</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-24-governo-brasileiro-rep-99368ebf75.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-24-governo-brasileiro-rep-99368ebf75.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/YcCciXMN9oMVJDlPufordK1HzuM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/pzzb1932.jpg?itok=9YXhuKhU" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/YcCciXMN9oMVJDlPufordK1HzuM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/pzzb1932.jpg?itok=9YXhuKhU" medium="image" />
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Internacional</category>
+    </item>
     <item>
       <title>Fachin: ameaças a membros do STF afrontam independência do Judiciário</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-24-fachin-ameacas-a-membr-377b6128e4.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/CzeDBlUsX_vSUspgpiWiZ36ojEk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/22/temepstado-foz-do-iguacu.jpg?itok=C23VME2O" medium="image" />
       <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
       <category>Política</category>
-    </item>
-    <item>
-      <title>Começa hoje julgamento sobre decisões monocráticas no STF</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-21-comeca-hoje-julgamento-fc7e648ebf.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-21-comeca-hoje-julgamento-fc7e648ebf.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/b9_xkxo4I_xEfoAnk4g8PoAHQHI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/fachada_supremo_stf.jpg?itok=4V2WUiHX" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/b9_xkxo4I_xEfoAnk4g8PoAHQHI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/fachada_supremo_stf.jpg?itok=4V2WUiHX" medium="image" />
-      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Justiça</category>
     </item>
   </channel>
 </rss>
