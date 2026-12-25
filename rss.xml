@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Thu, 24 Dec 2026 21:19:54 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 01:32:02 GMT</lastBuildDate>
+    <item>
+      <title>Voos cancelados causam impacto no Aeroporto Internacional de Guarulhos</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-24-voos-cancelados-causam-415f572428.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-24-voos-cancelados-causam-415f572428.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/4HWYVYjLMcUa6GhWEtA2HfCdLU0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/10/21/aeroporto_guarulhos_05.jpg?itok=0U10uJ9u" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/4HWYVYjLMcUa6GhWEtA2HfCdLU0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/10/21/aeroporto_guarulhos_05.jpg?itok=0U10uJ9u" medium="image" />
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Geral</category>
+    </item>
     <item>
       <title>Plataforma P-79 atinge topo de produção diária de 180 mil barris</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-24-plataforma-p-79-atinge-1bd88c26c2.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/8xKnEyqUHJZsuYarazDivEW5DOQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/12/09/camaras_pm_sp_01.jpg?itok=H6NLRgQs" medium="image" />
       <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
       <category>Direitos Humanos</category>
-    </item>
-    <item>
-      <title>Maioria dos consumidores deixa compras de Natal para a última semana</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-21-maioria-dos-consumidor-83133dda87.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-21-maioria-dos-consumidor-83133dda87.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/m6pegF0URI83fij1x2AmbDXZEko=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/03/0g0a8129.jpg?itok=HmrFm0mh" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/m6pegF0URI83fij1x2AmbDXZEko=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/03/0g0a8129.jpg?itok=HmrFm0mh" medium="image" />
-      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Economia</category>
     </item>
   </channel>
 </rss>
