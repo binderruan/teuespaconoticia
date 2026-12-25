@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Fri, 25 Dec 2026 15:43:10 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 20:55:03 GMT</lastBuildDate>
     <item>
       <title>PGR pede que Fachin reassuma relatoria do caso Master</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-25-pgr-pede-que-fachin-re-16420344da.html</link>
@@ -14,6 +14,15 @@
       <media:content url="https://imagens.ebc.com.br/l610bzbYOeJw0_H8LndxFre0Lik=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/09/54973808259_d312564208_o.jpg?itok=txt0VMqf" medium="image" />
       <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
       <category>Justiça</category>
+    </item>
+    <item>
+      <title>Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-25-perdao-de-dividas-do-m-71848705e9.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-25-perdao-de-dividas-do-m-71848705e9.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/dScLhhebyhqZIGFct58IhSF9y4c=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/17/_raf2066-21_1.jpg?itok=T0ab_ihW" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/dScLhhebyhqZIGFct58IhSF9y4c=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/17/_raf2066-21_1.jpg?itok=T0ab_ihW" medium="image" />
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Economia</category>
     </item>
     <item>
       <title>GDF cria estatal para administrar reestruturação do BRB</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/uO9eJaMe5PBo7fSYtnqHT73SWoM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/01/09/0d7a5833.jpg?itok=ry8qeRZ_" medium="image" />
       <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
       <category>Saúde</category>
-    </item>
-    <item>
-      <title>André Mendonça suspende julgamento de decisões monocráticas</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-22-andre-mendonca-suspend-c9d17f8e4f.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-22-andre-mendonca-suspend-c9d17f8e4f.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/YD3CqMBDU-ybo1dlEp73eVe5gLY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/52733072438_a841b60b4d_o.jpg?itok=Tykkm2PN" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/YD3CqMBDU-ybo1dlEp73eVe5gLY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/52733072438_a841b60b4d_o.jpg?itok=Tykkm2PN" medium="image" />
-      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Justiça</category>
     </item>
   </channel>
 </rss>
