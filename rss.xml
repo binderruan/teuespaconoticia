@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Fri, 25 Dec 2026 03:01:23 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:07:20 GMT</lastBuildDate>
+    <item>
+      <title>Em pronunciamento, Lula celebra fim da escala 6x1 e das bets</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-25-em-pronunciamento-lula-c4e78620e4.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-25-em-pronunciamento-lula-c4e78620e4.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/6ebtL1Wdl0kscWj-OMGd2bwqpgI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/lulapronunciamento.jpg?itok=HmatpT1r" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/6ebtL1Wdl0kscWj-OMGd2bwqpgI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/lulapronunciamento.jpg?itok=HmatpT1r" medium="image" />
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Política</category>
+    </item>
     <item>
       <title>Cidade de São Paulo registra a maior temperatura do ano: 36,9ᵒC</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-25-cidade-de-sao-paulo-re-2e12b6816f.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://canoinhas.atende.net/static/portal/img/2026/12/20/img_8C88F9DE9130511688EAC9FFB45F3C51771596B0_400x400.jpeg" medium="image" />
       <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
       <category>Canoinhas</category>
-    </item>
-    <item>
-      <title>Plenário do STF vai avaliar adiamento da reforma tributária para março</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-21-plenario-do-stf-vai-av-c517ec2cde.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-21-plenario-do-stf-vai-av-c517ec2cde.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/FUDxhrfoK1s5dUfKzeGqGyJGijk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/11042023-pzzb9218.jpg?itok=yAMXSupq" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/FUDxhrfoK1s5dUfKzeGqGyJGijk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/11042023-pzzb9218.jpg?itok=yAMXSupq" medium="image" />
-      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Justiça</category>
     </item>
   </channel>
 </rss>
