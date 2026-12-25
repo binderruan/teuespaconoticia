@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Fri, 25 Dec 2026 15:01:41 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 15:43:10 GMT</lastBuildDate>
     <item>
       <title>PGR pede que Fachin reassuma relatoria do caso Master</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-25-pgr-pede-que-fachin-re-16420344da.html</link>
@@ -14,6 +14,15 @@
       <media:content url="https://imagens.ebc.com.br/l610bzbYOeJw0_H8LndxFre0Lik=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/09/54973808259_d312564208_o.jpg?itok=txt0VMqf" medium="image" />
       <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
       <category>Justiça</category>
+    </item>
+    <item>
+      <title>GDF cria estatal para administrar reestruturação do BRB</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-25-gdf-cria-estatal-para-fa6e97484e.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-25-gdf-cria-estatal-para-fa6e97484e.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/eCCpNA4vV6fsJkvLzv6mD-Tsxrc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/11/dji_20261211141104_0376_d-18.jpg?itok=kA-goT0A" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/eCCpNA4vV6fsJkvLzv6mD-Tsxrc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/11/dji_20261211141104_0376_d-18.jpg?itok=kA-goT0A" medium="image" />
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Política</category>
     </item>
     <item>
       <title>Em pronunciamento, Lula celebra fim da escala 6x1 e das bets</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/YD3CqMBDU-ybo1dlEp73eVe5gLY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/52733072438_a841b60b4d_o.jpg?itok=Tykkm2PN" medium="image" />
       <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
       <category>Justiça</category>
-    </item>
-    <item>
-      <title>Policlínica terá dois dias de atendimento durante o recesso</title>
-      <link>https://teuespaco.com.br/materia-prefeitura-canoinhas-2026-12-21-policlinica-tera-437ccae4a3.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-prefeitura-canoinhas-2026-12-21-policlinica-tera-437ccae4a3.html</guid>
-      <enclosure url="https://canoinhas.atende.net/static/portal/img/2026/12/21/img_37AF733968D21F1E6739E40F3CC18B4AC05A4EA5_400x400.jpeg" type="image/jpeg" length="0" />
-      <media:content url="https://canoinhas.atende.net/static/portal/img/2026/12/21/img_37AF733968D21F1E6739E40F3CC18B4AC05A4EA5_400x400.jpeg" medium="image" />
-      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Canoinhas</category>
     </item>
   </channel>
 </rss>
