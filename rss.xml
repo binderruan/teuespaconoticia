@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Fri, 25 Dec 2026 20:55:03 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:01:45 GMT</lastBuildDate>
     <item>
       <title>PGR pede que Fachin reassuma relatoria do caso Master</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-25-pgr-pede-que-fachin-re-16420344da.html</link>
@@ -32,6 +32,15 @@
       <media:content url="https://imagens.ebc.com.br/eCCpNA4vV6fsJkvLzv6mD-Tsxrc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/11/dji_20261211141104_0376_d-18.jpg?itok=kA-goT0A" medium="image" />
       <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
       <category>Política</category>
+    </item>
+    <item>
+      <title>Exposição no Rio traz a história de quilombos do Pará e do Maranhão</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-25-exposicao-no-rio-traz-31a61c9cec.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-25-exposicao-no-rio-traz-31a61c9cec.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/zgwGbNKEPD6pqLlCk9I3xqWYUB8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/25/whatsapp_image_2026-12-25_at_10.04.51_3.jpeg?itok=q-M5Ar-2" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/zgwGbNKEPD6pqLlCk9I3xqWYUB8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/25/whatsapp_image_2026-12-25_at_10.04.51_3.jpeg?itok=q-M5Ar-2" medium="image" />
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Cultura</category>
     </item>
     <item>
       <title>Em pronunciamento, Lula celebra fim da escala 6x1 e das bets</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/2b17V0btgHIkB9Ac5tPq1CJB828=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/21/guilherme_schimidt_bronze_world_masters_judo_2026.jpg.jpg?itok=tGSdmMle" medium="image" />
       <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
       <category>Esportes</category>
-    </item>
-    <item>
-      <title>Anvisa proíbe venda de incensos, cosméticos e produto médico</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-22-anvisa-proibe-venda-de-8e6ada2f4d.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-22-anvisa-proibe-venda-de-8e6ada2f4d.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/uO9eJaMe5PBo7fSYtnqHT73SWoM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/01/09/0d7a5833.jpg?itok=ry8qeRZ_" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/uO9eJaMe5PBo7fSYtnqHT73SWoM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/01/09/0d7a5833.jpg?itok=ry8qeRZ_" medium="image" />
-      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Saúde</category>
     </item>
   </channel>
 </rss>
