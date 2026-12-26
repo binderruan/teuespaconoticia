@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sat, 26 Dec 2026 03:00:47 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 06:58:39 GMT</lastBuildDate>
+    <item>
+      <title>Mato Grosso do Sul sofre com chuvas; duas mortes foram confirmadas</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-26-mato-grosso-do-sul-sof-4e7b4e6612.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-26-mato-grosso-do-sul-sof-4e7b4e6612.html</guid>
+      <enclosure url="https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png" type="image/png" length="0" />
+      <media:content url="https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png" medium="image" />
+      <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Meio Ambiente</category>
+    </item>
     <item>
       <title>Banco do Brasil passa a vender eSIM dos Correios por aplicativo</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-26-banco-do-brasil-passa-fe5de4dcdb.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/00cCoM90uMve0RPXN9fGmpgRXBk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/10/reuniao_de_lideres-4.jpg?itok=DBvfTSMF" medium="image" />
       <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
       <category>Política</category>
-    </item>
-    <item>
-      <title>Governo não encontra novas manchas de óleo no mar do Nordeste</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-22-governo-nao-encontra-n-7afc96fe4f.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-22-governo-nao-encontra-n-7afc96fe4f.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/cm6dWa0RYtDdM9C8A_TGh68asbk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/24/dji_0191.jpg?itok=EmJtD2Fe" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/cm6dWa0RYtDdM9C8A_TGh68asbk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/24/dji_0191.jpg?itok=EmJtD2Fe" medium="image" />
-      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Meio Ambiente</category>
     </item>
   </channel>
 </rss>
