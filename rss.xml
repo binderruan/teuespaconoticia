@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sat, 26 Dec 2026 09:00:46 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 14:02:22 GMT</lastBuildDate>
     <item>
       <title>Síndrome Respiratória Aguda Grave mantém aumento no país</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-26-sindrome-respiratoria-5125721238.html</link>
@@ -23,6 +23,15 @@
       <media:content url="https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png" medium="image" />
       <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
       <category>Meio Ambiente</category>
+    </item>
+    <item>
+      <title>Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC)</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-26-incendio-em-lar-de-ido-5d79a86cb8.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-26-incendio-em-lar-de-ido-5d79a86cb8.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/iQJrrJD740RlC9ha4IBDSEJlzeQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/26/incendiosc.jpg?itok=hyXu-aFK" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/iQJrrJD740RlC9ha4IBDSEJlzeQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/26/incendiosc.jpg?itok=hyXu-aFK" medium="image" />
+      <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Geral</category>
     </item>
     <item>
       <title>Banco do Brasil passa a vender eSIM dos Correios por aplicativo</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/8gFCeGTxCycRH0yI4zHA3TNklYo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/05/pzzb4111.jpg?itok=Hx9G-ixJ" medium="image" />
       <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
       <category>Geral</category>
-    </item>
-    <item>
-      <title>Receita abre consulta a lote da malha fina do Imposto de renda</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-22-receita-abre-consulta-e908708c1f.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-22-receita-abre-consulta-e908708c1f.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/1wTN4qRlB7JbG_ns2lmPUyfGpm8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/03/24/_mg_6798.jpg?itok=MmuA2t2H" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/1wTN4qRlB7JbG_ns2lmPUyfGpm8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/03/24/_mg_6798.jpg?itok=MmuA2t2H" medium="image" />
-      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Economia</category>
     </item>
   </channel>
 </rss>
