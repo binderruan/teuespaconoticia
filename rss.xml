@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sat, 26 Dec 2026 18:51:31 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 21:00:58 GMT</lastBuildDate>
     <item>
       <title>Síndrome Respiratória Aguda Grave mantém aumento no país</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-26-sindrome-respiratoria-5125721238.html</link>
@@ -14,6 +14,15 @@
       <media:content url="https://imagens.ebc.com.br/W6l42QD9y_Eco1pOQrHVnlrHXK8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/faixa_de_pedestre_no_df_completa_20_anos_-_arquivo_agencia_brasil.jpg?itok=7Adk_l91" medium="image" />
       <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
       <category>Saúde</category>
+    </item>
+    <item>
+      <title>Palmeirenses Gómez e Flaco disputam Rei da America com Messi e Paredes</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-26-palmeirenses-gomez-e-f-8327abe598.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-26-palmeirenses-gomez-e-f-8327abe598.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/0wZnjhWlyp0XqMfdeLGqbCL4dFA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/53117579548_15ba75de02_o.jpg?itok=J1Rma7FQ" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/0wZnjhWlyp0XqMfdeLGqbCL4dFA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/53117579548_15ba75de02_o.jpg?itok=J1Rma7FQ" medium="image" />
+      <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Esportes</category>
     </item>
     <item>
       <title>Mato Grosso do Sul sofre com chuvas; duas mortes foram confirmadas</title>
@@ -266,15 +275,6 @@
       <media:content url="https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png" medium="image" />
       <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
       <category>Geral</category>
-    </item>
-    <item>
-      <title>Anac amplia presença de fiscais em 19 aeroportos do país</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-23-anac-amplia-presenca-d-975608590d.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-23-anac-amplia-presenca-d-975608590d.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/mgUs6U1bsRy5mvmwSTDBvG7Qk8k=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/06/17/img_6623.jpg.jpg?itok=iD9bi2Fm" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/mgUs6U1bsRy5mvmwSTDBvG7Qk8k=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/06/17/img_6623.jpg.jpg?itok=iD9bi2Fm" medium="image" />
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Economia</category>
     </item>
   </channel>
 </rss>
