@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Fri, 25 Dec 2026 21:01:45 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:54:49 GMT</lastBuildDate>
     <item>
       <title>PGR pede que Fachin reassuma relatoria do caso Master</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-25-pgr-pede-que-fachin-re-16420344da.html</link>
@@ -68,6 +68,15 @@
       <media:content url="https://imagens.ebc.com.br/lhZQ9ArX9Pe2q5KhVik_6XDvHw4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/brincadeiras_de_criancas_3_0.jpeg?itok=Tzvo3-1W" medium="image" />
       <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
       <category>Direitos Humanos</category>
+    </item>
+    <item>
+      <title>Arborização ajuda a reduzir calor extremo nas cidades em até 8°C</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-25-arborizacao-ajuda-a-re-61ac08da86.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-25-arborizacao-ajuda-a-re-61ac08da86.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/YaWcQCHa2XtX6W-YjQIl3jREZPY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017599_0.jpg?itok=-nNGqgXZ" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/YaWcQCHa2XtX6W-YjQIl3jREZPY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017599_0.jpg?itok=-nNGqgXZ" medium="image" />
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Meio Ambiente</category>
     </item>
     <item>
       <title>Voos cancelados causam impacto no Aeroporto Internacional de Guarulhos</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/7R9Zfi64JVTFaVpNl2pPWsjYmRw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/03/17/0g0a0907.jpg?itok=sJ0v_O2h" medium="image" />
       <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
       <category>Justiça</category>
-    </item>
-    <item>
-      <title>Brasil encerra World Masters de Judô com um ouro e dois bronzes</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-22-brasil-encerra-world-m-9662c784b8.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-22-brasil-encerra-world-m-9662c784b8.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/2b17V0btgHIkB9Ac5tPq1CJB828=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/21/guilherme_schimidt_bronze_world_masters_judo_2026.jpg.jpg?itok=tGSdmMle" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/2b17V0btgHIkB9Ac5tPq1CJB828=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/21/guilherme_schimidt_bronze_world_masters_judo_2026.jpg.jpg?itok=tGSdmMle" medium="image" />
-      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Esportes</category>
     </item>
   </channel>
 </rss>
