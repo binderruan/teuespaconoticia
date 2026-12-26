@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sat, 26 Dec 2026 14:02:22 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 15:00:44 GMT</lastBuildDate>
     <item>
       <title>Síndrome Respiratória Aguda Grave mantém aumento no país</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-26-sindrome-respiratoria-5125721238.html</link>
@@ -23,6 +23,15 @@
       <media:content url="https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png" medium="image" />
       <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
       <category>Meio Ambiente</category>
+    </item>
+    <item>
+      <title>Justiça manda restabelecer energia a consumidores no Rio</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-26-justica-manda-restabel-1697dd0721.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-26-justica-manda-restabel-1697dd0721.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/h6ZNZb-PLJaPv8aPRMH4uPLNIig=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/10/14/bom_retiro_luz05.jpg?itok=twWEt6AF" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/h6ZNZb-PLJaPv8aPRMH4uPLNIig=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/10/14/bom_retiro_luz05.jpg?itok=twWEt6AF" medium="image" />
+      <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Geral</category>
     </item>
     <item>
       <title>Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC)</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/NyTr0UfnAEEi1b0lpju4-nhLiJ4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/53186968519_a5fc7f7042_o.jpg?itok=3vC7JfPh" medium="image" />
       <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
       <category>Justiça</category>
-    </item>
-    <item>
-      <title>Seis em cada dez roubos na capital paulista têm celulares como alvo</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-22-seis-em-cada-dez-roubo-8b74003343.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-22-seis-em-cada-dez-roubo-8b74003343.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/8gFCeGTxCycRH0yI4zHA3TNklYo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/05/pzzb4111.jpg?itok=Hx9G-ixJ" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/8gFCeGTxCycRH0yI4zHA3TNklYo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/05/pzzb4111.jpg?itok=Hx9G-ixJ" medium="image" />
-      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Geral</category>
     </item>
   </channel>
 </rss>
