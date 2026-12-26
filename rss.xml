@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sat, 26 Dec 2026 00:54:49 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 03:00:47 GMT</lastBuildDate>
+    <item>
+      <title>Banco do Brasil passa a vender eSIM dos Correios por aplicativo</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-26-banco-do-brasil-passa-fe5de4dcdb.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-26-banco-do-brasil-passa-fe5de4dcdb.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/ctXUWyiFYC7TlyaGDYUdJWIxRLo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/05/pzzb3518.jpg?itok=4OzGWTKy" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/ctXUWyiFYC7TlyaGDYUdJWIxRLo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/05/pzzb3518.jpg?itok=4OzGWTKy" medium="image" />
+      <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Geral</category>
+    </item>
     <item>
       <title>PGR pede que Fachin reassuma relatoria do caso Master</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-25-pgr-pede-que-fachin-re-16420344da.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/cm6dWa0RYtDdM9C8A_TGh68asbk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/24/dji_0191.jpg?itok=EmJtD2Fe" medium="image" />
       <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
       <category>Meio Ambiente</category>
-    </item>
-    <item>
-      <title>Dino pede destaque, e STF levará reforma tributária ao plenário físico</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-22-dino-pede-destaque-e-s-a2b15a78fc.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-22-dino-pede-destaque-e-s-a2b15a78fc.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/7R9Zfi64JVTFaVpNl2pPWsjYmRw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/03/17/0g0a0907.jpg?itok=sJ0v_O2h" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/7R9Zfi64JVTFaVpNl2pPWsjYmRw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/03/17/0g0a0907.jpg?itok=sJ0v_O2h" medium="image" />
-      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Justiça</category>
     </item>
   </channel>
 </rss>
