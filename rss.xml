@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sat, 26 Dec 2026 21:00:58 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 22:38:03 GMT</lastBuildDate>
     <item>
       <title>Síndrome Respiratória Aguda Grave mantém aumento no país</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-26-sindrome-respiratoria-5125721238.html</link>
@@ -59,6 +59,15 @@
       <media:content url="https://imagens.ebc.com.br/iQJrrJD740RlC9ha4IBDSEJlzeQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/26/incendiosc.jpg?itok=hyXu-aFK" medium="image" />
       <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
       <category>Geral</category>
+    </item>
+    <item>
+      <title>Caso Master: Fachin dá prazo de 5 dias para Mendonça rebater PGR</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-26-caso-master-fachin-da-db3e8fa842.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-26-caso-master-fachin-da-db3e8fa842.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/XfuQnwfXqYlkKvgtzxAK7UY-alI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/21/55603645624_ea872fc2f4_o.jpg?itok=AXSGO_dE" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/XfuQnwfXqYlkKvgtzxAK7UY-alI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/21/55603645624_ea872fc2f4_o.jpg?itok=AXSGO_dE" medium="image" />
+      <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Justiça</category>
     </item>
     <item>
       <title>Banco do Brasil passa a vender eSIM dos Correios por aplicativo</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/QaIwF0LC9wzQCAJsbSIz1F9oVv4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/07/30/52135407906_56bdd43e2d_o.jpg?itok=B3rOceP5" medium="image" />
       <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
       <category>Internacional</category>
-    </item>
-    <item>
-      <title>Bombeiros confirmam morte em imóvel que desabou na Grande SP</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-23-bombeiros-confirmam-mo-d09de1965e.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-23-bombeiros-confirmam-mo-d09de1965e.html</guid>
-      <enclosure url="https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png" type="image/png" length="0" />
-      <media:content url="https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png" medium="image" />
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Geral</category>
     </item>
   </channel>
 </rss>
