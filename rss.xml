@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sat, 26 Dec 2026 15:00:44 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 18:51:31 GMT</lastBuildDate>
     <item>
       <title>Síndrome Respiratória Aguda Grave mantém aumento no país</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-26-sindrome-respiratoria-5125721238.html</link>
@@ -23,6 +23,15 @@
       <media:content url="https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png" medium="image" />
       <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
       <category>Meio Ambiente</category>
+    </item>
+    <item>
+      <title>Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-26-lula-anuncia-kassab-em-46449f63ee.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-26-lula-anuncia-kassab-em-46449f63ee.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/L2kxCoiUe9d13IkFxkfFA-UKmSg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/26/fatimakassab.jpg?itok=pN0KkBsZ" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/L2kxCoiUe9d13IkFxkfFA-UKmSg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/26/fatimakassab.jpg?itok=pN0KkBsZ" medium="image" />
+      <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Política</category>
     </item>
     <item>
       <title>Justiça manda restabelecer energia a consumidores no Rio</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/mgUs6U1bsRy5mvmwSTDBvG7Qk8k=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/06/17/img_6623.jpg.jpg?itok=iD9bi2Fm" medium="image" />
       <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
       <category>Economia</category>
-    </item>
-    <item>
-      <title>Zanin antecipa voto, e STF tem 2 a 1 para limitar decisões individuais</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-22-zanin-antecipa-voto-e-6fff53be3f.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-22-zanin-antecipa-voto-e-6fff53be3f.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/NyTr0UfnAEEi1b0lpju4-nhLiJ4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/53186968519_a5fc7f7042_o.jpg?itok=3vC7JfPh" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/NyTr0UfnAEEi1b0lpju4-nhLiJ4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/53186968519_a5fc7f7042_o.jpg?itok=3vC7JfPh" medium="image" />
-      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Justiça</category>
     </item>
   </channel>
 </rss>
