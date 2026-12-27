@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sun, 27 Dec 2026 09:00:50 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 15:00:46 GMT</lastBuildDate>
+    <item>
+      <title>Rio enfrenta neste domingo o quinto dia em alerta máximo de calor</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-27-rio-enfrenta-neste-dom-b97baa3820.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-27-rio-enfrenta-neste-dom-b97baa3820.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/vTGIVo4bhRcrqxOWH1-bJ5-aL9M=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017597.jpg?itok=ppOt2_Qe" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/vTGIVo4bhRcrqxOWH1-bJ5-aL9M=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017597.jpg?itok=ppOt2_Qe" medium="image" />
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Meio Ambiente</category>
+    </item>
     <item>
       <title>Polícia do Rio apura morte de jovem na Cidade de Deus</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-27-policia-do-rio-apura-m-014c7e59ac.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/YVwRXciD1SH9zgECPXtujGT9itU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/02/20/calorff_a.jpg?itok=sihiSvFs" medium="image" />
       <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
       <category>Meio Ambiente</category>
-    </item>
-    <item>
-      <title>Planalto afirma que segurança para a posse de Lula está garantida</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-23-planalto-afirma-que-se-53b7d81789.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-23-planalto-afirma-que-se-53b7d81789.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/X-3sB8rDIgo3-FrLqdST09u8B3Q=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/fachada_do_palacio_do_planalto_antcrz_abr_2709221136.jpg?itok=NVaW4Guh" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/X-3sB8rDIgo3-FrLqdST09u8B3Q=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/fachada_do_palacio_do_planalto_antcrz_abr_2709221136.jpg?itok=NVaW4Guh" medium="image" />
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Política</category>
     </item>
   </channel>
 </rss>
