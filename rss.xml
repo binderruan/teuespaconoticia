@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sun, 27 Dec 2026 15:00:46 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 15:24:13 GMT</lastBuildDate>
     <item>
       <title>Rio enfrenta neste domingo o quinto dia em alerta máximo de calor</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-27-rio-enfrenta-neste-dom-b97baa3820.html</link>
@@ -41,6 +41,15 @@
       <media:content url="https://imagens.ebc.com.br/ow8C9h-lMMhrcunMZqwoLOvAkZc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/08/31/calor_ibirapuera_04_0.jpg?itok=TLTIWz4u" medium="image" />
       <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
       <category>Meio Ambiente</category>
+    </item>
+    <item>
+      <title>Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em MS</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-27-banco-do-brasil-anunci-5c50aa2992.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-27-banco-do-brasil-anunci-5c50aa2992.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/h8lXMVOIZkyc4NutHAPqSeoxNmI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/26/mato-grosso-do-sul-chuva.jpg?itok=Yo2nH3EJ" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/h8lXMVOIZkyc4NutHAPqSeoxNmI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/26/mato-grosso-do-sul-chuva.jpg?itok=Yo2nH3EJ" medium="image" />
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Economia</category>
     </item>
     <item>
       <title>Síndrome Respiratória Aguda Grave mantém aumento no país</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/g60cSnCebfnM_IkGRwNKFLnoQN0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/11/bdf-20250617-174010-a9abf5.jpg?itok=FqUhwZWX" medium="image" />
       <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
       <category>Política</category>
-    </item>
-    <item>
-      <title>Prefeitura do Rio prevê calor de 40ºC por ao menos três dias seguidos</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-23-prefeitura-do-rio-prev-76910f06d9.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-23-prefeitura-do-rio-prev-76910f06d9.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/YVwRXciD1SH9zgECPXtujGT9itU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/02/20/calorff_a.jpg?itok=sihiSvFs" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/YVwRXciD1SH9zgECPXtujGT9itU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/02/20/calorff_a.jpg?itok=sihiSvFs" medium="image" />
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Meio Ambiente</category>
     </item>
   </channel>
 </rss>
