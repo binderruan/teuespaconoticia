@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sun, 27 Dec 2026 15:24:13 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 19:56:24 GMT</lastBuildDate>
     <item>
       <title>Rio enfrenta neste domingo o quinto dia em alerta máximo de calor</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-27-rio-enfrenta-neste-dom-b97baa3820.html</link>
@@ -50,6 +50,15 @@
       <media:content url="https://imagens.ebc.com.br/h8lXMVOIZkyc4NutHAPqSeoxNmI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/26/mato-grosso-do-sul-chuva.jpg?itok=Yo2nH3EJ" medium="image" />
       <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
       <category>Economia</category>
+    </item>
+    <item>
+      <title>Atleta brasileira retorna ao país após mais de um ano presa na Rússia</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-27-atleta-brasileira-reto-fa924f84af.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-27-atleta-brasileira-reto-fa924f84af.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/i0ZguDW_4f7LhylVxyb9MG5ebgs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/27/lele-villar-1080-1200x675.jpg?itok=eiT78CfD" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/i0ZguDW_4f7LhylVxyb9MG5ebgs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/27/lele-villar-1080-1200x675.jpg?itok=eiT78CfD" medium="image" />
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Internacional</category>
     </item>
     <item>
       <title>Síndrome Respiratória Aguda Grave mantém aumento no país</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/PmsaDRjh7S0nRxtFoy5wjc-7cd4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/966340-03072015-dsc_9562.jpg?itok=ONypQdKl" medium="image" />
       <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
       <category>Economia</category>
-    </item>
-    <item>
-      <title>Câmara do DF aprova em 1º turno estatal para socorrer BRB</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-24-camara-do-df-aprova-em-1fab36142d.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-24-camara-do-df-aprova-em-1fab36142d.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/g60cSnCebfnM_IkGRwNKFLnoQN0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/11/bdf-20250617-174010-a9abf5.jpg?itok=FqUhwZWX" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/g60cSnCebfnM_IkGRwNKFLnoQN0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/11/bdf-20250617-174010-a9abf5.jpg?itok=FqUhwZWX" medium="image" />
-      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Política</category>
     </item>
   </channel>
 </rss>
