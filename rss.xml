@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sun, 27 Dec 2026 21:01:33 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 23:31:48 GMT</lastBuildDate>
     <item>
       <title>Rio enfrenta neste domingo o quinto dia em alerta máximo de calor</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-27-rio-enfrenta-neste-dom-b97baa3820.html</link>
@@ -32,6 +32,15 @@
       <media:content url="https://imagens.ebc.com.br/K-EuorsZAA4F3LTVn-ET03Qr_CQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/20/captura_de_tela_2026-12-20_113744_copy.jpg?itok=VYoQU3ox" medium="image" />
       <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
       <category>Geral</category>
+    </item>
+    <item>
+      <title>Conheça o Fórum Econômico de Davos, em que Lula confirmou presença</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-27-conheca-o-forum-econom-a9629efde0.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-27-conheca-o-forum-econom-a9629efde0.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/3NlcIsSEx2_U_gfttOXIKIdOKrc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/01/19/55050119115_10fc5c2d2c_k.jpg?itok=iTGVRqgf" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/3NlcIsSEx2_U_gfttOXIKIdOKrc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/01/19/55050119115_10fc5c2d2c_k.jpg?itok=iTGVRqgf" medium="image" />
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Internacional</category>
     </item>
     <item>
       <title>Códigos Negros busca arte que use IA para reverter imaginário racista</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/00la0Znc8jkER1Fr-DFEPKE__fU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/09/pacto-feminicidio-mc_abr_09122026-8.jpg?itok=GQqM95JE" medium="image" />
       <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
       <category>Justiça</category>
-    </item>
-    <item>
-      <title>Decreto que fixa salário mínimo em R$ 1.743 é publicado</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-24-decreto-que-fixa-salar-b74ee0b3f2.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-24-decreto-que-fixa-salar-b74ee0b3f2.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/Ri95VhHlfWyevyWkc1pFClTOTfs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/_raf1006_1.jpg?itok=FU9aU424" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/Ri95VhHlfWyevyWkc1pFClTOTfs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/_raf1006_1.jpg?itok=FU9aU424" medium="image" />
-      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Economia</category>
     </item>
   </channel>
 </rss>
