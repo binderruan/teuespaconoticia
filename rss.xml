@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sun, 27 Dec 2026 08:13:07 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 09:00:50 GMT</lastBuildDate>
+    <item>
+      <title>Polícia do Rio apura morte de jovem na Cidade de Deus</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-27-policia-do-rio-apura-m-014c7e59ac.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-27-policia-do-rio-apura-m-014c7e59ac.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/0QJOVLaGd80OU4rgArvv9OLMCoM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/03/04/_d6a0205.jpg?itok=cv20m9RT" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/0QJOVLaGd80OU4rgArvv9OLMCoM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/03/04/_d6a0205.jpg?itok=cv20m9RT" medium="image" />
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Geral</category>
+    </item>
     <item>
       <title>Lula lamenta incêndio em lar de idosos de SC e promete fiscalização</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-27-lula-lamenta-incendio-6d5bc25766.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/X-3sB8rDIgo3-FrLqdST09u8B3Q=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/fachada_do_palacio_do_planalto_antcrz_abr_2709221136.jpg?itok=NVaW4Guh" medium="image" />
       <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
       <category>Política</category>
-    </item>
-    <item>
-      <title>Grupo suspeito de planejar ataques no DF mantinha &apos;banco de talentos</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-23-grupo-suspeito-de-plan-3d9602c179.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-23-grupo-suspeito-de-plan-3d9602c179.html</guid>
-      <enclosure url="https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png" type="image/png" length="0" />
-      <media:content url="https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png" medium="image" />
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Justiça</category>
     </item>
   </channel>
 </rss>
