@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sun, 27 Dec 2026 03:00:45 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 08:13:07 GMT</lastBuildDate>
     <item>
       <title>Lula lamenta incêndio em lar de idosos de SC e promete fiscalização</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-27-lula-lamenta-incendio-6d5bc25766.html</link>
@@ -14,6 +14,15 @@
       <media:content url="https://imagens.ebc.com.br/K-EuorsZAA4F3LTVn-ET03Qr_CQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/20/captura_de_tela_2026-12-20_113744_copy.jpg?itok=VYoQU3ox" medium="image" />
       <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
       <category>Geral</category>
+    </item>
+    <item>
+      <title>Cidade de São Paulo tem dia mais quente do ano, com 37,2°C</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-27-cidade-de-sao-paulo-te-fbafb2e395.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-27-cidade-de-sao-paulo-te-fbafb2e395.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/ow8C9h-lMMhrcunMZqwoLOvAkZc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/08/31/calor_ibirapuera_04_0.jpg?itok=TLTIWz4u" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/ow8C9h-lMMhrcunMZqwoLOvAkZc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/08/31/calor_ibirapuera_04_0.jpg?itok=TLTIWz4u" medium="image" />
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Meio Ambiente</category>
     </item>
     <item>
       <title>Síndrome Respiratória Aguda Grave mantém aumento no país</title>
@@ -266,15 +275,6 @@
       <media:content url="https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png" medium="image" />
       <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
       <category>Justiça</category>
-    </item>
-    <item>
-      <title>Congresso suspende resolução que orienta abortos a vítimas de estupro</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-23-congresso-suspende-res-c6cb293833.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-23-congresso-suspende-res-c6cb293833.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/RwkCxg5kyPyd4TJfvhzPlnjqIgE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/palacio_do_congresso_nacional_250620213592.jpg?itok=cKlnSdt5" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/RwkCxg5kyPyd4TJfvhzPlnjqIgE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/palacio_do_congresso_nacional_250620213592.jpg?itok=cKlnSdt5" medium="image" />
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Política</category>
     </item>
   </channel>
 </rss>
