@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sun, 27 Dec 2026 23:31:48 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 03:01:44 GMT</lastBuildDate>
+    <item>
+      <title>Idosa morre e quatro se ferem em incêndio em casa de repouso em SP</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-28-idosa-morre-e-quatro-s-dc453e00b4.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-28-idosa-morre-e-quatro-s-dc453e00b4.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/IuBE808JEWbgzFf4kqsANtIGIAU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/27/casaderepouso.jpg?itok=dufwYfUk" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/IuBE808JEWbgzFf4kqsANtIGIAU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/27/casaderepouso.jpg?itok=dufwYfUk" medium="image" />
+      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Geral</category>
+    </item>
     <item>
       <title>Rio enfrenta neste domingo o quinto dia em alerta máximo de calor</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-27-rio-enfrenta-neste-dom-b97baa3820.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/YcCciXMN9oMVJDlPufordK1HzuM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/pzzb1932.jpg?itok=9YXhuKhU" medium="image" />
       <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
       <category>Internacional</category>
-    </item>
-    <item>
-      <title>Fachin: ameaças a membros do STF afrontam independência do Judiciário</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-24-fachin-ameacas-a-membr-377b6128e4.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-24-fachin-ameacas-a-membr-377b6128e4.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/00la0Znc8jkER1Fr-DFEPKE__fU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/09/pacto-feminicidio-mc_abr_09122026-8.jpg?itok=GQqM95JE" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/00la0Znc8jkER1Fr-DFEPKE__fU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/09/pacto-feminicidio-mc_abr_09122026-8.jpg?itok=GQqM95JE" medium="image" />
-      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Justiça</category>
     </item>
   </channel>
 </rss>
