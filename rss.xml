@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Mon, 28 Dec 2026 12:06:40 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 15:01:47 GMT</lastBuildDate>
     <item>
       <title>Rússia e Irã condenam ataques dos Estados Unidos a Cuba</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-28-russia-e-ira-condenam-8a771aca34.html</link>
@@ -32,6 +32,15 @@
       <media:content url="https://imagens.ebc.com.br/akOnRDZgkY2L-IiVE_N7PQ2pKLY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/04/08/0d7a0884.jpg.jpg?itok=hceRIURY" medium="image" />
       <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
       <category>Educação</category>
+    </item>
+    <item>
+      <title>Inmet: aviso de grande perigo para calor permanece em 10 estados e DF</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-28-inmet-aviso-de-grande-78bf82da9f.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-28-inmet-aviso-de-grande-78bf82da9f.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/WLN140PS0wUSyorO9pEQlLqqjDY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017611_0.jpg?itok=l_FDDerC" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/WLN140PS0wUSyorO9pEQlLqqjDY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017611_0.jpg?itok=l_FDDerC" medium="image" />
+      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Meio Ambiente</category>
     </item>
     <item>
       <title>Idosa morre e quatro se ferem em incêndio em casa de repouso em SP</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/YaWcQCHa2XtX6W-YjQIl3jREZPY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017599_0.jpg?itok=-nNGqgXZ" medium="image" />
       <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
       <category>Meio Ambiente</category>
-    </item>
-    <item>
-      <title>Voos cancelados causam impacto no Aeroporto Internacional de Guarulhos</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-24-voos-cancelados-causam-415f572428.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-24-voos-cancelados-causam-415f572428.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/4HWYVYjLMcUa6GhWEtA2HfCdLU0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/10/21/aeroporto_guarulhos_05.jpg?itok=0U10uJ9u" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/4HWYVYjLMcUa6GhWEtA2HfCdLU0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/10/21/aeroporto_guarulhos_05.jpg?itok=0U10uJ9u" medium="image" />
-      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Geral</category>
     </item>
   </channel>
 </rss>
