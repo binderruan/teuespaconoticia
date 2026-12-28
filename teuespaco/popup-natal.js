@@ -1,7 +1,7 @@
 (function () {
   "use strict";
   var KEY = "teuespaco_natal_popup_2026";
-  var IMAGE = "/images/uploads/1798117467807-0-download.webp";
+  var IMAGE = "/images/uploads/1798493528661-0-2027.webp";
   try { if (sessionStorage.getItem(KEY)) return; } catch (_) {}
 
   function showPopup() {
