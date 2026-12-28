@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:01:35 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 12:06:40 GMT</lastBuildDate>
+    <item>
+      <title>Rússia e Irã condenam ataques dos Estados Unidos a Cuba</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-28-russia-e-ira-condenam-8a771aca34.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-28-russia-e-ira-condenam-8a771aca34.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/IR_w5glQa4utTrxkGlMvTFh0Lvs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/pzzb1073.jpg?itok=5hxzTyKh" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/IR_w5glQa4utTrxkGlMvTFh0Lvs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/pzzb1073.jpg?itok=5hxzTyKh" medium="image" />
+      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Internacional</category>
+    </item>
     <item>
       <title>Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-28-prazo-para-autonomos-d-4e3c5b0f57.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/4HWYVYjLMcUa6GhWEtA2HfCdLU0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/10/21/aeroporto_guarulhos_05.jpg?itok=0U10uJ9u" medium="image" />
       <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
       <category>Geral</category>
-    </item>
-    <item>
-      <title>Plataforma P-79 atinge topo de produção diária de 180 mil barris</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-24-plataforma-p-79-atinge-1bd88c26c2.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-24-plataforma-p-79-atinge-1bd88c26c2.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/ER1uaFjyIAiFTeEvaUUJJ7PhQmk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/conteudo1362.jpg?itok=rlFbnhKx" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/ER1uaFjyIAiFTeEvaUUJJ7PhQmk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/conteudo1362.jpg?itok=rlFbnhKx" medium="image" />
-      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Economia</category>
     </item>
   </channel>
 </rss>
