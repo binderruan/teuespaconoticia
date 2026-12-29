@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Tue, 29 Dec 2026 15:00:50 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 20:38:30 GMT</lastBuildDate>
     <item>
       <title>Moraes nega visita de Silas Malafaia a Bolsonaro em prisão domiciliar</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-29-moraes-nega-visita-de-e44bf5fa73.html</link>
@@ -41,6 +41,15 @@
       <media:content url="https://imagens.ebc.com.br/fzvaOFa_PamcTIg-F6q3wrib9Uk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/_int7762-8.jpg?itok=DwTI6aFf" medium="image" />
       <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
       <category>Internacional</category>
+    </item>
+    <item>
+      <title>Banco do Brasil confirma indicação de Rossano Maranhão à presidência</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-29-banco-do-brasil-confir-b8c47e99a1.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-29-banco-do-brasil-confir-b8c47e99a1.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/1nlNn9uOdRUU_Ly1nLdbpUK3Tg4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/banco-do-brasil_mcamgo_abr_280620211818-3.jpg?itok=2wwStPuz" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/1nlNn9uOdRUU_Ly1nLdbpUK3Tg4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/banco-do-brasil_mcamgo_abr_280620211818-3.jpg?itok=2wwStPuz" medium="image" />
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Economia</category>
     </item>
     <item>
       <title>Ataque dos EUA agrava danos à saúde pública de Cuba, alertam entidades</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/ctXUWyiFYC7TlyaGDYUdJWIxRLo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/05/pzzb3518.jpg?itok=4OzGWTKy" medium="image" />
       <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
       <category>Geral</category>
-    </item>
-    <item>
-      <title>PGR pede que Fachin reassuma relatoria do caso Master</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-25-pgr-pede-que-fachin-re-16420344da.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-25-pgr-pede-que-fachin-re-16420344da.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/l610bzbYOeJw0_H8LndxFre0Lik=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/09/54973808259_d312564208_o.jpg?itok=txt0VMqf" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/l610bzbYOeJw0_H8LndxFre0Lik=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/09/54973808259_d312564208_o.jpg?itok=txt0VMqf" medium="image" />
-      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Justiça</category>
     </item>
   </channel>
 </rss>
