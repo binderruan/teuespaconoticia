@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Tue, 29 Dec 2026 03:01:40 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:21:27 GMT</lastBuildDate>
     <item>
       <title>Moraes nega visita de Silas Malafaia a Bolsonaro em prisão domiciliar</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-29-moraes-nega-visita-de-e44bf5fa73.html</link>
@@ -14,6 +14,15 @@
       <media:content url="https://imagens.ebc.com.br/D4PL7cSVscJSEFteLJ19e5BEOmU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/11042019-almoo-com-participantes-do-encontro-do-conselho-interdenominacional-de-ministros-evanglicos-do-brasil-cimeb_33710441328_o.jpg?itok=RxqYRnVi" medium="image" />
       <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
       <category>Justiça</category>
+    </item>
+    <item>
+      <title>Entidades de comunicação do Brasil condenam ataques dos EUA a Cuba</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-29-entidades-de-comunicac-7308485ecc.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-29-entidades-de-comunicac-7308485ecc.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/fzvaOFa_PamcTIg-F6q3wrib9Uk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/_int7762-8.jpg?itok=DwTI6aFf" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/fzvaOFa_PamcTIg-F6q3wrib9Uk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/_int7762-8.jpg?itok=DwTI6aFf" medium="image" />
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Internacional</category>
     </item>
     <item>
       <title>Rússia e Irã condenam ataques dos Estados Unidos a Cuba</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/zgwGbNKEPD6pqLlCk9I3xqWYUB8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/25/whatsapp_image_2026-12-25_at_10.04.51_3.jpeg?itok=q-M5Ar-2" medium="image" />
       <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
       <category>Cultura</category>
-    </item>
-    <item>
-      <title>Em pronunciamento, Lula celebra fim da escala 6x1 e das bets</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-25-em-pronunciamento-lula-c4e78620e4.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-25-em-pronunciamento-lula-c4e78620e4.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/6ebtL1Wdl0kscWj-OMGd2bwqpgI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/lulapronunciamento.jpg?itok=HmatpT1r" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/6ebtL1Wdl0kscWj-OMGd2bwqpgI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/lulapronunciamento.jpg?itok=HmatpT1r" medium="image" />
-      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Política</category>
     </item>
   </channel>
 </rss>
