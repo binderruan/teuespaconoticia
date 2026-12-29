@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Tue, 29 Dec 2026 20:38:30 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:01:29 GMT</lastBuildDate>
+    <item>
+      <title>Vigilância Sanitária interdita casa de repouso que pegou fogo em SP</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-29-vigilancia-sanitaria-i-6cb374ec06.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-29-vigilancia-sanitaria-i-6cb374ec06.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/IuBE808JEWbgzFf4kqsANtIGIAU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/27/casaderepouso.jpg?itok=dufwYfUk" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/IuBE808JEWbgzFf4kqsANtIGIAU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/27/casaderepouso.jpg?itok=dufwYfUk" medium="image" />
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Geral</category>
+    </item>
     <item>
       <title>Moraes nega visita de Silas Malafaia a Bolsonaro em prisão domiciliar</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-29-moraes-nega-visita-de-e44bf5fa73.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/XfuQnwfXqYlkKvgtzxAK7UY-alI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/21/55603645624_ea872fc2f4_o.jpg?itok=AXSGO_dE" medium="image" />
       <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
       <category>Justiça</category>
-    </item>
-    <item>
-      <title>Banco do Brasil passa a vender eSIM dos Correios por aplicativo</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-26-banco-do-brasil-passa-fe5de4dcdb.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-26-banco-do-brasil-passa-fe5de4dcdb.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/ctXUWyiFYC7TlyaGDYUdJWIxRLo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/05/pzzb3518.jpg?itok=4OzGWTKy" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/ctXUWyiFYC7TlyaGDYUdJWIxRLo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/05/pzzb3518.jpg?itok=4OzGWTKy" medium="image" />
-      <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Geral</category>
     </item>
   </channel>
 </rss>
