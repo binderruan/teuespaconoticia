@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Tue, 29 Dec 2026 09:01:40 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:56:15 GMT</lastBuildDate>
     <item>
       <title>Moraes nega visita de Silas Malafaia a Bolsonaro em prisão domiciliar</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-29-moraes-nega-visita-de-e44bf5fa73.html</link>
@@ -14,6 +14,15 @@
       <media:content url="https://imagens.ebc.com.br/D4PL7cSVscJSEFteLJ19e5BEOmU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/11042019-almoo-com-participantes-do-encontro-do-conselho-interdenominacional-de-ministros-evanglicos-do-brasil-cimeb_33710441328_o.jpg?itok=RxqYRnVi" medium="image" />
       <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
       <category>Justiça</category>
+    </item>
+    <item>
+      <title>Militante do MST conta como está Havana após ataque dos EUA</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-29-militante-do-mst-conta-78d61d36cd.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-29-militante-do-mst-conta-78d61d36cd.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/CDQA7bpNR6kHKddT5DCjhYqPAM4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/2026-12-28t105000z_1059004119_rc2xgpabf73v_rtrmadp_3_cuba-crisis-usa-reactions.jpg?itok=JnKWElaz" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/CDQA7bpNR6kHKddT5DCjhYqPAM4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/2026-12-28t105000z_1059004119_rc2xgpabf73v_rtrmadp_3_cuba-crisis-usa-reactions.jpg?itok=JnKWElaz" medium="image" />
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Internacional</category>
     </item>
     <item>
       <title>Entidades de comunicação do Brasil condenam ataques dos EUA a Cuba</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/dScLhhebyhqZIGFct58IhSF9y4c=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/17/_raf2066-21_1.jpg?itok=T0ab_ihW" medium="image" />
       <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
       <category>Economia</category>
-    </item>
-    <item>
-      <title>GDF cria estatal para administrar reestruturação do BRB</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-25-gdf-cria-estatal-para-fa6e97484e.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-25-gdf-cria-estatal-para-fa6e97484e.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/eCCpNA4vV6fsJkvLzv6mD-Tsxrc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/11/dji_20261211141104_0376_d-18.jpg?itok=kA-goT0A" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/eCCpNA4vV6fsJkvLzv6mD-Tsxrc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/11/dji_20261211141104_0376_d-18.jpg?itok=kA-goT0A" medium="image" />
-      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Política</category>
     </item>
   </channel>
 </rss>
