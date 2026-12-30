@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:01:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:52:53 GMT</lastBuildDate>
+    <item>
+      <title>RETROSPECTIVA ESPORTIVA 2026: RELEMBRE OS GRANDES MOMENTOS QUE MARCARAM O ESPORTE</title>
+      <link>https://teuespaco.com.br/materia-retrospectiva-esportiva-2026-relembre-os-grandes-f15116b938.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-retrospectiva-esportiva-2026-relembre-os-grandes-f15116b938.html</guid>
+      <enclosure url="https://teuespaco.com.br/images/uploads/image.webp" type="image/webp" length="0" />
+      <media:content url="https://teuespaco.com.br/images/uploads/image.webp" medium="image" />
+      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Esportes</category>
+    </item>
     <item>
       <title>Lula telefona para presidente de Cuba e presta solidariedade</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-30-lula-telefona-para-pre-e28df04d30.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/0wZnjhWlyp0XqMfdeLGqbCL4dFA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/53117579548_15ba75de02_o.jpg?itok=J1Rma7FQ" medium="image" />
       <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
       <category>Esportes</category>
-    </item>
-    <item>
-      <title>Mato Grosso do Sul sofre com chuvas; duas mortes foram confirmadas</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-26-mato-grosso-do-sul-sof-4e7b4e6612.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-26-mato-grosso-do-sul-sof-4e7b4e6612.html</guid>
-      <enclosure url="https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png" type="image/png" length="0" />
-      <media:content url="https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/public/thumbs/thumb_1200x600_agbrasil.png" medium="image" />
-      <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Meio Ambiente</category>
     </item>
   </channel>
 </rss>
