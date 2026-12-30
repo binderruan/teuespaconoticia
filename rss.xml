@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Wed, 30 Dec 2026 13:03:37 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:01:55 GMT</lastBuildDate>
     <item>
       <title>RETROSPECTIVA ESPORTIVA 2026: RELEMBRE OS GRANDES MOMENTOS QUE MARCARAM O ESPORTE</title>
       <link>https://teuespaco.com.br/materia-retrospectiva-esportiva-2026-relembre-os-grandes-f15116b938.html</link>
@@ -14,6 +14,15 @@
       <media:content url="https://teuespaco.com.br/images/uploads/image.webp" medium="image" />
       <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
       <category>Esportes</category>
+    </item>
+    <item>
+      <title>Saúde aciona Força Nacional do SUS para enfrentar calor extremo no Rio</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-30-saude-aciona-forca-nac-343aabdb4c.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-30-saude-aciona-forca-nac-343aabdb4c.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/3K-4PF3kRYgycB5UNd0yoErJ-4s=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/26/_d6a5043_01.jpg?itok=MDJBO7Wc" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/3K-4PF3kRYgycB5UNd0yoErJ-4s=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/26/_d6a5043_01.jpg?itok=MDJBO7Wc" medium="image" />
+      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Saúde</category>
     </item>
     <item>
       <title>Lula telefona para presidente de Cuba e presta solidariedade</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/0D-ziEp8ToRXGJc7k00Salkqvdc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/04/09/0g0a9306.jpg?itok=avGWONlO" medium="image" />
       <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
       <category>Cultura</category>
-    </item>
-    <item>
-      <title>Palmeirenses Gómez e Flaco disputam Rei da America com Messi e Paredes</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-26-palmeirenses-gomez-e-f-8327abe598.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-26-palmeirenses-gomez-e-f-8327abe598.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/0wZnjhWlyp0XqMfdeLGqbCL4dFA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/53117579548_15ba75de02_o.jpg?itok=J1Rma7FQ" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/0wZnjhWlyp0XqMfdeLGqbCL4dFA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/53117579548_15ba75de02_o.jpg?itok=J1Rma7FQ" medium="image" />
-      <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Esportes</category>
     </item>
   </channel>
 </rss>
