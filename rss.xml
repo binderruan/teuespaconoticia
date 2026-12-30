@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Tue, 29 Dec 2026 21:01:29 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 01:38:28 GMT</lastBuildDate>
     <item>
       <title>Vigilância Sanitária interdita casa de repouso que pegou fogo em SP</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-29-vigilancia-sanitaria-i-6cb374ec06.html</link>
@@ -14,6 +14,15 @@
       <media:content url="https://imagens.ebc.com.br/IuBE808JEWbgzFf4kqsANtIGIAU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/27/casaderepouso.jpg?itok=dufwYfUk" medium="image" />
       <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
       <category>Geral</category>
+    </item>
+    <item>
+      <title>TCE suspende pregões de limpeza e desassoreamento do Rio Tietê em SP</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-29-tce-suspende-pregoes-d-e148265d5f.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-29-tce-suspende-pregoes-d-e148265d5f.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/Sg8Gu9v3scNyjRiG_UYlhqz_Fxo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/rvrsa_abr_080720120507_0.jpg?itok=tOeXF05J" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/Sg8Gu9v3scNyjRiG_UYlhqz_Fxo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/rvrsa_abr_080720120507_0.jpg?itok=tOeXF05J" medium="image" />
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Justiça</category>
     </item>
     <item>
       <title>Moraes nega visita de Silas Malafaia a Bolsonaro em prisão domiciliar</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/iQJrrJD740RlC9ha4IBDSEJlzeQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/26/incendiosc.jpg?itok=hyXu-aFK" medium="image" />
       <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
       <category>Geral</category>
-    </item>
-    <item>
-      <title>Caso Master: Fachin dá prazo de 5 dias para Mendonça rebater PGR</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-26-caso-master-fachin-da-db3e8fa842.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-26-caso-master-fachin-da-db3e8fa842.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/XfuQnwfXqYlkKvgtzxAK7UY-alI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/21/55603645624_ea872fc2f4_o.jpg?itok=AXSGO_dE" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/XfuQnwfXqYlkKvgtzxAK7UY-alI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/21/55603645624_ea872fc2f4_o.jpg?itok=AXSGO_dE" medium="image" />
-      <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Justiça</category>
     </item>
   </channel>
 </rss>
