@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Wed, 30 Dec 2026 16:33:52 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:00:56 GMT</lastBuildDate>
     <item>
       <title>RETROSPECTIVA ESPORTIVA 2026: RELEMBRE OS GRANDES MOMENTOS QUE MARCARAM O ESPORTE</title>
       <link>https://teuespaco.com.br/materia-retrospectiva-esportiva-2026-relembre-os-grandes-f15116b938.html</link>
@@ -23,6 +23,15 @@
       <media:content url="https://imagens.ebc.com.br/3K-4PF3kRYgycB5UNd0yoErJ-4s=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/26/_d6a5043_01.jpg?itok=MDJBO7Wc" medium="image" />
       <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
       <category>Saúde</category>
+    </item>
+    <item>
+      <title>Moraes mantém penas de aliados de Bolsonaro por trama golpista</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-30-moraes-mantem-penas-de-98218592f9.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-30-moraes-mantem-penas-de-98218592f9.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/JehOD6famu9g1HvGfXgczSXKkc0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/08/22/dia-do-soldado_mcamgo_abr_22082024-12.jpg?itok=cBGd6HDv" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/JehOD6famu9g1HvGfXgczSXKkc0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/08/22/dia-do-soldado_mcamgo_abr_22082024-12.jpg?itok=cBGd6HDv" medium="image" />
+      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Justiça</category>
     </item>
     <item>
       <title>Lula telefona para presidente de Cuba e presta solidariedade</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/i0ZguDW_4f7LhylVxyb9MG5ebgs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/27/lele-villar-1080-1200x675.jpg?itok=eiT78CfD" medium="image" />
       <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
       <category>Internacional</category>
-    </item>
-    <item>
-      <title>Síndrome Respiratória Aguda Grave mantém aumento no país</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-26-sindrome-respiratoria-5125721238.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-26-sindrome-respiratoria-5125721238.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/W6l42QD9y_Eco1pOQrHVnlrHXK8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/faixa_de_pedestre_no_df_completa_20_anos_-_arquivo_agencia_brasil.jpg?itok=7Adk_l91" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/W6l42QD9y_Eco1pOQrHVnlrHXK8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/faixa_de_pedestre_no_df_completa_20_anos_-_arquivo_agencia_brasil.jpg?itok=7Adk_l91" medium="image" />
-      <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Saúde</category>
     </item>
   </channel>
 </rss>
