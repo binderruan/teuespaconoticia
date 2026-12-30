@@ -4,6 +4,8 @@ title: "RETROSPECTIVA ESPORTIVA 2026: RELEMBRE OS GRANDES MOMENTOS QUE MARCARAM
 date: 30/12/2026
 category: Esportes
 thumbnail: /images/uploads/image.webp
+gallery:
+  - /images/uploads/1798635187897-0-image-1.webp
 ---
 <!--StartFragment-->
 
