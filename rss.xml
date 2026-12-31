@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Thu, 31 Dec 2026 15:01:32 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:03:40 GMT</lastBuildDate>
     <item>
       <title>PF prepara esquema de segurança para posse de Lula</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-31-pf-prepara-esquema-de-ea8676c810.html</link>
@@ -14,6 +14,15 @@
       <media:content url="https://imagens.ebc.com.br/BsxzHicZ8SQBOk-xaaUlzmn7POw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/30/dji_20261230082128_0020_d-8.jpg?itok=8MomnRzh" medium="image" />
       <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
       <category>Justiça</category>
+    </item>
+    <item>
+      <title>ONS prepara novas medidas para controlar excedente de energia</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-31-ons-prepara-novas-medi-202281b1df.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-31-ons-prepara-novas-medi-202281b1df.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/Q0vt36h5fdeGrtmr75_ZIOCnXzE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/26/img_20261126_161726.jpg?itok=H9CHFaEU" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/Q0vt36h5fdeGrtmr75_ZIOCnXzE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/26/img_20261126_161726.jpg?itok=H9CHFaEU" medium="image" />
+      <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Economia</category>
     </item>
     <item>
       <title>Lula diz que buscará posto para Marina Silva a nível internacional</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/vTGIVo4bhRcrqxOWH1-bJ5-aL9M=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017597.jpg?itok=ppOt2_Qe" medium="image" />
       <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
       <category>Meio Ambiente</category>
-    </item>
-    <item>
-      <title>Polícia do Rio apura morte de jovem na Cidade de Deus</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-27-policia-do-rio-apura-m-014c7e59ac.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-27-policia-do-rio-apura-m-014c7e59ac.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/0QJOVLaGd80OU4rgArvv9OLMCoM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/03/04/_d6a0205.jpg?itok=cv20m9RT" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/0QJOVLaGd80OU4rgArvv9OLMCoM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/03/04/_d6a0205.jpg?itok=cv20m9RT" medium="image" />
-      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Geral</category>
     </item>
   </channel>
 </rss>
