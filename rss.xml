@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Wed, 30 Dec 2026 22:29:59 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 02:58:59 GMT</lastBuildDate>
     <item>
       <title>RETROSPECTIVA ESPORTIVA 2026: RELEMBRE OS GRANDES MOMENTOS QUE MARCARAM O ESPORTE</title>
       <link>https://teuespaco.com.br/materia-retrospectiva-esportiva-2026-relembre-os-grandes-f15116b938.html</link>
@@ -23,6 +23,15 @@
       <media:content url="https://imagens.ebc.com.br/3K-4PF3kRYgycB5UNd0yoErJ-4s=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/26/_d6a5043_01.jpg?itok=MDJBO7Wc" medium="image" />
       <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
       <category>Saúde</category>
+    </item>
+    <item>
+      <title>Polícia Civil e MPRJ investigam naufrágio com quatro mortes em Búzios</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-30-policia-civil-e-mprj-i-5476fd4286.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-30-policia-civil-e-mprj-i-5476fd4286.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/W1l7ED6kLz3OflE0EhPEoBM_WUU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/30/5wprj6gvirftrajlmwg6ocswva_copy.jpg?itok=wyTmeIh2" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/W1l7ED6kLz3OflE0EhPEoBM_WUU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/30/5wprj6gvirftrajlmwg6ocswva_copy.jpg?itok=wyTmeIh2" medium="image" />
+      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Esportes</category>
     </item>
     <item>
       <title>Moraes mantém penas de aliados de Bolsonaro por trama golpista</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/ow8C9h-lMMhrcunMZqwoLOvAkZc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/08/31/calor_ibirapuera_04_0.jpg?itok=TLTIWz4u" medium="image" />
       <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
       <category>Meio Ambiente</category>
-    </item>
-    <item>
-      <title>Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em MS</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-27-banco-do-brasil-anunci-5c50aa2992.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-27-banco-do-brasil-anunci-5c50aa2992.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/h8lXMVOIZkyc4NutHAPqSeoxNmI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/26/mato-grosso-do-sul-chuva.jpg?itok=Yo2nH3EJ" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/h8lXMVOIZkyc4NutHAPqSeoxNmI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/26/mato-grosso-do-sul-chuva.jpg?itok=Yo2nH3EJ" medium="image" />
-      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Economia</category>
     </item>
   </channel>
 </rss>
