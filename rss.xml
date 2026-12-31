@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Thu, 31 Dec 2026 21:01:51 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 23:36:34 GMT</lastBuildDate>
+    <item>
+      <title>Porto Alegre decreta situação de emergência após temporal</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-31-porto-alegre-decreta-s-6834629433.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-31-porto-alegre-decreta-s-6834629433.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/1YBEq5d-It2hTiq0Bj9sAbeIsbk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/31/b56ede03-dff8-457c-97c5-27e05d4de0c8.jpeg?itok=iPi_7X6j" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/1YBEq5d-It2hTiq0Bj9sAbeIsbk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/31/b56ede03-dff8-457c-97c5-27e05d4de0c8.jpeg?itok=iPi_7X6j" medium="image" />
+      <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Meio Ambiente</category>
+    </item>
     <item>
       <title>PF prepara esquema de segurança para posse de Lula</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-31-pf-prepara-esquema-de-ea8676c810.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/IuBE808JEWbgzFf4kqsANtIGIAU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/27/casaderepouso.jpg?itok=dufwYfUk" medium="image" />
       <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
       <category>Geral</category>
-    </item>
-    <item>
-      <title>Aeroporto Campo de Marte retoma voos comerciais após 90 anos</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-28-aeroporto-campo-de-mar-b8262c097b.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-28-aeroporto-campo-de-mar-b8262c097b.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/vx3EvJrzmxCbiFAv-msEeW0S8-c=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/azul-conecta-campo-de-marte-aeronave.jpg?itok=GHEwWSV-" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/vx3EvJrzmxCbiFAv-msEeW0S8-c=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/azul-conecta-campo-de-marte-aeronave.jpg?itok=GHEwWSV-" medium="image" />
-      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Economia</category>
     </item>
   </channel>
 </rss>
