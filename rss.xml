@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Fri, 01 Jan 2027 03:01:10 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 04:03:24 GMT</lastBuildDate>
     <item>
       <title>Prazo para exigência de biometria em benefícios sociais é ampliado</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2027-01-01-prazo-para-exigencia-d-10d92fec1d.html</link>
@@ -14,6 +14,15 @@
       <media:content url="https://imagens.ebc.com.br/eeSc-yQpEjQoQpm-J_t5glLjlIM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/biometria.jpg?itok=yhCLop-x" medium="image" />
       <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
       <category>Economia</category>
+    </item>
+    <item>
+      <title>Corridas de rua marcam a virada do ano e inspiram metas para 2027</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2027-01-01-corridas-de-rua-marcam-7448b0ea6e.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2027-01-01-corridas-de-rua-marcam-7448b0ea6e.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/C-m4giLGbY2_qy9RvHCX527oSr0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/31/_int0709-5.jpg?itok=7VdpqowC" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/C-m4giLGbY2_qy9RvHCX527oSr0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/31/_int0709-5.jpg?itok=7VdpqowC" medium="image" />
+      <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+      <category>Saúde</category>
     </item>
     <item>
       <title>Porto Alegre decreta situação de emergência após temporal</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/akOnRDZgkY2L-IiVE_N7PQ2pKLY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/04/08/0d7a0884.jpg.jpg?itok=hceRIURY" medium="image" />
       <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
       <category>Educação</category>
-    </item>
-    <item>
-      <title>Inmet: aviso de grande perigo para calor permanece em 10 estados e DF</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-28-inmet-aviso-de-grande-78bf82da9f.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-28-inmet-aviso-de-grande-78bf82da9f.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/WLN140PS0wUSyorO9pEQlLqqjDY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017611_0.jpg?itok=l_FDDerC" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/WLN140PS0wUSyorO9pEQlLqqjDY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017611_0.jpg?itok=l_FDDerC" medium="image" />
-      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Meio Ambiente</category>
     </item>
   </channel>
 </rss>
