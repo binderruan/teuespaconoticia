@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Fri, 01 Jan 2027 15:00:45 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 20:40:24 GMT</lastBuildDate>
     <item>
       <title>Salário mínimo de R$ 1.743 passa a valer nesta sexta</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2027-01-01-salario-minimo-de-r-1-408f26f238.html</link>
@@ -23,6 +23,15 @@
       <media:content url="https://imagens.ebc.com.br/eeSc-yQpEjQoQpm-J_t5glLjlIM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/biometria.jpg?itok=yhCLop-x" medium="image" />
       <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
       <category>Economia</category>
+    </item>
+    <item>
+      <title>Inmet emite aviso de perigo para tempestade neste sábado em 21 estados</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2027-01-01-inmet-emite-aviso-de-p-6b3d12d74e.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2027-01-01-inmet-emite-aviso-de-p-6b3d12d74e.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/j5p_FMxaGZcPNzCoj7IcUCn7xEE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/2026-12-17t232729z_1303972583_rc2s9pa6zahr_rtrmadp_3_brazil-floods.jpg?itok=z09IbHPg" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/j5p_FMxaGZcPNzCoj7IcUCn7xEE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/2026-12-17t232729z_1303972583_rc2s9pa6zahr_rtrmadp_3_brazil-floods.jpg?itok=z09IbHPg" medium="image" />
+      <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+      <category>Meio Ambiente</category>
     </item>
     <item>
       <title>Dívidas do MEI serão perdoadas automaticamente a partir desta sexta</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/p4hBZDWIF2akBldaCgYbrVgSHuk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/02/21/2026-02-20t192738z_1599188385_rc2apjap6396_rtrmadp_3_cuba-crisis-solar.jpg?itok=Zyf9Q9_2" medium="image" />
       <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
       <category>Saúde</category>
-    </item>
-    <item>
-      <title>Rússia e Irã condenam ataques dos Estados Unidos a Cuba</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-28-russia-e-ira-condenam-8a771aca34.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-28-russia-e-ira-condenam-8a771aca34.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/IR_w5glQa4utTrxkGlMvTFh0Lvs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/pzzb1073.jpg?itok=5hxzTyKh" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/IR_w5glQa4utTrxkGlMvTFh0Lvs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/pzzb1073.jpg?itok=5hxzTyKh" medium="image" />
-      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Internacional</category>
     </item>
   </channel>
 </rss>
