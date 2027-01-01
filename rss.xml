@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Fri, 01 Jan 2027 20:40:24 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:01:46 GMT</lastBuildDate>
     <item>
       <title>Salário mínimo de R$ 1.743 passa a valer nesta sexta</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2027-01-01-salario-minimo-de-r-1-408f26f238.html</link>
@@ -57,6 +57,15 @@
       <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2027-01-01-brasileiros-60-fazem-p-b39a0594a5.html</guid>
       <enclosure url="https://imagens.ebc.com.br/PNQi4lYeP4h9zGn0_I7LrgEIWNs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/idosos_3.jpg?itok=CeRXfiwD" type="image/jpeg" length="0" />
       <media:content url="https://imagens.ebc.com.br/PNQi4lYeP4h9zGn0_I7LrgEIWNs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/idosos_3.jpg?itok=CeRXfiwD" medium="image" />
+      <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+      <category>Geral</category>
+    </item>
+    <item>
+      <title>Bombeiros buscam 3 desaparecidos após naufrágio na Região dos Lagos</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2027-01-01-bombeiros-buscam-3-des-f6996e9925.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2027-01-01-bombeiros-buscam-3-des-f6996e9925.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/qtzRGgZ-Tr00daMVKAgJwN8DldU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2027/01/01/bombeiros_buscam_3_desaparecidos_apos_naufragio_na_regiao_dos_lagos01_0.jpg?itok=9KkvIXgx" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/qtzRGgZ-Tr00daMVKAgJwN8DldU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2027/01/01/bombeiros_buscam_3_desaparecidos_apos_naufragio_na_regiao_dos_lagos01_0.jpg?itok=9KkvIXgx" medium="image" />
       <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
       <category>Geral</category>
     </item>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/1nlNn9uOdRUU_Ly1nLdbpUK3Tg4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/banco-do-brasil_mcamgo_abr_280620211818-3.jpg?itok=2wwStPuz" medium="image" />
       <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
       <category>Economia</category>
-    </item>
-    <item>
-      <title>Ataque dos EUA agrava danos à saúde pública de Cuba, alertam entidades</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-29-ataque-dos-eua-agrava-fa0c0f7d01.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-29-ataque-dos-eua-agrava-fa0c0f7d01.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/p4hBZDWIF2akBldaCgYbrVgSHuk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/02/21/2026-02-20t192738z_1599188385_rc2apjap6396_rtrmadp_3_cuba-crisis-solar.jpg?itok=Zyf9Q9_2" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/p4hBZDWIF2akBldaCgYbrVgSHuk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/02/21/2026-02-20t192738z_1599188385_rc2apjap6396_rtrmadp_3_cuba-crisis-solar.jpg?itok=Zyf9Q9_2" medium="image" />
-      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Saúde</category>
     </item>
   </channel>
 </rss>
