@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Fri, 01 Jan 2027 09:01:28 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:48:18 GMT</lastBuildDate>
     <item>
       <title>Prazo para exigência de biometria em benefícios sociais é ampliado</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2027-01-01-prazo-para-exigencia-d-10d92fec1d.html</link>
@@ -32,6 +32,15 @@
       <media:content url="https://imagens.ebc.com.br/C-m4giLGbY2_qy9RvHCX527oSr0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/31/_int0709-5.jpg?itok=7VdpqowC" medium="image" />
       <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
       <category>Saúde</category>
+    </item>
+    <item>
+      <title>Brasileiros 60+ fazem planos para 2027 e muitos outros anos</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2027-01-01-brasileiros-60-fazem-p-b39a0594a5.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2027-01-01-brasileiros-60-fazem-p-b39a0594a5.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/PNQi4lYeP4h9zGn0_I7LrgEIWNs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/idosos_3.jpg?itok=CeRXfiwD" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/PNQi4lYeP4h9zGn0_I7LrgEIWNs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/idosos_3.jpg?itok=CeRXfiwD" medium="image" />
+      <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+      <category>Geral</category>
     </item>
     <item>
       <title>Porto Alegre decreta situação de emergência após temporal</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/4KHwGsEeEmtqfbtw-fPI-OaWWRY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/51792433796_74980ba530_o.jpg?itok=i79UMouh" medium="image" />
       <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
       <category>Geral</category>
-    </item>
-    <item>
-      <title>Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-28-prazo-para-autonomos-d-4e3c5b0f57.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-28-prazo-para-autonomos-d-4e3c5b0f57.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/bvpvK8qG5DzyVL7DyAExVjIKpo4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/real_moeda_020120a84t47535212.jpg?itok=th9qNyMT" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/bvpvK8qG5DzyVL7DyAExVjIKpo4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/real_moeda_020120a84t47535212.jpg?itok=th9qNyMT" medium="image" />
-      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Economia</category>
     </item>
   </channel>
 </rss>
