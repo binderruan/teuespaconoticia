@@ -5,13 +5,22 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Fri, 01 Jan 2027 04:03:24 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:01:28 GMT</lastBuildDate>
     <item>
       <title>Prazo para exigência de biometria em benefícios sociais é ampliado</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2027-01-01-prazo-para-exigencia-d-10d92fec1d.html</link>
       <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2027-01-01-prazo-para-exigencia-d-10d92fec1d.html</guid>
       <enclosure url="https://imagens.ebc.com.br/eeSc-yQpEjQoQpm-J_t5glLjlIM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/biometria.jpg?itok=yhCLop-x" type="image/jpeg" length="0" />
       <media:content url="https://imagens.ebc.com.br/eeSc-yQpEjQoQpm-J_t5glLjlIM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/biometria.jpg?itok=yhCLop-x" medium="image" />
+      <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+      <category>Economia</category>
+    </item>
+    <item>
+      <title>Dívidas do MEI serão perdoadas automaticamente a partir desta sexta</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2027-01-01-dividas-do-mei-serao-p-a42aabcb56.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2027-01-01-dividas-do-mei-serao-p-a42aabcb56.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/QjJ5MYYVuJTPLipSmtaPCl5xdiw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/03/0g0a8176.jpg?itok=bOAc0_Da" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/QjJ5MYYVuJTPLipSmtaPCl5xdiw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/03/0g0a8176.jpg?itok=bOAc0_Da" medium="image" />
       <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
       <category>Economia</category>
     </item>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/bvpvK8qG5DzyVL7DyAExVjIKpo4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/real_moeda_020120a84t47535212.jpg?itok=th9qNyMT" medium="image" />
       <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
       <category>Economia</category>
-    </item>
-    <item>
-      <title>Pesquisadores brasileiros propõem reconhecimento da ciência indígena</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-28-pesquisadores-brasilei-19c0fc63b5.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-28-pesquisadores-brasilei-19c0fc63b5.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/akOnRDZgkY2L-IiVE_N7PQ2pKLY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/04/08/0d7a0884.jpg.jpg?itok=hceRIURY" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/akOnRDZgkY2L-IiVE_N7PQ2pKLY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/04/08/0d7a0884.jpg.jpg?itok=hceRIURY" medium="image" />
-      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Educação</category>
     </item>
   </channel>
 </rss>
