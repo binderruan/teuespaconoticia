@@ -5,7 +5,7 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Fri, 01 Jan 2027 21:01:46 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 01:42:19 GMT</lastBuildDate>
     <item>
       <title>Salário mínimo de R$ 1.743 passa a valer nesta sexta</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2027-01-01-salario-minimo-de-r-1-408f26f238.html</link>
@@ -50,6 +50,15 @@
       <media:content url="https://imagens.ebc.com.br/C-m4giLGbY2_qy9RvHCX527oSr0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/31/_int0709-5.jpg?itok=7VdpqowC" medium="image" />
       <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
       <category>Saúde</category>
+    </item>
+    <item>
+      <title>Com 10 minutos de fogos, 1 milhão acompanham virada em Fortaleza</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2027-01-01-com-10-minutos-de-fogo-521fb54987.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2027-01-01-com-10-minutos-de-fogo-521fb54987.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/gqfTIPSNB6rx-h5PT0vZ7ynIkI8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2027/01/01/virada_2027_fortaleza.jpg?itok=rvtCUt2_" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/gqfTIPSNB6rx-h5PT0vZ7ynIkI8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2027/01/01/virada_2027_fortaleza.jpg?itok=rvtCUt2_" medium="image" />
+      <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+      <category>Geral</category>
     </item>
     <item>
       <title>Brasileiros 60+ fazem planos para 2027 e muitos outros anos</title>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/fzvaOFa_PamcTIg-F6q3wrib9Uk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/_int7762-8.jpg?itok=DwTI6aFf" medium="image" />
       <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
       <category>Internacional</category>
-    </item>
-    <item>
-      <title>Banco do Brasil confirma indicação de Rossano Maranhão à presidência</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-29-banco-do-brasil-confir-b8c47e99a1.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-29-banco-do-brasil-confir-b8c47e99a1.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/1nlNn9uOdRUU_Ly1nLdbpUK3Tg4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/banco-do-brasil_mcamgo_abr_280620211818-3.jpg?itok=2wwStPuz" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/1nlNn9uOdRUU_Ly1nLdbpUK3Tg4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/banco-do-brasil_mcamgo_abr_280620211818-3.jpg?itok=2wwStPuz" medium="image" />
-      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Economia</category>
     </item>
   </channel>
 </rss>
