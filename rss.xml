@@ -5,7 +5,16 @@
     <link>https://teuespaco.com.br/noticias</link>
     <description>Últimas notícias do Rádio e Jornal Teu Espaço</description>
     <language>pt-br</language>
-    <lastBuildDate>Sat, 02 Jan 2027 08:32:28 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:01:23 GMT</lastBuildDate>
+    <item>
+      <title>Paulista reúne milhares com queima de fogos de 16 minutos</title>
+      <link>https://teuespaco.com.br/materia-agencia-brasil-2027-01-02-paulista-reune-milhare-077bd279e5.html</link>
+      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2027-01-02-paulista-reune-milhare-077bd279e5.html</guid>
+      <enclosure url="https://imagens.ebc.com.br/6CpfBGTXkIsAva3usYJTtzSEsL4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2027/01/01/chegada_de_2027_em_sao_paulo.jpg?itok=rKchGrp1" type="image/jpeg" length="0" />
+      <media:content url="https://imagens.ebc.com.br/6CpfBGTXkIsAva3usYJTtzSEsL4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2027/01/01/chegada_de_2027_em_sao_paulo.jpg?itok=rKchGrp1" medium="image" />
+      <pubDate>Sat, 02 Jan 2027 12:00:00 GMT</pubDate>
+      <category>Geral</category>
+    </item>
     <item>
       <title>Mulher morre em festa de Ano Novo em Salvador após desabamento em bar</title>
       <link>https://teuespaco.com.br/materia-agencia-brasil-2027-01-02-mulher-morre-em-festa-89c7a84f99.html</link>
@@ -266,15 +275,6 @@
       <media:content url="https://imagens.ebc.com.br/D4PL7cSVscJSEFteLJ19e5BEOmU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/11042019-almoo-com-participantes-do-encontro-do-conselho-interdenominacional-de-ministros-evanglicos-do-brasil-cimeb_33710441328_o.jpg?itok=RxqYRnVi" medium="image" />
       <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
       <category>Justiça</category>
-    </item>
-    <item>
-      <title>Ministério reforça combate em áreas que levam fumaça a Santarém</title>
-      <link>https://teuespaco.com.br/materia-agencia-brasil-2026-12-29-ministerio-reforca-com-d64acb1628.html</link>
-      <guid isPermaLink="true">https://teuespaco.com.br/materia-agencia-brasil-2026-12-29-ministerio-reforca-com-d64acb1628.html</guid>
-      <enclosure url="https://imagens.ebc.com.br/vSehmNufbY6PGHjn_CZu85O2vG8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/55698130796_ae7604c3c5_o.jpg?itok=i-7tio5J" type="image/jpeg" length="0" />
-      <media:content url="https://imagens.ebc.com.br/vSehmNufbY6PGHjn_CZu85O2vG8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/10/55698130796_ae7604c3c5_o.jpg?itok=i-7tio5J" medium="image" />
-      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Meio Ambiente</category>
     </item>
   </channel>
 </rss>
